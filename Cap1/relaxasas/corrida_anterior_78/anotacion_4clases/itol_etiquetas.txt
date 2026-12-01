@@ -1,0 +1,43 @@
+LABELS
+SEPARATOR TAB
+DATA
+AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2	AM747723.1 | Burkholderia cenocepacia
+AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4	AM747723.1 | Burkholderia cenocepacia
+AP009388.1_Bmultivorans_Environment_AE415_r1_x8	AP009388.1 | Burkholderia multivorans
+CP000443.1_Bambifaria_Environment_AA919_r1_x5	CP000443.1 | Burkholderia ambifaria
+CP000620.1_Bvietnamiensis_Environment_AD398_r1	CP000620.1 | Burkholderia vietnamiensis
+CP000620.1_Bvietnamiensis_Environment_AD398_r2	CP000620.1 | Burkholderia vietnamiensis
+LR890526.1_Bcepacia_Clinic_AD979_r1_x9	LR890526.1 | Burkholderia cepacia
+LR890526.1_Bcepacia_Clinic_AD979_r2_x9	LR890526.1 | Burkholderia cepacia
+LR890526.1_Bcepacia_Clinic_AD979_r3_x9	LR890526.1 | Burkholderia cepacia
+NC_008545.1_Bcenocepacia_Environment_AD978_r1_x2	NC_008545.1 | Burkholderia cenocepacia
+NC_008545.1_Bcenocepacia_Environment_AD978_r2_x6	NC_008545.1 | Burkholderia cenocepacia
+NC_008545.1_Bcenocepacia_Environment_AD978_r3	NC_008545.1 | Burkholderia cenocepacia
+NC_019378.1_Bcepacia_Environment_AB592_r1	NC_019378.1 | Burkholderia cepacia
+NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3	NZ_CP009629.1 | Burkholderia vietnamiensis
+NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1	NZ_CP011506.1 | Burkholderia pyrrocinia
+NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2	NZ_CP011506.1 | Burkholderia pyrrocinia
+NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2	NZ_CP011920.1 | Burkholderia cenocepacia
+NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2	NZ_CP011920.1 | Burkholderia cenocepacia
+NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r3_x2	NZ_CP011920.1 | Burkholderia cenocepacia
+NZ_CP013369.1_Bubonensis_Environment_AD974_r1	NZ_CP013369.1 | Burkholderia ubonensis
+NZ_CP013369.1_Bubonensis_Environment_AD974_r2	NZ_CP013369.1 | Burkholderia ubonensis
+NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1	NZ_CP013379.1 | Burkholderia pseudomultivorans
+NZ_CP013415.1_Bubonensis_Environment_AD975_r1	NZ_CP013415.1 | Burkholderia ubonensis
+NZ_CP013415.1_Bubonensis_Environment_AD975_r2	NZ_CP013415.1 | Burkholderia ubonensis
+NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1	NZ_CP019671.1 | Burkholderia cenocepacia
+NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1	NZ_CP046340.1 | Burkholderia multivorans
+NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3	NZ_CP046611.1 | Burkholderia contaminans
+NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1	NZ_CP048444.1 | Burkholderia multivorans
+NZ_CP060042.1_Bcenocepacia_Environment_AD978_r2	NZ_CP060042.1 | Burkholderia cenocepacia
+NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6	NZ_CP073666.1 | Burkholderia contaminans
+NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2	NZ_CP073666.1 | Burkholderia contaminans
+NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1	NZ_CP073672.1 | Burkholderia cenocepacia
+NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1	NZ_CP073706.1 | Burkholderia cenocepacia
+NZ_CP136806.1_Bsemiarida_Clinic_AD978_r2_x2	NZ_CP136806.1 | Burkholderia semiarida
+NZ_CP136806.1_Bsemiarida_Clinic_AD978_r3_x2	NZ_CP136806.1 | Burkholderia semiarida
+NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2	NZ_CP155790.1 | Burkholderia cenocepacia
+NZ_CP158567.1_Bcepacia_Environment_AC297_r1	NZ_CP158567.1 | Burkholderia cepacia
+NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2	NZ_JAAEAM010000038.1 | Burkholderia cenocepacia
+NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r3	NZ_JAAEAM010000038.1 | Burkholderia cenocepacia
+NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1	NZ_JAAEEC010000004.1 | Burkholderia multivorans

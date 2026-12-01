@@ -1,0 +1,504 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: arbol/relaxasas.trim.aln
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 871644
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 64 sequences with 159 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 158
+Number of distinct site patterns: 159
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.PFAM+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.PFAM+G4        -10043.427   20330.854 - 4.33e-09   21164.521 +        1   20705.261 +    0.621
+Q.PFAM+R3        -10036.316   20322.632 - 2.64e-07   21277.178 - 3.44e-25   20706.245 +    0.379
+Q.PFAM+F+R3      -10002.176   20292.351 +    0.994   23275.208 -        0   20734.273 - 3.11e-07
+Q.PFAM+F+G4      -10010.261   20302.522 -  0.00615   22658.052 -        0   20735.238 - 1.92e-07
+LG+G4            -10066.473   20376.946 - 4.24e-19   21210.613 -  9.8e-11   20751.352 - 6.08e-11
+LG+R3            -10060.021   20370.041 - 1.34e-17   21324.587 - 1.75e-35   20753.654 - 1.92e-11
+LG+R2            -10069.139   20384.278 - 1.09e-20   21255.821 - 1.49e-20   20761.753 - 3.35e-13
+LG+F+G4          -10023.820   20329.640 - 7.95e-09   22685.169 -        0   20762.355 - 2.48e-13
+PMB+F+G4         -10023.996   20329.993 - 6.66e-09   22685.522 -        0   20762.708 - 2.08e-13
+LG+F+R3          -10016.620   20321.239 -  5.3e-07   23304.096 -        0   20763.161 - 1.66e-13
+VT+F+R3          -10016.965   20321.930 - 3.75e-07   23304.787 -        0   20763.852 - 1.17e-13
+LG+R4            -10060.097   20374.195 - 1.68e-18   21422.969 - 7.56e-57   20763.946 - 1.12e-13
+VT+F+G4          -10024.853   20331.706 - 2.83e-09   22687.235 -        0   20764.422 - 8.84e-14
+PMB+F+R3         -10020.731   20329.462 - 8.69e-09   23312.319 -        0   20771.384 - 2.72e-15
+VT+G4            -10077.133   20398.267 - 9.96e-24   21231.933 -  2.3e-15   20772.673 - 1.43e-15
+VT+R3            -10069.687   20389.374 -  8.5e-22   21343.919 - 1.11e-39   20772.987 - 1.22e-15
+WAG+F+G4         -10029.269   20340.538 - 3.42e-11   22696.068 -        0   20773.254 - 1.07e-15
+WAG+F+R3         -10022.705   20333.409 - 1.21e-09   23316.266 -        0   20775.331 - 3.78e-16
+WAG+G4           -10079.129   20402.259 - 1.35e-24   21235.926 - 3.12e-16   20776.665 - 1.94e-16
+WAG+R3           -10072.778   20395.555 - 3.86e-23   21350.101 - 5.03e-41   20779.168 - 5.55e-17
+RTREV+F+G4       -10034.167   20350.333 - 2.55e-13   22705.862 -        0   20783.049 - 7.97e-18
+RTREV+F+R3       -10029.741   20347.482 - 1.06e-12   23330.339 -        0   20789.405 - 3.32e-19
+BLOSUM62+F+G4    -10039.631   20361.262 - 1.08e-15   22716.791 -        0   20793.978 - 3.37e-20
+BLOSUM62+F+R3    -10035.027   20358.053 - 5.37e-15   23340.911 -        0   20799.976 - 1.68e-21
+Q.YEAST+F+R3     -10046.812   20381.625 - 4.09e-20   23364.482 -        0   20823.547 - 1.28e-26
+Q.YEAST+F+G4     -10058.566   20399.131 - 6.46e-24   22754.661 -        0   20831.847 - 2.02e-28
+LG               -10110.384   20462.768 - 9.81e-38   21260.714 - 1.29e-21   20834.106 - 6.52e-29
+PMB+G4           -10112.278   20468.556 - 5.43e-39   21302.223 - 1.25e-30   20842.962 - 7.79e-31
+BLOSUM62+G4      -10114.086   20472.172 - 8.91e-40   21305.839 - 2.06e-31   20846.578 - 1.28e-31
+Q.INSECT+F+R3    -10061.038   20410.075 - 2.72e-26   23392.932 -        0   20851.997 -  8.5e-33
+PMB+R3           -10110.012   20470.024 - 2.61e-39   21424.570 -  3.4e-57   20853.637 - 3.74e-33
+BLOSUM62+R3      -10110.755   20471.509 - 1.24e-39   21426.055 - 1.62e-57   20855.122 - 1.78e-33
+Q.INSECT+F+G4    -10072.403   20426.806 - 6.32e-30   22782.336 -        0   20859.522 - 1.97e-34
+CPREV+F+G4       -10089.288   20460.576 - 2.94e-37   22816.105 -        0   20893.291 - 9.17e-42
+CPREV+F+R3       -10085.574   20459.147 -    6e-37   23442.005 -        0   20901.070 - 1.88e-43
+JTTDCMUT+F+R3    -10089.499   20466.998 - 1.18e-38   23449.855 -        0   20908.920 -  3.7e-45
+JTT+F+R3         -10090.603   20469.205 - 3.93e-39   23452.063 -        0   20911.128 - 1.23e-45
+JTTDCMUT+F+G4    -10098.894   20479.787 - 1.98e-41   22835.317 -        0   20912.503 - 6.18e-46
+JTT+F+G4         -10099.906   20481.812 - 7.19e-42   22837.341 -        0   20914.527 - 2.24e-46
+RTREV+G4         -10158.329   20560.657 - 5.44e-59   21394.324 - 1.26e-50   20935.063 -  7.8e-51
+RTREV+R3         -10152.044   20554.088 - 1.45e-57   21508.634 - 1.89e-75   20937.701 - 2.08e-51
+CPREV+G4         -10160.547   20565.094 - 5.91e-60   21398.761 - 1.37e-51   20939.501 - 8.48e-52
+JTT+R3           -10156.128   20562.256 - 2.44e-59   21516.802 - 3.19e-77   20945.869 - 3.51e-53
+JTTDCMUT+R3      -10156.340   20562.679 - 1.98e-59   21517.225 - 2.58e-77   20946.292 - 2.84e-53
+JTT+G4           -10164.215   20572.431 - 1.51e-61   21406.097 - 3.49e-53   20946.837 - 2.16e-53
+JTTDCMUT+G4      -10164.843   20573.685 - 8.06e-62   21407.352 - 1.86e-53   20948.092 - 1.16e-53
+CPREV+R3         -10157.877   20565.754 - 4.25e-60   21520.299 - 5.54e-78   20949.367 - 6.11e-54
+DCMUT+F+G4       -10124.258   20530.517 - 1.91e-52   22886.046 -        0   20963.232 - 5.96e-57
+DAYHOFF+F+G4     -10124.627   20531.254 - 1.32e-52   22886.783 -        0   20963.970 - 4.12e-57
+DCMUT+F+R3       -10120.987   20529.975 -  2.5e-52   23512.832 -        0   20971.897 - 7.83e-59
+DAYHOFF+F+R3     -10121.501   20531.003 -  1.5e-52   23513.860 -        0   20972.925 - 4.68e-59
+Q.INSECT+R3      -10179.115   20608.229 - 2.54e-69   21562.775 - 3.31e-87   20991.842 - 3.65e-63
+Q.INSECT+G4      -10189.228   20622.456 - 2.07e-72   21456.123 - 4.78e-64   20996.863 - 2.97e-64
+Q.PLANT+F+R3     -10144.743   20577.486 - 1.21e-62   23560.343 -        0   21019.408 - 3.77e-69
+Q.PLANT+F+G4     -10157.521   20597.043 - 6.83e-67   22952.572 -        0   21029.758 - 2.13e-71
+Q.YEAST+R3       -10202.395   20654.790 - 1.97e-79   21609.335 - 2.57e-97   21038.403 - 2.83e-73
+Q.YEAST+G4       -10212.190   20668.380 - 2.21e-82   21502.046 -  5.1e-74   21042.786 - 3.16e-74
+MTINV+F+G4       -10167.744   20617.487 - 2.48e-71   22973.017 -        0   21050.203 - 7.76e-76
+MTINV+F+R3       -10168.488   20624.976 - 5.87e-73   23607.834 -        0   21066.899 - 1.84e-79
+DCMUT+G4         -10228.159   20700.318 - 2.56e-89   21533.984 - 5.92e-81   21074.724 - 3.67e-81
+DAYHOFF+G4       -10228.239   20700.478 - 2.36e-89   21534.145 - 5.46e-81   21074.884 - 3.39e-81
+DCMUT+R3         -10225.475   20700.950 - 1.87e-89   21655.496 - 2.43e-107   21084.563 - 2.68e-83
+DAYHOFF+R3       -10225.728   20701.457 - 1.45e-89   21656.002 - 1.89e-107   21085.070 - 2.08e-83
+Q.PLANT+R3       -10237.230   20724.460 - 1.47e-94   21679.006 - 1.91e-112   21108.073 -  2.1e-88
+Q.PLANT+G4       -10247.209   20738.417 - 1.37e-97   21572.084 - 3.15e-89   21112.824 - 1.96e-89
+FLU+F+R3         -10191.746   20671.492 - 4.65e-83   23654.350 -        0   21113.415 - 1.46e-89
+FLU+F+G4         -10200.438   20682.875 - 1.57e-85   23038.405 -        0   21115.591 - 4.91e-90
+Q.MAMMAL+F+R3    -10196.290   20680.581 - 4.95e-85   23663.438 -        0   21122.503 - 1.55e-91
+Q.MAMMAL+F+G4    -10208.745   20699.490 - 3.87e-89   23055.020 -        0   21132.206 - 1.21e-93
+MTREV+F+G4       -10212.285   20706.570 - 1.12e-90   23062.099 -        0   21139.285 - 3.51e-95
+MTREV+F+R3       -10207.424   20702.848 - 7.23e-90   23685.705 -        0   21144.770 - 2.26e-96
+MTZOA+F+G4       -10227.539   20737.079 - 2.67e-97   23092.608 -        0   21169.794 - 8.33e-102
+MTZOA+F+R3       -10226.302   20740.604 - 4.58e-98   23723.461 -        0   21182.526 - 1.43e-104
+MTMET+F+G4       -10246.038   20774.077 - 2.47e-105   23129.606 -        0   21206.792 - 7.7e-110
+MTMET+F+R3       -10245.742   20779.484 - 1.65e-106   23762.341 -        0   21221.406 - 5.17e-113
+Q.MAMMAL+R3      -10309.528   20869.056 - 5.86e-126   21823.601 - 7.63e-144   21252.669 - 8.41e-120
+Q.MAMMAL+G4      -10320.531   20885.062 - 1.96e-129   21718.729 - 4.52e-121   21259.468 - 2.81e-121
+Q.BIRD+F+R3      -10271.195   20830.389 - 1.46e-117   23813.246 -        0   21272.311 - 4.56e-124
+Q.BIRD+F+G4      -10285.286   20852.572 - 2.22e-122   23208.102 -        0   21285.288 - 6.94e-127
+HIVB+F+R3        -10282.258   20852.516 - 2.29e-122   23835.373 -        0   21294.438 - 7.16e-129
+HIVB+F+G4        -10293.197   20868.393 - 8.15e-126   23223.923 -        0   21301.109 - 2.55e-130
+MTART+F+G4       -10323.789   20929.579 - 4.22e-139   23285.108 -        0   21362.294 - 1.32e-143
+MTART+F+R3       -10319.808   20927.617 - 1.12e-138   23910.474 -        0   21369.539 - 3.52e-145
+HIVB+G4          -10378.818   21001.635 - 9.51e-155   21835.302 - 2.2e-146   21376.041 - 1.36e-146
+Q.BIRD+R3        -10382.316   21014.632 - 1.43e-157   21969.178 - 1.87e-175   21398.245 - 2.06e-151
+HIVB+R3          -10386.254   21022.507 - 2.79e-159   21977.053 - 3.64e-177   21406.120 - 4.01e-153
+Q.BIRD+G4        -10394.149   21032.297 - 2.09e-161   21865.964 - 4.83e-153   21406.703 -   3e-153
+FLU+R3           -10397.709   21045.418 - 2.96e-164   21999.964 - 3.85e-182   21429.031 - 4.25e-158
+FLU+G4           -10407.153   21058.306 - 4.7e-167   21891.973 - 1.09e-158   21432.712 - 6.74e-159
+MTVER+F+G4       -10365.829   21013.658 - 2.33e-157   23369.187 -        0   21446.374 - 7.28e-162
+MTVER+F+R3       -10365.045   21018.091 - 2.54e-158   24000.948 -        0   21460.013 - 7.95e-165
+MTMAM+F+G4       -10424.962   21131.924 - 4.86e-183   23487.453 -        0   21564.639 - 1.52e-187
+MTMAM+F+R3       -10422.501   21133.002 - 2.83e-183   24115.859 -        0   21574.924 - 8.87e-190
+FLAVI+F+G4       -10445.910   21173.819 - 3.88e-192   23529.349 -        0   21606.535 - 1.21e-196
+FLAVI+F+R3       -10446.538   21181.077 - 1.03e-193   24163.934 -        0   21622.999 - 3.22e-200
+HIVW+F+R3        -10491.749   21271.498 - 2.39e-213   24254.356 -        0   21713.421 - 7.48e-220
+HIVW+F+G4        -10507.651   21297.301 - 5.96e-219   23652.831 -        0   21730.017 - 1.86e-223
+FLAVI+G4         -10613.045   21470.091 - 1.8e-256   22303.757 - 4.15e-248   21844.497 - 2.58e-248
+FLAVI+R3         -10613.777   21477.555 - 4.3e-258   22432.100 - 5.61e-276   21861.168 - 6.18e-252
+MTZOA+G4         -10755.495   21754.990 - 2.45e-318   22588.656 - 5.66e-310   22129.396 - 3.51e-310
+MTZOA+R3         -10752.883   21755.766 - 1.66e-318   22710.311 -        0   22139.379 - 2.39e-312
+MTREV+G4         -10824.496   21892.993 -        0   22726.659 -        0   22267.399 -        0
+MTREV+R3         -10822.186   21894.373 -        0   22848.918 -        0   22277.986 -        0
+HIVW+R3          -10869.849   21989.699 -        0   22944.244 -        0   22373.312 -        0
+HIVW+G4          -10886.586   22017.172 -        0   22850.838 -        0   22391.578 -        0
+MTVER+G4         -10975.731   22195.462 -        0   23029.129 -        0   22569.868 -        0
+MTVER+R3         -10973.279   22196.558 -        0   23151.104 -        0   22580.172 -        0
+MTMET+G4         -10994.842   22233.685 -        0   23067.351 -        0   22608.091 -        0
+MTMET+R3         -10992.241   22234.482 -        0   23189.027 -        0   22618.095 -        0
+MTMAM+G4         -11084.850   22413.700 -        0   23247.366 -        0   22788.106 -        0
+MTART+G4         -11089.149   22422.297 -        0   23255.964 -        0   22796.704 -        0
+MTMAM+R3         -11084.004   22418.008 -        0   23372.554 -        0   22801.621 -        0
+MTINV+G4         -11095.422   22434.845 -        0   23268.511 -        0   22809.251 -        0
+MTART+R3         -11088.652   22427.304 -        0   23381.850 -        0   22810.917 -        0
+MTINV+R3         -11094.465   22438.930 -        0   23393.475 -        0   22822.543 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.PFAM+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 6.6624
+
+ Category  Relative_rate  Proportion
+  1         0.5592         0.2500
+  2         0.8353         0.2500
+  3         1.0797         0.2500
+  4         1.5257         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -10036.4507 (s.e. 225.1322)
+Unconstrained log-likelihood (without tree): -805.9558
+Number of free parameters (#branches + #model parameters): 122
+Akaike information criterion (AIC) score: 20316.9013
+Corrected Akaike information criterion (AICc) score: 21150.5680
+Bayesian information criterion (BIC) score: 20691.3076
+
+Total tree length (sum of branch lengths): 33.9645
+Sum of internal branch lengths: 17.6804 (52.0554% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0063) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2
+|
+|                                                                   +--AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4
+|                                                                +--| (81/100)
+|                                                                |  +--NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1
+|                                                             +--| (97.4/100)
+|                                                             |  +--NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r1_x2
+|                                                          +--| (97.1/100)
+|                                                          |  |  +**NZ_CP013369.1_Bubonensis_Environment_AD974_r2
+|                                                          |  +--| (99.6/100)
+|                                                          |     +--NZ_CP013415.1_Bubonensis_Environment_AD975_r1
+|                                                       +--| (93/92)
+|                                                       |  |              +**LR890526.1_Bcepacia_Clinic_AD979_r2_x9
+|                                                       |  |           +**| (0/28)
+|                                                       |  |           |  +**NZ_CP060042.1_Bcenocepacia_Environment_AD978_r1
+|                                                       |  |        +**| (0/48)
+|                                                       |  |        |  |  +**NC_008545.1_Bcenocepacia_Environment_AD978_r2
+|                                                       |  |        |  +**| (0/62)
+|                                                       |  |        |     +**NZ_CP132925.1_Bdolosa_Clinic_AD978_r1_x3
+|                                                       |  |     +--| (92.4/98)
+|                                                       |  |     |  +--NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2
+|                                                       |  |  +--| (82.5/92)
+|                                                       |  |  |  +**NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2
+|                                                       |  +--| (99.7/100)
+|                                                       |     +--NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r1
+|                                                    +--| (82.5/59)
+|                                                    |  |          +--AP009388.1_Bmultivorans_Environment_AE415_r1_x8
+|                                                    |  +----------| (100/100)
+|                                                    |             |  +**NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1
+|                                                    |             +--| (62.4/98)
+|                                                    |                +**NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1
+|                                                 +--| (81.9/47)
+|                                                 |  |  +------NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3
+|                                                 |  +--| (86.4/60)
+|                                                 |     +--------PROTOTIPO_MOBF_1
+|                                             +---| (94.2/91)
+|                                             |   |  +------Paeruginosa_1_WP_512376938.1
+|                                             |   +--| (12.2/39)
+|                                             |      +-----Paeruginosa_2_WP_511433134.1
+|                                   +---------| (98.9/100)
+|                                   |         +----------PROTOTIPO_MOBF_2
+|                                +--| (23.2/80)
+|                                |  |                    +--CP000443.1_Bambifaria_Environment_AA919_r1_x5
+|                                |  |                 +--| (91.1/100)
+|                                |  |                 |  +--Azoarcus_1_WP_053419395.1
+|                                |  |          +------| (97.3/100)
+|                                |  |          |      +--NC_019378.1_Bcepacia_Environment_AB592_r1
+|                                |  +----------| (99.4/100)
+|                                |             |   +------CP000620.1_Bvietnamiensis_Environment_AD398_r2
+|                                |             +---| (86.4/97)
+|                                |                 |       +--NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3
+|                                |                 |    +--| (99.1/100)
+|                                |                 |    |  +**NZ_CP102461.1_Bmultivorans_Clinic_AE415_r1
+|                                |                 +----| (97.2/100)
+|                                |                      +--Reutropha_1_WP_479947359.1
+|                             +--| (45.1/43)
+|                             |  +-------------------NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2
+|                          +--| (11.5/32)
+|                          |  +---------------NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r3
+|                       +--| (79.2/65)
+|                       |  |                   +--NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1
+|                       |  |              +----| (99.3/100)
+|                       |  |              |    |     +**NZ_CP090789.1_Bvietnamiensis_Clinic_AC329_r1
+|                       |  |              |    |  +**| (0/86)
+|                       |  |              |    |  |  +**NZ_JAKEZW010000004.1_Bvietnamiensis_Clinic_AC329_r1
+|                       |  |              |    +--| (24.9/97)
+|                       |  |              |       +--NZ_CP092854.1_Bcontaminans_Environment_AA919_r1
+|                       |  |           +--| (90.8/98)
+|                       |  |           |  +-----NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1
+|                       |  |   +-------| (94.4/96)
+|                       |  |   |       |           +--NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |   |       |       +---| (99/99)
+|                       |  |   |       |       |   |     +**NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |   |       |       |   |  +**| (0/54)
+|                       |  |   |       |       |   |  |  +**NZ_CP158567.1_Bcepacia_Environment_AC297_r1
+|                       |  |   |       |       |   +--| (76.2/97)
+|                       |  |   |       |       |      +**NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |   |       |   +---| (97.4/100)
+|                       |  |   |       |   |   +--Paeruginosa_3_WP_511411548.1
+|                       |  |   |       +---| (52.2/84)
+|                       |  |   |           |     +----PROTOTIPO_MOBQ_1
+|                       |  |   |           +-----| (98.1/100)
+|                       |  |   |                 +-------PROTOTIPO_MOBQ_2
+|                       |  +---| (65.6/71)
+|                       |      +-----------------------NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r2
+|                    +--| (20/64)
+|                    |  |                              +**LR890526.1_Bcepacia_Clinic_AD979_r1_x9
+|                    |  |                           +--| (42.5/100)
+|                    |  |                           |  +**NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2
+|                    |  |                      +----| (86/100)
+|                    |  |                      |    +**NC_008545.1_Bcenocepacia_Environment_AD978_r1_x8
+|                    |  |           +----------| (91.6/99)
+|                    |  |           |          +-------NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r2
+|                    |  +-----------| (90.1/97)
+|                    |              |        +----PROTOTIPO_MOBP_1
+|                    |              +--------| (86/98)
+|                    |                       +--PROTOTIPO_MOBP_2
+|                +---| (79.7/89)
+|                |   |   +---------------CP000620.1_Bvietnamiensis_Environment_AD398_r1
+|                |   +---| (37.7/80)
+|                |       |              +----NZ_CP155791.1_Bcenocepacia_Clinic_AD978_r1
+|                |       |           +--| (56.2/80)
+|                |       |           |  +--PROTOTIPO_MOBH_2
+|                |       |    +------| (91/93)
+|                |       |    |      |            +--Reutropha_2_WP_454752302.1
+|                |       |    |      |  +---------| (99.3/99)
+|                |       |    |      |  |         +--Reutropha_3_XYJ53986.1
+|                |       |    |      +--| (44.7/72)
+|                |       |    |         |       +**Azoarcus_2_WP_164844419.1
+|                |       |    |         +-------| (98.7/100)
+|                |       |    |                 +**Azoarcus_3_WP_050416219.1
+|                |       +----| (82.4/91)
+|                |            +------------PROTOTIPO_MOBH_1
+|     +----------| (97.4/100)
+|     |          |     +--NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6
+|     |          +-----| (90.5/98)
+|     |                +--NZ_CP091649.1_Baenigmatica_Environment_AE415_r1
++-----| (97.5/100)
+|     |  +--NZ_CP013369.1_Bubonensis_Environment_AD974_r1
+|     +--| (77.5/100)
+|        +**NZ_CP013415.1_Bubonensis_Environment_AD975_r2
+|
++**NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2
+
+Tree in newick format:
+
+(AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2:0.0000010000,((((((((((((((((AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4:0.0081639946,NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1:0.0169105077)81/100:0.0217127902,NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r1_x2:0.0778341157)97.4/100:0.1274342666,(NZ_CP013369.1_Bubonensis_Environment_AD974_r2:0.0000025412,NZ_CP013415.1_Bubonensis_Environment_AD975_r1:0.0127111888)99.6/100:0.1676412417)97.1/100:0.1761494429,(((((LR890526.1_Bcepacia_Clinic_AD979_r2_x9:0.0061384615,NZ_CP060042.1_Bcenocepacia_Environment_AD978_r1:0.0061752026)0/28:0.0000010000,(NC_008545.1_Bcenocepacia_Environment_AD978_r2:0.0000010000,NZ_CP132925.1_Bdolosa_Clinic_AD978_r1_x3:0.0000010000)0/62:0.0000010000)0/48:0.0000020075,NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2:0.0184982906)92.4/98:0.0215415627,NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2:0.0038331894)82.5/92:0.0330554494,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r1:0.0172805662)99.7/100:0.2847608489)93/92:0.1773782161,(AP009388.1_Bmultivorans_Environment_AE415_r1_x8:0.0190734474,(NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1:0.0000010000,NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1:0.0000010000)62.4/98:0.0075427442)100/100:0.8381857780)82.5/59:0.0876705245,(NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3:0.5584355059,PROTOTIPO_MOBF_1:0.6862645336)86.4/60:0.1193869504)81.9/47:0.0654498603,(Paeruginosa_1_WP_512376938.1:0.5407898501,Paeruginosa_2_WP_511433134.1:0.4983202878)12.2/39:0.0850680254)94.2/91:0.3358324856,PROTOTIPO_MOBF_2:0.8470691218)98.9/100:0.7624802346,(((CP000443.1_Bambifaria_Environment_AA919_r1_x5:0.1203976634,Azoarcus_1_WP_053419395.1:0.1527541845)91.1/100:0.1463061557,NC_019378.1_Bcepacia_Environment_AB592_r1:0.1355879163)97.3/100:0.5604669138,(CP000620.1_Bvietnamiensis_Environment_AD398_r2:0.5743156774,((NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3:0.0260211471,NZ_CP102461.1_Bmultivorans_Clinic_AE415_r1:0.0061912135)99.1/100:0.2873982635,Reutropha_1_WP_479947359.1:0.2797852515)97.2/100:0.4444609786)86.4/97:0.3066977878)99.4/100:0.8717693061)23.2/80:0.0887299044,NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2:1.5802360207)45.1/43:0.1869407618,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r3:1.2066698369)11.5/32:0.1048660038,((((NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1:0.0296784196,((NZ_CP090789.1_Bvietnamiensis_Clinic_AC329_r1:0.0000010000,NZ_JAKEZW010000004.1_Bvietnamiensis_Clinic_AC329_r1:0.0000010000)0/86:0.0000010000,NZ_CP092854.1_Bcontaminans_Environment_AA919_r1:0.0137582054)24.9/97:0.0124998289)99.3/100:0.4492432936,NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1:0.4825548170)90.8/98:0.2935913225,(((NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1:0.0496682613,((NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1:0.0000010000,NZ_CP158567.1_Bcepacia_Environment_AC297_r1:0.0000010000)0/54:0.0000010000,NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1:0.0000010000)76.2/97:0.0314360762)99/99:0.3689238721,Paeruginosa_3_WP_511411548.1:0.2622406590)97.4/100:0.3655244574,(PROTOTIPO_MOBQ_1:0.4335988808,PROTOTIPO_MOBQ_2:0.6712751174)98.1/100:0.5141656541)52.2/84:0.3110856769)94.4/96:0.6739343089,NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r2:1.8466748376)65.6/71:0.3142038835)79.2/65:0.2655484095,((((LR890526.1_Bcepacia_Clinic_AD979_r1_x9:0.0000010000,NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2:0.0000010000)42.5/100:0.0153960544,NC_008545.1_Bcenocepacia_Environment_AD978_r1_x8:0.0000028177)86/100:0.4127618395,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r2:0.6160559007)91.6/99:0.8291324946,(PROTOTIPO_MOBP_1:0.4085400639,PROTOTIPO_MOBP_2:0.2506489799)86/98:0.7426936465)90.1/97:0.9577792343)20/64:0.0906809593,(CP000620.1_Bvietnamiensis_Environment_AD398_r1:1.2784632469,(((NZ_CP155791.1_Bcenocepacia_Clinic_AD978_r1:0.3995629816,PROTOTIPO_MOBH_2:0.1579451554)56.2/80:0.1611846792,((Reutropha_2_WP_454752302.1:0.0251978909,Reutropha_3_XYJ53986.1:0.0911083381)99.3/99:0.7654776424,(Azoarcus_2_WP_164844419.1:0.0000010000,Azoarcus_3_WP_050416219.1:0.0000010000)98.7/100:0.6259301215)44.7/72:0.1444392025)91/93:0.5865438931,PROTOTIPO_MOBH_1:1.0484513143)82.4/91:0.4242586890)37.7/80:0.3479911687)79.7/89:0.3383443147,(NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6:0.0813651488,NZ_CP091649.1_Baenigmatica_Environment_AE415_r1:0.0113071241)90.5/98:0.5069045435)97.4/100:0.8531323032,(NZ_CP013369.1_Bubonensis_Environment_AD974_r1:0.0462576785,NZ_CP013415.1_Bubonensis_Environment_AD975_r2:0.0000022721)77.5/100:0.1683707606)97.5/100:0.4805583893,NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2:0.0000010000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -10036.831743
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2
+|
+|                                                                +--AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4
+|                                                             +--| (100)
+|                                                             |  +--NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1
+|                                                          +--| (100)
+|                                                          |  +--NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r1_x2
+|                                                       +--| (100)
+|                                                       |  |  +--NZ_CP013369.1_Bubonensis_Environment_AD974_r2
+|                                                       |  +--| (100)
+|                                                       |     +--NZ_CP013415.1_Bubonensis_Environment_AD975_r1
+|                                                    +--| (92)
+|                                                    |  |              +--LR890526.1_Bcepacia_Clinic_AD979_r2_x9
+|                                                    |  |           +--| (28)
+|                                                    |  |           |  +--NZ_CP060042.1_Bcenocepacia_Environment_AD978_r1
+|                                                    |  |        +--| (48)
+|                                                    |  |        |  |        +**NC_008545.1_Bcenocepacia_Environment_AD978_r2
+|                                                    |  |        |  |     +**|
+|                                                    |  |        |  |     |  +**NZ_CP152372.1_Bambifaria_Environment_AD978_r2
+|                                                    |  |        |  |  +--|
+|                                                    |  |        |  |  |  +**NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2
+|                                                    |  |        |  +--| (62)
+|                                                    |  |        |     +--NZ_CP132925.1_Bdolosa_Clinic_AD978_r1_x3
+|                                                    |  |     +--| (98)
+|                                                    |  |     |  +--NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2
+|                                                    |  |  +--| (92)
+|                                                    |  |  |  +--NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2
+|                                                    |  +--| (100)
+|                                                    |     +--NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r1
+|                                                 +--| (59)
+|                                                 |  |          +--AP009388.1_Bmultivorans_Environment_AE415_r1_x8
+|                                                 |  +----------| (100)
+|                                                 |             |  +--NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1
+|                                                 |             +--| (98)
+|                                                 |                +--NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1
+|                                              +--| (47)
+|                                              |  |  +------NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3
+|                                              |  +--| (60)
+|                                              |     +--------PROTOTIPO_MOBF_1
+|                                          +---| (91)
+|                                          |   |  +------Paeruginosa_1_WP_512376938.1
+|                                          |   +--| (39)
+|                                          |      +-----Paeruginosa_2_WP_511433134.1
+|                                +---------| (100)
+|                                |         +----------PROTOTIPO_MOBF_2
+|                             +--| (80)
+|                             |  |                    +--CP000443.1_Bambifaria_Environment_AA919_r1_x5
+|                             |  |                 +--| (100)
+|                             |  |                 |  +--Azoarcus_1_WP_053419395.1
+|                             |  |          +------| (100)
+|                             |  |          |      +--NC_019378.1_Bcepacia_Environment_AB592_r1
+|                             |  +----------| (100)
+|                             |             |   +------CP000620.1_Bvietnamiensis_Environment_AD398_r2
+|                             |             +---| (97)
+|                             |                 |       +--NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3
+|                             |                 |    +--| (100)
+|                             |                 |    |  +--NZ_CP102461.1_Bmultivorans_Clinic_AE415_r1
+|                             |                 +----| (100)
+|                             |                      +--Reutropha_1_WP_479947359.1
+|                          +--| (32)
+|                          |  |  +------------------NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2
+|                          |  +--| (45)
+|                          |     +--------------NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r3
+|                       +--| (65)
+|                       |  |                    +--NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1
+|                       |  |               +----| (100)
+|                       |  |               |    |     +--NZ_CP090789.1_Bvietnamiensis_Clinic_AC329_r1
+|                       |  |               |    |  +--| (86)
+|                       |  |               |    |  |  +--NZ_JAKEZW010000004.1_Bvietnamiensis_Clinic_AC329_r1
+|                       |  |               |    +--| (97)
+|                       |  |               |       +--NZ_CP092854.1_Bcontaminans_Environment_AA919_r1
+|                       |  |           +---| (98)
+|                       |  |           |   +-----NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1
+|                       |  |  +--------| (96)
+|                       |  |  |        |           +--NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |  |        |       +---| (99)
+|                       |  |  |        |       |   |     +--NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |  |        |       |   |  +--| (54)
+|                       |  |  |        |       |   |  |  +--NZ_CP158567.1_Bcepacia_Environment_AC297_r1
+|                       |  |  |        |       |   +--| (97)
+|                       |  |  |        |       |      +--NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1
+|                       |  |  |        |   +---| (100)
+|                       |  |  |        |   |   +--Paeruginosa_3_WP_511411548.1
+|                       |  |  |        +---| (84)
+|                       |  |  |            |     +----PROTOTIPO_MOBQ_1
+|                       |  |  |            +-----| (100)
+|                       |  |  |                  +-------PROTOTIPO_MOBQ_2
+|                       |  +--| (71)
+|                       |     +----------------------NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r2
+|                    +--| (64)
+|                    |  |                              +--LR890526.1_Bcepacia_Clinic_AD979_r1_x9
+|                    |  |                           +--| (100)
+|                    |  |                           |  +--NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2
+|                    |  |                      +----| (100)
+|                    |  |                      |    +--NC_008545.1_Bcenocepacia_Environment_AD978_r1_x8
+|                    |  |           +----------| (99)
+|                    |  |           |          +-------NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r2
+|                    |  +-----------| (97)
+|                    |              |        +----PROTOTIPO_MOBP_1
+|                    |              +--------| (98)
+|                    |                       +--PROTOTIPO_MOBP_2
+|                +---| (89)
+|                |   |   +---------------CP000620.1_Bvietnamiensis_Environment_AD398_r1
+|                |   +---| (80)
+|                |       |              +----NZ_CP155791.1_Bcenocepacia_Clinic_AD978_r1
+|                |       |           +--| (80)
+|                |       |           |  +--PROTOTIPO_MOBH_2
+|                |       |    +------| (93)
+|                |       |    |      |            +--Reutropha_2_WP_454752302.1
+|                |       |    |      |  +---------| (99)
+|                |       |    |      |  |         +--Reutropha_3_XYJ53986.1
+|                |       |    |      +--| (72)
+|                |       |    |         |       +--Azoarcus_2_WP_164844419.1
+|                |       |    |         +-------| (100)
+|                |       |    |                 +--Azoarcus_3_WP_050416219.1
+|                |       +----| (91)
+|                |            +------------PROTOTIPO_MOBH_1
+|     +----------| (100)
+|     |          |     +--NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6
+|     |          +-----| (98)
+|     |                +--NZ_CP091649.1_Baenigmatica_Environment_AE415_r1
++-----| (100)
+|     |  +--NZ_CP013369.1_Bubonensis_Environment_AD974_r1
+|     +--| (100)
+|        +--NZ_CP013415.1_Bubonensis_Environment_AD975_r2
+|
++--NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2
+
+
+Consensus tree in newick format: 
+
+(AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2:0.0000025412,(((((((((((((((AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4:0.0081599692,NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1:0.0169005014)100:0.0215914205,NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r1_x2:0.0779089063)100:0.1275107325,(NZ_CP013369.1_Bubonensis_Environment_AD974_r2:0.0000025412,NZ_CP013415.1_Bubonensis_Environment_AD975_r1:0.0127047154)100:0.1675332109)100:0.1760968425,(((((LR890526.1_Bcepacia_Clinic_AD979_r2_x9:0.0061359761,NZ_CP060042.1_Bcenocepacia_Environment_AD978_r1:0.0061726242)28:0.0000025412,(((NC_008545.1_Bcenocepacia_Environment_AD978_r2:0.0000000000,NZ_CP152372.1_Bambifaria_Environment_AD978_r2:0.0000000000):0.0000000000,NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2:0.0000000000):0.0000025412,NZ_CP132925.1_Bdolosa_Clinic_AD978_r1_x3:0.0000025412)62:0.0000025412)48:0.0000025412,NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2:0.0184934127)98:0.0215385308,NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2:0.0038284805)92:0.0330974600,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r1:0.0172234133)100:0.2849098220)92:0.1777290067,(AP009388.1_Bmultivorans_Environment_AE415_r1_x8:0.0189797710,(NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1:0.0000025595,NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1:0.0000025412)98:0.0076010617)100:0.8373680034)59:0.0871115596,(NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3:0.5577034194,PROTOTIPO_MOBF_1:0.6863653293)60:0.1202029009)47:0.0656785458,(Paeruginosa_1_WP_512376938.1:0.5395982700,Paeruginosa_2_WP_511433134.1:0.4993164358)39:0.0848880077)91:0.3400763205,PROTOTIPO_MOBF_2:0.8424435110)100:0.7586212020,(((CP000443.1_Bambifaria_Environment_AA919_r1_x5:0.1202697243,Azoarcus_1_WP_053419395.1:0.1526909071)100:0.1489036188,NC_019378.1_Bcepacia_Environment_AB592_r1:0.1325662334)100:0.5639236049,(CP000620.1_Bvietnamiensis_Environment_AD398_r2:0.5697873475,((NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3:0.0260006428,NZ_CP102461.1_Bmultivorans_Clinic_AE415_r1:0.0061978305)100:0.2886057152,Reutropha_1_WP_479947359.1:0.2783358683)100:0.4472306853)97:0.3043000970)100:0.8539820995)80:0.1708175091,(NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2:1.4864647927,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r3:1.1677851430)45:0.1663104128)32:0.2132304865,((((NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1:0.0292696225,((NZ_CP090789.1_Bvietnamiensis_Clinic_AC329_r1:0.0000025412,NZ_JAKEZW010000004.1_Bvietnamiensis_Clinic_AC329_r1:0.0000025412)86:0.0000025412,NZ_CP092854.1_Bcontaminans_Environment_AA919_r1:0.0137502569)97:0.0126757127)100:0.4455075111,NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1:0.4866956166)98:0.3035008864,(((NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1:0.0499083237,((NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1:0.0000025412,NZ_CP158567.1_Bcepacia_Environment_AC297_r1:0.0000025412)54:0.0000025412,NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1:0.0000025412)97:0.0311791723)99:0.3662627377,Paeruginosa_3_WP_511411548.1:0.2656014795)100:0.3701060474,(PROTOTIPO_MOBQ_1:0.4320488422,PROTOTIPO_MOBQ_2:0.6727379266)100:0.5081604822)84:0.3039128273)96:0.7004196604,NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r2:1.8044888510)71:0.2985152076)65:0.2289783999,((((LR890526.1_Bcepacia_Clinic_AD979_r1_x9:0.0000025412,NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2:0.0000025412)100:0.0153999070,NC_008545.1_Bcenocepacia_Environment_AD978_r1_x8:0.0000026537)100:0.4154320993,NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r2:0.6135120025)99:0.8412918139,(PROTOTIPO_MOBP_1:0.4233957592,PROTOTIPO_MOBP_2:0.2353357246)98:0.7369078030)97:0.9823774124)64:0.1129992398,(CP000620.1_Bvietnamiensis_Environment_AD398_r1:1.2587317502,(((NZ_CP155791.1_Bcenocepacia_Clinic_AD978_r1:0.4004834252,PROTOTIPO_MOBH_2:0.1568545330)80:0.1600632560,((Reutropha_2_WP_454752302.1:0.0258909861,Reutropha_3_XYJ53986.1:0.0902603451)99:0.7656669173,(Azoarcus_2_WP_164844419.1:0.0000025412,Azoarcus_3_WP_050416219.1:0.0000025412)100:0.6231240246)72:0.1478516119)93:0.5860395759,PROTOTIPO_MOBH_1:1.0500171479)91:0.4472377270)80:0.3093441076)89:0.3619474268,(NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6:0.0805558327,NZ_CP091649.1_Baenigmatica_Environment_AE415_r1:0.0120856731)98:0.4839760728)100:0.8613940370,(NZ_CP013369.1_Bubonensis_Environment_AD974_r1:0.0462361374,NZ_CP013415.1_Bubonensis_Environment_AD975_r2:0.0000025473)100:0.1707044959)100:0.4779314855,NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2:0.0000025412);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t arbol/relaxasas.treefile -m "Q.PFAM+G4{6.66242}" --length 159
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s arbol/relaxasas.trim.aln --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s arbol/relaxasas.trim.aln --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Oct 13 09:02:45 2026
+Total CPU time used: 392.126684 seconds (0h:6m:32s)
+Total wall-clock time used: 397.4056211 seconds (0h:6m:37s)
+

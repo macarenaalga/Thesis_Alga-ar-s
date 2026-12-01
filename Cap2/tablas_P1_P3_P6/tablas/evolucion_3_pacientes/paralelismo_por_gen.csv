@@ -1,0 +1,52 @@
+Paciente,Locus,Gen (eggNOG),Producto,Eventos,Largo (pb),Esperados,p (Poisson),q (BH),Frameshift en homopolímero,Cambios (aislamientos)
+P1,EGOGGF_05044,acrR,TetR family regulatory protein,2,642,0.007,2.6e-05,0.19,0,p.Ser135_Glu136delinsArg (P1.4); p.Lys152_Leu158del (P1.5)
+P1,EGOGGF_00526,,Nitrilotriacetate monooxygenase component A,2,1407,0.016,0.00012,0.46,0,"p.Ala462_Ala464dup (P1.10,P1.7); p.Ala459_Ala464dup (P1.9)"
+P1,EGOGGF_05126,,Adhesin,3,12927,0.146,0.00047,1.0,0,p.Lys2384Glu (P1.4); p.Ile988Val (P1.8); p.Ser2409Thr (P1.12)
+P3,FFMONN_04960,,N-terminal cleavage protein,3,408,0.029,4.1e-06,0.03,2,p.Thr132fs (P3.6); p.Thr132fs (P3.8); p.Gly131dup (P3.10)
+P3,FFMONN_03307,,Integral membrane bound transporter domain-co,4,2067,0.148,1.8e-05,0.065,0,"p.Ser349_Ala350insThrAlaSerThrAlaSer (P3.1); p.Leu608Phe (P3.10,P3.6,P3.8); p.Thr341_Ser349del (P3.6); p.Leu605Pro (P3.10)"
+P3,FFMONN_07286,,NodB-like y domain-containing protein,3,894,0.064,4.2e-05,0.1,2,"p.Pro12Leu (P3.10,P3.6,P3.8); p.Phe294fs (P3.10); p.Ala164fs (P3.10)"
+P3,FFMONN_05161,,Porin domain-containing protein,3,1152,0.083,8.8e-05,0.16,0,"p.Gly213Asp (P3.6,P3.8); p.Asn148Ser (P3.10,P3.6,P3.8); p.Gly124Arg (P3.10,P3.6,P3.8)"
+P3,FFMONN_06318,,MFS transporter,3,1320,0.095,0.00013,0.19,2,p.Ala204fs (P3.6); p.Gly203dup (P3.8); p.Ala204fs (P3.10)
+P3,FFMONN_04097,secA,Preprotein translocase subunit SecA,2,264,0.019,0.00018,0.2,2,"p.Ala16fs (P3.6,P3.8); p.Ala16fs (P3.10)"
+P3,FFMONN_05163,,Bacteriophage protein,2,273,0.02,0.00019,0.2,2,"p.Asn72fs (P3.6,P3.8); p.Asn72fs (P3.10)"
+P3,FFMONN_07100,,hypothetical protein,2,702,0.05,0.0012,0.96,0,"p.Phe102Leu (P3.1); p.Glu105Asp (P3.1,P3.10,P3.8)"
+P3,FFMONN_00184,,HTH luxR-type domain-containing protein,2,714,0.051,0.0013,0.96,0,"p.Leu37Pro (P3.10,P3.6,P3.8); p.Val32Ala (P3.8)"
+P3,FFMONN_02154,,hypothetical protein,2,729,0.052,0.0013,0.96,0,p.Val115Ile (P3.6); p.Asn113Asp (P3.6)
+P3,FFMONN_02838,,HTH-type transcriptional regulator TsaQ1/TsaQ,2,825,0.059,0.0017,1.0,0,p.Leu253Pro (P3.8); p.Leu124fs (P3.10)
+P3,FFMONN_00314,proW,Glycine betaine/L-proline transport system pe,2,888,0.064,0.0019,1.0,2,"p.Ala113fs (P3.10,P3.6); p.Ala113fs (P3.8)"
+P3,FFMONN_07117,,DUF2339 domain-containing protein,3,3414,0.245,0.002,1.0,2,"p.Ala192fs (P3.10,P3.6,P3.8); p.Gly55fs (P3.6,P3.8); p.Pro54dup (P3.10)"
+P3,FFMONN_05038,gmd,"GDP-mannose 4,6-dehydratase",2,1041,0.075,0.0026,1.0,0,"p.Thr37Ala (P3.10,P3.6,P3.8); p.Ala20Ser (P3.10)"
+P3,FFMONN_07354,tyrB,Aspartate aminotransferase,2,1200,0.086,0.0035,1.0,0,"p.Val242Ala (P3.10,P3.6,P3.8); p.Ser166Pro (P3.10)"
+P3,FFMONN_04029,pcaF,Beta-ketoadipyl-CoA thiolase,2,1203,0.086,0.0035,1.0,1,"p.Val81Ala (P3.10,P3.6,P3.8); p.Gln196fs (P3.10,P3.6,P3.8)"
+P3,FFMONN_02402,dapC,Aminotransferase,2,1233,0.088,0.0037,1.0,0,"p.Ser78Pro (P3.10,P3.6,P3.8); p.Thr69Ala (P3.10)"
+P3,FFMONN_03331,,3-phenylpropionate/cinnamic acid dioxygenase ,2,1245,0.089,0.0038,1.0,0,"p.Thr172Ala (P3.10,P3.6,P3.8); p.Asp212Gly (P3.10,P3.6,P3.8)"
+P3,FFMONN_05379,,Bacterial virulence domain-containing protein,2,1281,0.092,0.004,1.0,0,"p.Thr192Ala (P3.10,P3.6,P3.8); p.Leu255Pro (P3.10)"
+P3,FFMONN_07216,yeiA,dihydrouracil dehydrogenase (NAD(+)),2,1317,0.094,0.0042,1.0,0,"p.Asp343Gly (P3.10,P3.6,P3.8); p.Tyr310Cys (P3.6)"
+P3,FFMONN_05089,,MFS transporter,2,1323,0.095,0.0042,1.0,1,"p.Leu85fs (P3.10,P3.6,P3.8); p.Thr374Ala (P3.6)"
+P3,FFMONN_00840,,Cytochrome c domain-containing protein,2,1398,0.1,0.0047,1.0,1,"p.Pro447fs (P3.10,P3.6,P3.8); p.Gly268Ser (P3.10,P3.6,P3.8)"
+P3,FFMONN_03915,fliK,Flagellar hook-length control protein FliK,2,1407,0.101,0.0048,1.0,0,"p.Val295Ala (P3.6); p.His440Arg (P3.10,P3.6,P3.8)"
+P3,FFMONN_05035,manC,mannose-1-phosphate guanylyltransferase,2,1446,0.104,0.005,1.0,0,"p.Gly204Arg (P3.10,P3.6,P3.8); p.Lys29Arg (P3.10)"
+P3,FFMONN_05415,,3-oxosteroid 1-dehydrogenase,2,1758,0.126,0.0073,1.0,0,p.Thr111Ala (P3.8); p.Val342Ala (P3.8)
+P3,FFMONN_02710,glmS,Glutamine--fructose-6-phosphate aminotransfer,2,1818,0.13,0.0078,1.0,0," (P3.6);  (P3.10,P3.8)"
+P3,FFMONN_05044,capD,UDP-N-acetyl-alpha-D-glucosamine C6 dehydrata,2,1893,0.136,0.0084,1.0,0,"p.Pro470Ala (P3.10,P3.6,P3.8); p.Gln249Arg (P3.10)"
+P3,FFMONN_02525,,Prolyl oligopeptidase,2,2115,0.152,0.01,1.0,1,"p.Leu633fs (P3.6,P3.8); p.Pro632dup (P3.10)"
+P3,FFMONN_01419,nosA,Enterobactin outer-membrane receptor,2,2133,0.153,0.011,1.0,1,"p.Glu563fs (P3.10,P3.6); p.Gly562dup (P3.8)"
+P3,FFMONN_01871,,Ferrichrome-iron receptor,2,2262,0.162,0.012,1.0,0,"p.Thr596Ala (P3.6,P3.8); p.Asp594Gly (P3.10)"
+P3,FFMONN_01143,,non-specific serine/threonine protein kinase,2,2358,0.169,0.013,1.0,0,"p.Gly17Asp (P3.10,P3.6,P3.8); p.Trp235Arg (P3.10)"
+P3,FFMONN_00756,,histidine kinase,2,2382,0.171,0.013,1.0,0,p.Val669Ala (P3.6); p.Ser434Gly (P3.10)
+P3,FFMONN_02517,fixL,oxygen sensor histidine kinase FixL,2,2517,0.18,0.014,1.0,1,"p.Arg826fs (P3.10,P3.6,P3.8); p.Val453Ala (P3.10)"
+P3,FFMONN_01904,cupB3,Usher CupB3,2,2634,0.189,0.016,1.0,2,"p.Thr40fs (P3.6); p.Ala39fs (P3.10,P3.8)"
+P3,FFMONN_04144,,Bifunctional cytochrome P450/NADPH--P450 redu,2,3192,0.229,0.023,1.0,0,"p.Cys158* (P3.6); p.Gly622Asp (P3.10,P3.6,P3.8)"
+P3,FFMONN_00453,uvrA2,UvrABC system protein A,2,5895,0.423,0.068,1.0,0,"p.Val388Gly (P3.10,P3.6,P3.8); p.Tyr49Asn (P3.10,P3.6,P3.8)"
+P6,OLGJJF_02548,,hypothetical protein,5,729,0.025,8.6e-11,6.4e-07,0,"p.Thr153Ala (P6.7); p.Leu155Phe (P6.7); p.Phe183Leu (P6.7); p.Asn113Asp (P6.10,P6.8); p.Val115Ile (P6.10,P6.8)"
+P6,OLGJJF_03753,,Adhesin,5,11619,0.404,6.4e-05,0.24,0,"p.Thr1973Ser (P6.2,P6.4,P6.5,P6.6,P6.7); p.Asp1486Glu (P6.6); p.Asp1478Glu (P6.6); p.Ala1138Pro (P6.6); p.Ala1134Thr (P6.6)"
+P6,OLGJJF_03273,,"Transcriptional regulator, HTH rrf2-type DNA-",2,456,0.016,0.00012,0.31,0,p.Ala134Val (P6.7); p.Thr54Asn (P6.10)
+P6,OLGJJF_07493,pfpI,Glutamine amidotransferase,2,582,0.02,0.0002,0.38,0,"p.Leu187Pro (P6.5,P6.6); p.Val162Ala (P6.7,P6.9)"
+P6,OLGJJF_07305,,hypothetical protein,2,702,0.024,0.00029,0.44,0,"p.Phe102Leu (P6.3,P6.4,P6.6); p.Glu105Asp (P6.3,P6.4,P6.6,P6.8)"
+P6,OLGJJF_03279,,HTH-type transcriptional regulator TsaQ1/TsaQ,2,825,0.029,0.0004,0.51,0,p.Leu124fs (P6.2); p.Trp184Arg (P6.7)
+P6,OLGJJF_04605,lptF,Lipopolysaccharide export system permease pro,2,1092,0.038,0.0007,0.75,0,"p.Met30Thr (P6.7); p.Asp207Gly (P6.7,P6.9)"
+P6,OLGJJF_03371,moeA2,Molybdopterin molybdenumtransferase,2,1299,0.045,0.00099,0.93,1,p.Arg10fs (P6.9); p.Tyr372Cys (P6.9)
+P6,OLGJJF_04937,capD,UDP-N-acetyl-alpha-D-glucosamine C6 dehydrata,2,1893,0.066,0.0021,1.0,1,"p.Gln431* (P6.3); p.Pro470fs (P6.7,P6.9)"
+P6,OLGJJF_06526,fusA,Elongation factor G,2,2103,0.073,0.0025,1.0,0,"p.Phe588Leu (P6.7,P6.9); p.Ala516Val (P6.7,P6.9)"
+P6,OLGJJF_04922,,Glycosyl transferase family 1 domain-containi,2,2232,0.078,0.0029,1.0,1,"p.Ala97Pro (P6.5,P6.6); p.His295fs (P6.7,P6.8,P6.9)"
+P6,OLGJJF_02828,orbJ,Siderophore-related non-ribosomal peptide syn,2,5001,0.174,0.013,1.0,0,"p.Gly1402Asp (P6.4); p.Ser694Gly (P6.7,P6.9)"

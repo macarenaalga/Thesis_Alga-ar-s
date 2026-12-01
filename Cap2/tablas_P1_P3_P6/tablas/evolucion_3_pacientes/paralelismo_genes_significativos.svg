@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1034.28pt" height="141.12pt" viewBox="0 0 1034.28 141.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-03T21:24:08.259206</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 141.12 
+L 1034.28 141.12 
+L 1034.28 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.4 46.8 
+L 1019.88 46.8 
+L 1019.88 66.24 
+L 14.4 66.24 
+z
+" clip-path="url(#p49004f98bd)" style="fill: #f0efec"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 14.4 85.68 
+L 1019.88 85.68 
+" clip-path="url(#p49004f98bd)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 14.4 105.12 
+L 1019.88 105.12 
+" clip-path="url(#p49004f98bd)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 14.4 46.8 
+L 1019.88 46.8 
+" clip-path="url(#p49004f98bd)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 14.4 66.24 
+L 1019.88 66.24 
+" clip-path="url(#p49004f98bd)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="14.4" y="31.414941" transform="rotate(-0 14.4 31.414941)">Genes con mutaciones independientes más frecuentes que lo esperado (q &lt; 0,05)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="58.590312" transform="rotate(-0 20.16 58.590312)">Paciente</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="172.8" y="58.590312" transform="rotate(-0 172.8 58.590312)">Locus</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="267.84" y="58.584609" transform="rotate(-0 267.84 58.584609)">Gen (eggNOG)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="454.68" y="58.590312" transform="rotate(-0 454.68 58.590312)">Producto</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="519.12" y="58.590312" transform="rotate(-0 519.12 58.590312)">Eventos</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="601.92" y="58.584609" transform="rotate(-0 601.92 58.584609)">Largo (pb)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="678.6" y="58.590312" transform="rotate(-0 678.6 58.590312)">Esperados</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="767.52" y="58.590312" transform="rotate(-0 767.52 58.590312)">p (Poisson)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="831.96" y="58.590312" transform="rotate(-0 831.96 58.590312)">q (BH)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="1012.68" y="58.611953" transform="rotate(-0 1012.68 58.611953)">Frameshift en homopolímero</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="78.030312" transform="rotate(-0 20.16 78.030312)">P3</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="172.8" y="78.030312" transform="rotate(-0 172.8 78.030312)">FFMONN_04960</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="454.68" y="78.030312" transform="rotate(-0 454.68 78.030312)">N-terminal cleavage protein</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="519.12" y="78.030312" transform="rotate(-0 519.12 78.030312)">3</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="601.92" y="78.030312" transform="rotate(-0 601.92 78.030312)">408</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="678.6" y="78.030312" transform="rotate(-0 678.6 78.030312)">0,03</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="767.52" y="78.030312" transform="rotate(-0 767.52 78.030312)">4,1e-06</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="831.96" y="78.030312" transform="rotate(-0 831.96 78.030312)">0,03</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="1012.68" y="78.030312" transform="rotate(-0 1012.68 78.030312)">2</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="97.470312" transform="rotate(-0 20.16 97.470312)">P6</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="172.8" y="97.470312" transform="rotate(-0 172.8 97.470312)">OLGJJF_02548</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="454.68" y="97.470312" transform="rotate(-0 454.68 97.470312)">hypothetical protein</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="519.12" y="97.470312" transform="rotate(-0 519.12 97.470312)">5</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="601.92" y="97.470312" transform="rotate(-0 601.92 97.470312)">729</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="678.6" y="97.470312" transform="rotate(-0 678.6 97.470312)">0,03</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="767.52" y="97.470312" transform="rotate(-0 767.52 97.470312)">8,6e-11</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="831.96" y="97.470312" transform="rotate(-0 831.96 97.470312)">6,4e-07</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="1012.68" y="97.470312" transform="rotate(-0 1012.68 97.470312)">0</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #6b6a63" x="14.4" y="122.80085" transform="rotate(-0 14.4 122.80085)">Eventos = variantes no sinónimas distintas (missense, nonsense, frameshift, in-frame) en el gen. Esperados: Poisson según el largo del gen. P6.8 excluido.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p49004f98bd">
+   <rect x="7.2" y="7.2" width="1019.88" height="126.72"/>
+  </clipPath>
+ </defs>
+</svg>

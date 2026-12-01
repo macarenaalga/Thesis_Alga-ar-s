@@ -1,0 +1,77 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	Especie
+COLOR	#4D64CC
+STRIP_WIDTH	25
+MARGIN	2
+BORDER_WIDTH	0.5
+SHOW_STRIP_LABELS	0
+LEGEND_TITLE	Especie
+LEGEND_SHAPES	1	1	1	1	1	1	1	1	1	1	1	1
+LEGEND_COLORS	#CC4D4D	#CC924D	#C0CC4D	#7BCC4D	#4DCC64	#4DCCA9	#4DA9CC	#4D64CC	#7B4DCC	#C04DCC	#CC4D92	#BDC3C7
+LEGEND_LABELS	Burkholderia aenigmatica	Burkholderia ambifaria	Burkholderia cenocepacia	Burkholderia cepacia	Burkholderia contaminans	Burkholderia dolosa	Burkholderia multivorans	Burkholderia pseudomultivorans	Burkholderia pyrrocinia	Burkholderia ubonensis	Burkholderia vietnamiensis	referencia
+DATA
+AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2	#C0CC4D	Burkholderia cenocepacia
+AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4	#C0CC4D	Burkholderia cenocepacia
+AP009388.1_Bmultivorans_Environment_AE415_r1_x8	#4DA9CC	Burkholderia multivorans
+Azoarcus_1_WP_053419395.1	#BDC3C7	referencia
+Azoarcus_2_WP_164844419.1	#BDC3C7	referencia
+Azoarcus_3_WP_050416219.1	#BDC3C7	referencia
+CP000443.1_Bambifaria_Environment_AA919_r1_x5	#CC924D	Burkholderia ambifaria
+CP000620.1_Bvietnamiensis_Environment_AD398_r1	#CC4D92	Burkholderia vietnamiensis
+CP000620.1_Bvietnamiensis_Environment_AD398_r2	#CC4D92	Burkholderia vietnamiensis
+LR890526.1_Bcepacia_Clinic_AD979_r1_x9	#7BCC4D	Burkholderia cepacia
+LR890526.1_Bcepacia_Clinic_AD979_r2_x9	#7BCC4D	Burkholderia cepacia
+NC_008545.1_Bcenocepacia_Environment_AD978_r1_x8	#C0CC4D	Burkholderia cenocepacia
+NC_008545.1_Bcenocepacia_Environment_AD978_r2	#C0CC4D	Burkholderia cenocepacia
+NC_019378.1_Bcepacia_Environment_AB592_r1	#7BCC4D	Burkholderia cepacia
+NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3	#CC4D92	Burkholderia vietnamiensis
+NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1	#7B4DCC	Burkholderia pyrrocinia
+NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2	#7B4DCC	Burkholderia pyrrocinia
+NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2	#C0CC4D	Burkholderia cenocepacia
+NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2	#C0CC4D	Burkholderia cenocepacia
+NZ_CP013369.1_Bubonensis_Environment_AD974_r1	#C04DCC	Burkholderia ubonensis
+NZ_CP013369.1_Bubonensis_Environment_AD974_r2	#C04DCC	Burkholderia ubonensis
+NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1	#4D64CC	Burkholderia pseudomultivorans
+NZ_CP013415.1_Bubonensis_Environment_AD975_r1	#C04DCC	Burkholderia ubonensis
+NZ_CP013415.1_Bubonensis_Environment_AD975_r2	#C04DCC	Burkholderia ubonensis
+NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1	#C0CC4D	Burkholderia cenocepacia
+NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1	#4DA9CC	Burkholderia multivorans
+NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3	#4DCC64	Burkholderia contaminans
+NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1	#4DA9CC	Burkholderia multivorans
+NZ_CP060042.1_Bcenocepacia_Environment_AD978_r1	#C0CC4D	Burkholderia cenocepacia
+NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6	#4DCC64	Burkholderia contaminans
+NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2	#4DCC64	Burkholderia contaminans
+NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r1_x2	#C0CC4D	Burkholderia cenocepacia
+NZ_CP073671.1_Bcenocepacia_Clinic_AD976_r2	#C0CC4D	Burkholderia cenocepacia
+NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1	#C0CC4D	Burkholderia cenocepacia
+NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1	#C0CC4D	Burkholderia cenocepacia
+NZ_CP090789.1_Bvietnamiensis_Clinic_AC329_r1	#CC4D92	Burkholderia vietnamiensis
+NZ_CP091649.1_Baenigmatica_Environment_AE415_r1	#CC4D4D	Burkholderia aenigmatica
+NZ_CP092854.1_Bcontaminans_Environment_AA919_r1	#4DCC64	Burkholderia contaminans
+NZ_CP102461.1_Bmultivorans_Clinic_AE415_r1	#4DA9CC	Burkholderia multivorans
+NZ_CP132925.1_Bdolosa_Clinic_AD978_r1_x3	#4DCCA9	Burkholderia dolosa
+NZ_CP152372.1_Bambifaria_Environment_AD978_r2	#CC924D	Burkholderia ambifaria
+NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2	#C0CC4D	Burkholderia cenocepacia
+NZ_CP155791.1_Bcenocepacia_Clinic_AD978_r1	#C0CC4D	Burkholderia cenocepacia
+NZ_CP158567.1_Bcepacia_Environment_AC297_r1	#7BCC4D	Burkholderia cepacia
+NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2	#C0CC4D	Burkholderia cenocepacia
+NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1	#4DA9CC	Burkholderia multivorans
+NZ_JAKEZW010000004.1_Bvietnamiensis_Clinic_AC329_r1	#CC4D92	Burkholderia vietnamiensis
+NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r1	#7BCC4D	Burkholderia cepacia
+NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r2	#7BCC4D	Burkholderia cepacia
+NZ_QXCU01000003.1_Bcepacia_Clinic_AD977_r3	#7BCC4D	Burkholderia cepacia
+PROTOTIPO_MOBF_1	#BDC3C7	referencia
+PROTOTIPO_MOBF_2	#BDC3C7	referencia
+PROTOTIPO_MOBH_1	#BDC3C7	referencia
+PROTOTIPO_MOBH_2	#BDC3C7	referencia
+PROTOTIPO_MOBP_1	#BDC3C7	referencia
+PROTOTIPO_MOBP_2	#BDC3C7	referencia
+PROTOTIPO_MOBQ_1	#BDC3C7	referencia
+PROTOTIPO_MOBQ_2	#BDC3C7	referencia
+Paeruginosa_1_WP_512376938.1	#BDC3C7	referencia
+Paeruginosa_2_WP_511433134.1	#BDC3C7	referencia
+Paeruginosa_3_WP_511411548.1	#BDC3C7	referencia
+Reutropha_1_WP_479947359.1	#BDC3C7	referencia
+Reutropha_2_WP_454752302.1	#BDC3C7	referencia
+Reutropha_3_XYJ53986.1	#BDC3C7	referencia

@@ -1,0 +1,11 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    quimica-desktop (AVX, 7 GB RAM)
+Command: iqtree -s arbol/relaxasas.trim.aln -m MFP -bb 1000 --alrt 1000 -T 8 --prefix arbol/relaxasas -redo
+Seed:    384324 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Oct 13 08:17:58 2026
+Kernel:  AVX - 8 threads (4 CPU cores detected)
+ERROR: You have specified more threads than CPU cores available

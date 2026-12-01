@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="717.84pt" height="471.6pt" viewBox="0 0 717.84 471.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-03T21:23:21.417283</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 471.6 
+L 717.84 471.6 
+L 717.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 14.4 46.8 
+L 703.44 46.8 
+L 703.44 66.24 
+L 14.4 66.24 
+z
+" clip-path="url(#pf75e74a839)" style="fill: #f0efec"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 14.4 85.68 
+L 703.44 85.68 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 14.4 105.12 
+L 703.44 105.12 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 14.4 124.56 
+L 703.44 124.56 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 14.4 144 
+L 703.44 144 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 14.4 163.44 
+L 703.44 163.44 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 14.4 182.88 
+L 703.44 182.88 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 14.4 202.32 
+L 703.44 202.32 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 14.4 221.76 
+L 703.44 221.76 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 14.4 241.2 
+L 703.44 241.2 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 14.4 260.64 
+L 703.44 260.64 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 14.4 280.08 
+L 703.44 280.08 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 14.4 299.52 
+L 703.44 299.52 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 14.4 318.96 
+L 703.44 318.96 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 14.4 338.4 
+L 703.44 338.4 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 14.4 357.84 
+L 703.44 357.84 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 14.4 377.28 
+L 703.44 377.28 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 14.4 396.72 
+L 703.44 396.72 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 14.4 416.16 
+L 703.44 416.16 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #c3c2b7; stroke-width: 0.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 14.4 435.6 
+L 703.44 435.6 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 14.4 46.8 
+L 703.44 46.8 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 14.4 66.24 
+L 703.44 66.24 
+" clip-path="url(#pf75e74a839)" style="fill: none; stroke: #1f1f1e; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="14.4" y="31.414941" transform="rotate(-0 14.4 31.414941)">P6 · Recombinación por rama (Gubbins 3.4)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="58.590312" transform="rotate(-0 20.16 58.590312)">Rama</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="58.590312" transform="rotate(-0 153.36 58.590312)">SNPs totales</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="58.611953" transform="rotate(-0 306 58.611953)">Fuera de recombinación</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="58.611953" transform="rotate(-0 464.76 58.611953)">Dentro de recombinación</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="58.590312" transform="rotate(-0 525.6 58.590312)">Bloques</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="58.590312" transform="rotate(-0 653.76 58.590312)">Bases recombinadas</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="58.590312" transform="rotate(-0 696.24 58.590312)">r/m</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="78.030312" transform="rotate(-0 20.16 78.030312)">P6.1</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="78.030312" transform="rotate(-0 153.36 78.030312)">11</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="78.030312" transform="rotate(-0 306 78.030312)">4</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="78.030312" transform="rotate(-0 464.76 78.030312)">7</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="78.030312" transform="rotate(-0 525.6 78.030312)">1</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="78.030312" transform="rotate(-0 653.76 78.030312)">7.594</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="78.030312" transform="rotate(-0 696.24 78.030312)">1,75</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="97.470312" transform="rotate(-0 20.16 97.470312)">P6.2</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="97.470312" transform="rotate(-0 153.36 97.470312)">0</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="97.470312" transform="rotate(-0 306 97.470312)">0</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="97.470312" transform="rotate(-0 464.76 97.470312)">0</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="97.470312" transform="rotate(-0 525.6 97.470312)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="97.470312" transform="rotate(-0 653.76 97.470312)">0</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="97.470312" transform="rotate(-0 696.24 97.470312)">0,00</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="116.910313" transform="rotate(-0 20.16 116.910313)">P6.3</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="116.910313" transform="rotate(-0 153.36 116.910313)">48</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="116.910313" transform="rotate(-0 306 116.910313)">34</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="116.910313" transform="rotate(-0 464.76 116.910313)">14</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="116.910313" transform="rotate(-0 525.6 116.910313)">2</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="116.910313" transform="rotate(-0 653.76 116.910313)">1.024</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="116.910313" transform="rotate(-0 696.24 116.910313)">0,41</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="136.350312" transform="rotate(-0 20.16 136.350312)">P6.4</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="136.350312" transform="rotate(-0 153.36 136.350312)">10</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="136.350312" transform="rotate(-0 306 136.350312)">6</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="136.350312" transform="rotate(-0 464.76 136.350312)">4</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="136.350312" transform="rotate(-0 525.6 136.350312)">1</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="136.350312" transform="rotate(-0 653.76 136.350312)">151</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="136.350312" transform="rotate(-0 696.24 136.350312)">0,67</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="155.790313" transform="rotate(-0 20.16 155.790313)">P6.5</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="155.790313" transform="rotate(-0 153.36 155.790313)">5</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="155.790313" transform="rotate(-0 306 155.790313)">5</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="155.790313" transform="rotate(-0 464.76 155.790313)">0</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="155.790313" transform="rotate(-0 525.6 155.790313)">0</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="155.790313" transform="rotate(-0 653.76 155.790313)">0</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="155.790313" transform="rotate(-0 696.24 155.790313)">0,00</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="175.230312" transform="rotate(-0 20.16 175.230312)">P6.6</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="175.230312" transform="rotate(-0 153.36 175.230312)">31</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="175.230312" transform="rotate(-0 306 175.230312)">7</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="175.230312" transform="rotate(-0 464.76 175.230312)">24</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="175.230312" transform="rotate(-0 525.6 175.230312)">3</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="175.230312" transform="rotate(-0 653.76 175.230312)">3.031</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="175.230312" transform="rotate(-0 696.24 175.230312)">3,43</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="194.670313" transform="rotate(-0 20.16 194.670313)">P6.7</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="194.670313" transform="rotate(-0 153.36 194.670313)">46</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="194.670313" transform="rotate(-0 306 194.670313)">30</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="194.670313" transform="rotate(-0 464.76 194.670313)">16</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="194.670313" transform="rotate(-0 525.6 194.670313)">1</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="194.670313" transform="rotate(-0 653.76 194.670313)">4.178</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="194.670313" transform="rotate(-0 696.24 194.670313)">0,53</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="214.110312" transform="rotate(-0 20.16 214.110312)">P6.8</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="214.110312" transform="rotate(-0 153.36 214.110312)">0</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="214.110312" transform="rotate(-0 306 214.110312)">0</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="214.110312" transform="rotate(-0 464.76 214.110312)">0</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="214.110312" transform="rotate(-0 525.6 214.110312)">0</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="214.110312" transform="rotate(-0 653.76 214.110312)">0</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="214.110312" transform="rotate(-0 696.24 214.110312)">0,00</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="233.550313" transform="rotate(-0 20.16 233.550313)">P6.9</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="233.550313" transform="rotate(-0 153.36 233.550313)">102</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="233.550313" transform="rotate(-0 306 233.550313)">77</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="233.550313" transform="rotate(-0 464.76 233.550313)">25</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="233.550313" transform="rotate(-0 525.6 233.550313)">1</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="233.550313" transform="rotate(-0 653.76 233.550313)">3.012</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="233.550313" transform="rotate(-0 696.24 233.550313)">0,32</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="252.990312" transform="rotate(-0 20.16 252.990312)">P6.10</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="252.990312" transform="rotate(-0 153.36 252.990312)">2</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="252.990312" transform="rotate(-0 306 252.990312)">2</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="252.990312" transform="rotate(-0 464.76 252.990312)">0</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="252.990312" transform="rotate(-0 525.6 252.990312)">0</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="252.990312" transform="rotate(-0 653.76 252.990312)">0</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="252.990312" transform="rotate(-0 696.24 252.990312)">0,00</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="272.430313" transform="rotate(-0 20.16 272.430313)">Nodo 1</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="272.430313" transform="rotate(-0 153.36 272.430313)">9</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="272.430313" transform="rotate(-0 306 272.430313)">9</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="272.430313" transform="rotate(-0 464.76 272.430313)">0</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="272.430313" transform="rotate(-0 525.6 272.430313)">0</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="272.430313" transform="rotate(-0 653.76 272.430313)">0</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="272.430313" transform="rotate(-0 696.24 272.430313)">0,00</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="291.870312" transform="rotate(-0 20.16 291.870312)">Nodo 2</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="291.870312" transform="rotate(-0 153.36 291.870312)">101</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="291.870312" transform="rotate(-0 306 291.870312)">101</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="291.870312" transform="rotate(-0 464.76 291.870312)">0</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="291.870312" transform="rotate(-0 525.6 291.870312)">0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="291.870312" transform="rotate(-0 653.76 291.870312)">0</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="291.870312" transform="rotate(-0 696.24 291.870312)">0,00</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="311.310313" transform="rotate(-0 20.16 311.310313)">Nodo 3</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="311.310313" transform="rotate(-0 153.36 311.310313)">17</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="311.310313" transform="rotate(-0 306 311.310313)">17</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="311.310313" transform="rotate(-0 464.76 311.310313)">0</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="311.310313" transform="rotate(-0 525.6 311.310313)">0</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="311.310313" transform="rotate(-0 653.76 311.310313)">0</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="311.310313" transform="rotate(-0 696.24 311.310313)">0,00</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="330.750313" transform="rotate(-0 20.16 330.750313)">Nodo 4</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="330.750313" transform="rotate(-0 153.36 330.750313)">0</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="330.750313" transform="rotate(-0 306 330.750313)">0</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="330.750313" transform="rotate(-0 464.76 330.750313)">0</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="330.750313" transform="rotate(-0 525.6 330.750313)">0</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="330.750313" transform="rotate(-0 653.76 330.750313)">0</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="330.750313" transform="rotate(-0 696.24 330.750313)">0,00</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="350.190313" transform="rotate(-0 20.16 350.190313)">Nodo 5</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="350.190313" transform="rotate(-0 153.36 350.190313)">2</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="350.190313" transform="rotate(-0 306 350.190313)">2</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="350.190313" transform="rotate(-0 464.76 350.190313)">0</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="350.190313" transform="rotate(-0 525.6 350.190313)">0</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="350.190313" transform="rotate(-0 653.76 350.190313)">0</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="350.190313" transform="rotate(-0 696.24 350.190313)">0,00</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="369.630313" transform="rotate(-0 20.16 369.630313)">Nodo 6</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="369.630313" transform="rotate(-0 153.36 369.630313)">32</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="369.630313" transform="rotate(-0 306 369.630313)">11</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="369.630313" transform="rotate(-0 464.76 369.630313)">21</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="369.630313" transform="rotate(-0 525.6 369.630313)">1</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="369.630313" transform="rotate(-0 653.76 369.630313)">1.072</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="369.630313" transform="rotate(-0 696.24 369.630313)">1,91</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="389.070312" transform="rotate(-0 20.16 389.070312)">Nodo 7</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="389.070312" transform="rotate(-0 153.36 389.070312)">14</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="389.070312" transform="rotate(-0 306 389.070312)">7</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="389.070312" transform="rotate(-0 464.76 389.070312)">7</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="389.070312" transform="rotate(-0 525.6 389.070312)">1</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="389.070312" transform="rotate(-0 653.76 389.070312)">3.592</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="389.070312" transform="rotate(-0 696.24 389.070312)">1,00</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="408.510312" transform="rotate(-0 20.16 408.510312)">Nodo 8</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="408.510312" transform="rotate(-0 153.36 408.510312)">615</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="408.510312" transform="rotate(-0 306 408.510312)">607</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="408.510312" transform="rotate(-0 464.76 408.510312)">8</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="408.510312" transform="rotate(-0 525.6 408.510312)">2</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="408.510312" transform="rotate(-0 653.76 408.510312)">326</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="408.510312" transform="rotate(-0 696.24 408.510312)">0,01</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f1f1e" x="20.16" y="427.950312" transform="rotate(-0 20.16 427.950312)">Nodo 9</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="153.36" y="427.950312" transform="rotate(-0 153.36 427.950312)">0</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="306" y="427.950312" transform="rotate(-0 306 427.950312)">0</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="464.76" y="427.950312" transform="rotate(-0 464.76 427.950312)">0</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="525.6" y="427.950312" transform="rotate(-0 525.6 427.950312)">0</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="653.76" y="427.950312" transform="rotate(-0 653.76 427.950312)">0</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 8px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: end; fill: #1f1f1e" x="696.24" y="427.950312" transform="rotate(-0 696.24 427.950312)">0,00</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 7px; font-family: 'Arial', 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #6b6a63" x="14.4" y="453.28085" transform="rotate(-0 14.4 453.28085)">Nodos internos numerados según gubbins.node_labelled.final_tree.tre. r/m = SNPs dentro / fuera de recombinación.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf75e74a839">
+   <rect x="7.2" y="7.2" width="703.44" height="457.2"/>
+  </clipPath>
+ </defs>
+</svg>

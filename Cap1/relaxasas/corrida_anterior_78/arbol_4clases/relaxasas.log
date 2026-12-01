@@ -1,0 +1,227 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    quimica-desktop (AVX, 7 GB RAM)
+Command: iqtree -s arbol_4clases/relaxasas.trim.aln -m MFP -bb 1000 --alrt 1000 -T 1 --prefix arbol_4clases/relaxasas -redo
+Seed:    191771 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Oct 12 19:30:32 2026
+Kernel:  AVX - 1 threads (4 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 4 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file arbol_4clases/relaxasas.trim.aln ... Fasta format detected
+Reading fasta file: done in 0.00114489 secs using 32.67% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000279903 secs
+Alignment has 57 sequences with 86 columns, 86 distinct patterns
+86 parsimony-informative, 0 singleton sites, 0 constant sites
+                                                       Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.79086e-05 secs
+   1  AM747723.1_Bcenocepacia_Clinic_AD976_r1_x2               0.00%    passed      5.18%
+   2  AM747723.1_Bcenocepacia_Clinic_AD976_r2_x4               0.00%    passed     96.61%
+   3  AP009388.1_Bmultivorans_Environment_AE415_r1_x8          0.00%    passed     72.29%
+   4  CP000443.1_Bambifaria_Environment_AA919_r1_x5            0.00%    passed     73.74%
+   5  CP000620.1_Bvietnamiensis_Environment_AD398_r1          12.79%    passed      8.99%
+   6  CP000620.1_Bvietnamiensis_Environment_AD398_r2          24.42%    passed     80.11%
+   7  LR890526.1_Bcepacia_Clinic_AD979_r1_x9                  16.28%    passed     52.02%
+   8  LR890526.1_Bcepacia_Clinic_AD979_r2_x9                  37.21%    passed     17.40%
+   9  LR890526.1_Bcepacia_Clinic_AD979_r3_x9                   0.00%    passed     97.63%
+  10  NC_008545.1_Bcenocepacia_Environment_AD978_r1_x2        37.21%    passed     12.06%
+  11  NC_008545.1_Bcenocepacia_Environment_AD978_r2_x6        16.28%    passed     56.37%
+  12  NC_008545.1_Bcenocepacia_Environment_AD978_r3            0.00%    passed     97.63%
+  13  NC_019378.1_Bcepacia_Environment_AB592_r1                0.00%    passed     21.25%
+  14  NZ_CP009629.1_Bvietnamiensis_Environment_AC327_r1_x3    12.79%    passed     19.84%
+  15  NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r1           0.00%    passed     94.17%
+  16  NZ_CP011506.1_Bpyrrocinia_Environment_AD976_r2           0.00%    passed      5.63%
+  17  NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r1_x2           37.21%    passed      8.50%
+  18  NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r2_x2            0.00%    passed     97.54%
+  19  NZ_CP011920.1_Bcenocepacia_Clinic_AD977_r3_x2           16.28%    passed     57.89%
+  20  NZ_CP013369.1_Bubonensis_Environment_AD974_r1            0.00%    passed     53.58%
+  21  NZ_CP013369.1_Bubonensis_Environment_AD974_r2            0.00%    passed     99.32%
+  22  NZ_CP013379.1_Bpseudomultivorans_Environment_AC329_r1    0.00%    passed     79.59%
+  23  NZ_CP013415.1_Bubonensis_Environment_AD975_r1            0.00%    passed     98.69%
+  24  NZ_CP013415.1_Bubonensis_Environment_AD975_r2            0.00%    passed     47.27%
+  25  NZ_CP019671.1_Bcenocepacia_Clinic_AA469_r1              16.28%    passed     78.04%
+  26  NZ_CP046340.1_Bmultivorans_Clinic_AG590_r1               0.00%    passed     54.97%
+  27  NZ_CP046611.1_Bcontaminans_Environment_AH140_r1_x3       1.16%    passed     26.84%
+  28  NZ_CP048444.1_Bmultivorans_Clinic_AE415_r1              24.42%    passed     80.55%
+  29  NZ_CP060042.1_Bcenocepacia_Environment_AD978_r2          0.00%    passed     96.43%
+  30  NZ_CP073666.1_Bcontaminans_Clinic_AE120_r1_x6           39.53%    failed      4.18%
+  31  NZ_CP073666.1_Bcontaminans_Clinic_AE120_r2              46.51%    passed     22.88%
+  32  NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1              16.28%    passed     64.36%
+  33  NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1              16.28%    passed     64.36%
+  34  NZ_CP136806.1_Bsemiarida_Clinic_AD978_r2_x2              0.00%    passed     97.63%
+  35  NZ_CP136806.1_Bsemiarida_Clinic_AD978_r3_x2             37.21%    passed     23.16%
+  36  NZ_CP155790.1_Bcenocepacia_Clinic_AD978_r2               0.00%    passed     96.82%
+  37  NZ_CP158567.1_Bcepacia_Environment_AC297_r1              0.00%    passed     74.19%
+  38  NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2        0.00%    passed     97.63%
+  39  NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r3       37.21%    passed     31.69%
+  40  NZ_JAAEEC010000004.1_Bmultivorans_Clinic_AE415_r1        0.00%    passed     55.81%
+  41  PROTOTIPO_MOBF_1                                         5.81%    failed      0.94%
+  42  PROTOTIPO_MOBF_2                                        13.95%    passed     63.10%
+  43  PROTOTIPO_MOBP_1                                         0.00%    passed     80.02%
+  44  PROTOTIPO_MOBP_2                                         0.00%    passed     41.71%
+  45  PROTOTIPO_MOBH_1                                        12.79%    failed      1.10%
+  46  PROTOTIPO_MOBH_2                                         8.14%    passed     77.02%
+  47  PROTOTIPO_MOBQ_1                                         0.00%    failed      0.00%
+  48  PROTOTIPO_MOBQ_2                                         0.00%    failed      2.86%
+  49  Paeruginosa_1_WP_512376938.1                             8.14%    passed     18.77%
+  50  Paeruginosa_2_WP_511433134.1                             0.00%    passed     41.31%
+  51  Paeruginosa_3_WP_511411548.1                             1.16%    passed     23.19%
+  52  Reutropha_1_WP_479947359.1                              12.79%    passed     85.27%
+  53  Reutropha_2_WP_454752302.1                              18.60%    passed     11.77%
+  54  Reutropha_3_XYJ53986.1                                  18.60%    passed     14.60%
+  55  Azoarcus_1_WP_053419395.1                                0.00%    passed     62.49%
+  56  Azoarcus_2_WP_164844419.1                                8.14%    failed      0.15%
+  57  Azoarcus_3_WP_050416219.1                                8.14%    failed      0.14%
+****  TOTAL                                                    9.85%  7 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: NC_008545.1_Bcenocepacia_Environment_AD978_r3 is identical to LR890526.1_Bcepacia_Clinic_AD979_r3_x9 but kept for subsequent analysis
+NOTE: NZ_CP073706.1_Bcenocepacia_Clinic_AA469_r1 is identical to NZ_CP073672.1_Bcenocepacia_Clinic_AA469_r1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000262022 secs
+Identifying sites to remove: done in 0.00011611 secs
+NOTE: 2 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: NZ_CP136806.1_Bsemiarida_Clinic_AD978_r2_x2 (identical to LR890526.1_Bcepacia_Clinic_AD979_r3_x9) is ignored but added at the end
+NOTE: NZ_JAAEAM010000038.1_Bcenocepacia_Clinic_AD978_r2 (identical to LR890526.1_Bcepacia_Clinic_AD979_r3_x9) is ignored but added at the end
+Alignment was printed to arbol_4clases/relaxasas.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to arbol_4clases/relaxasas.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.019 seconds
+Perform fast likelihood tree search using LG+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -6012.631
+Optimal log-likelihood: -6012.631
+Gamma shape alpha: 7.743
+Parameters optimization took 1 rounds (0.084 sec)
+Time for fast ML tree search: 1.839 seconds
+
+NOTE: ModelFinder requires 9 MB RAM!
+ModelFinder will test up to 616 protein models (sample size: 86 epsilon: 0.100) ...
+Akaike Information Criterion:           Q.PFAM+F+R2
+Corrected Akaike Information Criterion: LG
+Bayesian Information Criterion:         Q.PFAM+R2
+Best-fit model: Q.PFAM+R2 chosen according to BIC
+
+All model information printed to arbol_4clases/relaxasas.model.gz
+CPU time for ModelFinder: 70.530 seconds (0h:1m:10s)
+Wall-clock time for ModelFinder: 70.983 seconds (0h:1m:10s)
+Generating 1000 samples for ultrafast bootstrap (seed: 191771)...
+
+NOTE: 2 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -5998.217
+2. Current log-likelihood: -5989.526
+3. Current log-likelihood: -5988.879
+4. Current log-likelihood: -5988.750
+Optimal log-likelihood: -5988.709
+Site proportion and rates:  (0.200,0.502) (0.800,1.124)
+Parameters optimization took 4 rounds (0.292 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.298876 secs using 94.99% CPU
+Computing ML distances took 0.298994 sec (of wall-clock time) 0.284032 sec (of CPU time)
+WARNING: Some pairwise ML distances are too long (saturated)
+Setting up auxiliary I and S matrices: done in 0.000159025 secs using 99.36% CPU
+Constructing RapidNJ tree: done in 0.00037694 secs using 99.75% CPU
+Computing RapidNJ tree took 0.000643 sec (of wall-clock time) 0.000590 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -6004.214
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.830 second
+Computing log-likelihood of 98 initial trees ... 1.376 seconds
+Current best score: -5988.709
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -5988.668
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -5985.749
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -5985.549
+Iteration 10 / LogL: -5987.686 / Time: 0h:1m:17s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 13: -5985.299
+Iteration 20 / LogL: -5986.372 / Time: 0h:1m:25s
+Finish initializing candidate tree set (15)
+Current best tree score: -5985.299 / CPU time: 13.323
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 27: -5985.098
+Iteration 30 / LogL: -5985.110 / Time: 0h:1m:30s (0h:1m:4s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 34: -5984.766
+Iteration 40 / LogL: -5984.772 / Time: 0h:1m:34s (0h:0m:57s left)
+Iteration 50 / LogL: -5985.553 / Time: 0h:1m:39s (0h:0m:49s left)
+Log-likelihood cutoff on original alignment: -6019.386
+Iteration 60 / LogL: -5986.662 / Time: 0h:1m:47s (0h:0m:45s left)
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -5984.739
+Iteration 70 / LogL: -5984.770 / Time: 0h:1m:52s (0h:0m:38s left)
+BETTER TREE FOUND at iteration 76: -5984.734
+UPDATE BEST LOG-LIKELIHOOD: -5984.734
+Iteration 80 / LogL: -5984.739 / Time: 0h:1m:58s (0h:0m:57s left)
+Iteration 90 / LogL: -5986.096 / Time: 0h:2m:3s (0h:0m:50s left)
+Iteration 100 / LogL: -5985.250 / Time: 0h:2m:8s (0h:0m:43s left)
+Log-likelihood cutoff on original alignment: -6019.386
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -5984.735 / Time: 0h:2m:13s (0h:0m:51s left)
+Iteration 120 / LogL: -5985.438 / Time: 0h:2m:18s (0h:0m:45s left)
+Iteration 130 / LogL: -5985.144 / Time: 0h:2m:24s (0h:0m:39s left)
+Iteration 140 / LogL: -5984.735 / Time: 0h:2m:29s (0h:0m:33s left)
+Iteration 150 / LogL: -5985.403 / Time: 0h:2m:34s (0h:0m:27s left)
+Log-likelihood cutoff on original alignment: -6019.386
+Iteration 160 / LogL: -5984.734 / Time: 0h:2m:40s (0h:0m:22s left)
+Iteration 170 / LogL: -5985.530 / Time: 0h:2m:44s (0h:0m:16s left)
+TREE SEARCH COMPLETED AFTER 177 ITERATIONS / Time: 0h:2m:48s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -5984.734
+Optimal log-likelihood: -5984.734
+Site proportion and rates:  (0.175,0.477) (0.825,1.111)
+Parameters optimization took 1 rounds (0.046 sec)
+BEST SCORE FOUND : -5984.734
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.190 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file arbol_4clases/relaxasas.splits.nex
+Total tree length: 32.682
+
+Total number of iterations: 177
+CPU time used for tree search: 95.035 sec (0h:1m:35s)
+Wall-clock time used for tree search: 96.657 sec (0h:1m:36s)
+Total CPU time used: 166.796 sec (0h:2m:46s)
+Total wall-clock time used: 168.788 sec (0h:2m:48s)
+
+Computing bootstrap consensus tree...
+Reading input file arbol_4clases/relaxasas.splits.nex...
+55 taxa and 455 splits.
+Consensus tree written to arbol_4clases/relaxasas.contree
+Reading input trees file arbol_4clases/relaxasas.contree
+Log-likelihood of consensus tree: -5986.770
+
+Analysis results written to: 
+  IQ-TREE report:                arbol_4clases/relaxasas.iqtree
+  Maximum-likelihood tree:       arbol_4clases/relaxasas.treefile
+  Likelihood distances:          arbol_4clases/relaxasas.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          arbol_4clases/relaxasas.splits.nex
+  Consensus tree:                arbol_4clases/relaxasas.contree
+  Screen log file:               arbol_4clases/relaxasas.log
+
+Date and Time: Mon Oct 12 19:33:21 2026

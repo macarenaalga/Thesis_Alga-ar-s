@@ -1,0 +1,1210 @@
+Contig,Posición,Tipo,Ref,Alt,Efecto,Cambio,Locus,Gen (Bakta),Gen (eggNOG),COG,Producto,P6.2,P6.3,P6.4,P6.5,P6.6,P6.7,P6.8,P6.9,P6.10,N aislamientos
+contig_1,10772,snp,T,C,missense_variant,c.661A>G p.Met221Val,OLGJJF_00010,,,E,Shikimate dehydrogenase (NADP(+)),0,0,0,0,0,1,0,1,0,2
+contig_1,19136,snp,A,G,missense_variant,c.299T>C p.Val100Ala,OLGJJF_00018,doxX,,S,DoxX family protein,0,0,0,0,0,0,1,0,0,1
+contig_1,27300,snp,T,C,missense_variant,c.943T>C p.Phe315Leu,OLGJJF_00025,,,G,D-galactonate transporter,0,0,0,0,0,1,0,1,0,2
+contig_1,28565,snp,T,C,missense_variant,c.67A>G p.Thr23Ala,OLGJJF_00026,,,S,Peptidase M50 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,33794,snp,G,A,synonymous_variant,c.132G>A p.Leu44Leu,OLGJJF_00031,,,K,HTH asnC-type domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_1,40964,del,CT,C,frameshift_variant,c.51delA p.Ala18fs,OLGJJF_00038,,,,Ferritin-like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,54886,snp,T,C,missense_variant,c.1372A>G p.Ser458Gly,OLGJJF_00052,opcM,,M,multidrug efflux transporter outer membrane subunit OpcM,0,0,0,0,0,0,1,0,0,1
+contig_1,65581,snp,G,A,synonymous_variant,c.63C>T p.Ile21Ile,OLGJJF_00060,lysE,,E,Lysine transporter LysE,0,0,0,1,0,0,0,0,0,1
+contig_1,79700,snp,T,C,synonymous_variant,c.360T>C p.Gly120Gly,OLGJJF_00073,terC,terC,P,Tellurium resistance protein TerC,0,0,0,0,0,0,1,0,0,1
+contig_1,82322,snp,G,A,missense_variant,c.929C>T p.Thr310Met,OLGJJF_00076,,aer,T,Chemotaxis protein,1,1,1,1,1,1,1,1,1,9
+contig_1,88254,del,TGC,T,frameshift_variant,c.585_586delGC p.Gln196fs,OLGJJF_00081,,pcaF,I,Beta-ketoadipyl-CoA thiolase,0,0,0,0,0,0,1,0,0,1
+contig_1,88599,snp,A,G,missense_variant,c.242T>C p.Val81Ala,OLGJJF_00081,,pcaF,I,Beta-ketoadipyl-CoA thiolase,0,0,0,0,0,0,1,0,0,1
+contig_1,89070,snp,T,C,missense_variant,c.41T>C p.Met14Thr,OLGJJF_00082,iclR,pcaR2,K,IclR family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_1,89682,snp,T,C,missense_variant,c.653T>C p.Val218Ala,OLGJJF_00082,iclR,pcaR2,K,IclR family transcriptional regulator,0,0,0,0,0,0,0,1,0,1
+contig_1,108137,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,108607,snp,G,T,missense_variant,c.379G>T p.Ala127Ser,OLGJJF_00099,tetR,,K,TetR family transcriptional regulator,0,0,0,0,1,0,0,0,0,1
+contig_1,121245,snp,G,A,missense_variant,c.319G>A p.Glu107Lys,OLGJJF_00112,,,S,DUF3455 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,128264,snp,C,T,missense_variant,c.196C>T p.Arg66Cys,OLGJJF_00119,,,S,Succinylglutamate desuccinylase/aspartoacylase family protein,0,0,0,0,0,1,0,1,0,2
+contig_1,130439,del,GT,G,frameshift_variant,c.17delT p.Leu6fs,OLGJJF_00121,,,M,Porin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,131688,ins,A,AC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,139819,snp,G,A,synonymous_variant,c.408C>T p.Asn136Asn,OLGJJF_00130,,yicG,S,Glycine transporter domain-containing protein,0,0,0,1,1,0,0,0,0,2
+contig_1,149210,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,155038,snp,G,A,missense_variant,c.77C>T p.Ala26Val,OLGJJF_00143,,,S,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_1,176059,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,186029,snp,T,C,missense_variant,c.689T>C p.Leu230Pro,OLGJJF_00176,,cioB,C,"Cytochrome bd ubiquinol oxidase, subunit II",0,0,0,0,0,0,0,1,0,1
+contig_1,201587,del,CCG,C,frameshift_variant,c.928_929delCG p.Arg310fs,OLGJJF_00191,,,S,DUF1254 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,205197,snp,T,C,synonymous_variant,c.2079T>C p.Gly693Gly,OLGJJF_00192,,,P,Heavy metal translocating P-type ATPase,0,0,0,0,0,0,1,0,0,1
+contig_1,206813,del,ACAGCGAAT,A,intergenic,,,,,,,1,1,1,1,0,1,0,1,0,6
+contig_1,206813,del,ACAGCGAATCAGCGAAT,A,intergenic,,,,,,,0,0,0,0,1,0,0,0,0,1
+contig_1,215568,snp,T,C,missense_variant,c.460T>C p.Phe154Leu,OLGJJF_00202,,,I,Enoyl-CoA hydratase,0,0,0,0,1,0,0,0,0,1
+contig_1,222372,del,ACGC,A,disruptive_inframe_deletion,c.702_704delCGC p.Ala235del,OLGJJF_00208,,,I,Triacylglycerol lipase,0,0,0,0,0,0,1,0,0,1
+contig_1,234848,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,245315,ins,G,GC,frameshift_variant,c.991dupG p.Ala331fs,OLGJJF_00227,dsbD,,CO,Thiol:disulfide interchange protein DsbD,0,0,0,0,0,0,0,1,0,1
+contig_1,250138,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,250577,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,276221,ins,C,CGCCGCCGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,280816,snp,T,C,missense_variant,c.1040A>G p.His347Arg,OLGJJF_00259,,,F,"3-carboxy-cis,cis-muconate cycloisomerase",0,0,0,0,0,0,1,0,0,1
+contig_1,290340,snp,T,C,missense_variant,c.152T>C p.Val51Ala,OLGJJF_00264,,,E,Diaminopimelate epimerase,0,0,0,0,0,0,1,0,0,1
+contig_1,297922,snp,T,C,missense_variant,c.502A>G p.Thr168Ala,OLGJJF_00272,,,EM,4-hydroxy-tetrahydrodipicolinate synthase,0,0,0,0,0,0,1,0,0,1
+contig_1,333401,snp,A,G,missense_variant,c.328A>G p.Ile110Val,OLGJJF_00304,,gbpR,K,HTH lysR-type domain-containing protein,0,0,0,0,0,1,0,0,0,1
+contig_1,334249,snp,C,T,missense_variant,c.277G>A p.Ala93Thr,OLGJJF_00305,osmC,,O,OsmC family protein,1,1,1,1,1,1,0,1,0,7
+contig_1,341169,complex,T,CC,frameshift_variant&missense_variant,c.19delTinsCC p.Ser7fs,OLGJJF_00311,melD,,P,Melibiose/raffinose/stachyose import permease protein MelD,0,0,0,0,0,0,1,0,0,1
+contig_1,343753,snp,T,C,synonymous_variant,c.456T>C p.Asn152Asn,OLGJJF_00313,,,V,HNH endonuclease domain protein,0,0,0,0,0,0,1,0,0,1
+contig_1,345717,del,TCG,T,frameshift_variant,c.449_450delCG p.Ala150fs,OLGJJF_00316,,,K,HTH gntR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,366393,snp,T,C,missense_variant,c.25A>G p.Thr9Ala,OLGJJF_00331,,shc,I,Squalene--hopene cyclase,0,0,0,0,0,1,0,1,0,2
+contig_1,372550,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_1,375805,snp,G,A,intergenic,,,,,,,0,0,0,0,0,1,1,1,0,3
+contig_1,382078,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,390744,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,393459,snp,A,G,missense_variant,c.29T>C p.Val10Ala,OLGJJF_00358,,ttuC,CE,D-malate dehydrogenase [decarboxylating],0,0,0,0,0,0,1,0,0,1
+contig_1,398302,snp,A,G,missense_variant,c.157T>C p.Phe53Leu,OLGJJF_00363,,,S,PNPLA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,400458,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,0,0,1,1
+contig_1,405252,snp,G,A,synonymous_variant,c.267G>A p.Pro89Pro,OLGJJF_00371,,,C,Cytochrome c domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_1,417182,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,419334,snp,A,G,missense_variant,c.529A>G p.Thr177Ala,OLGJJF_00388,,,KLT,Protein kinase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,434085,snp,A,C,missense_variant,c.641T>G p.Leu214Arg,OLGJJF_00400,,fnr,K,Fumarate/nitrate reduction transcriptional regulator Fnr,0,1,0,0,0,0,0,0,0,1
+contig_1,436512,ins,C,CGGGGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,437522,snp,T,C,missense_variant,c.572T>C p.Ile191Thr,OLGJJF_00404,,srpH,E,"Serine acetyltransferase, plasmid",0,0,0,0,0,0,1,0,0,1
+contig_1,437590,snp,A,G,missense_variant,c.640A>G p.Thr214Ala,OLGJJF_00404,,srpH,E,"Serine acetyltransferase, plasmid",0,0,0,0,0,1,0,0,0,1
+contig_1,438147,snp,A,G,missense_variant,c.568T>C p.Phe190Leu,OLGJJF_00405,,,IQ,SDR family oxidoreductase,0,0,0,0,0,0,0,1,0,1
+contig_1,439429,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_1,445134,snp,C,T,missense_variant,c.407C>T p.Ala136Val,OLGJJF_00412,,pcaD,I,3-oxoadipate enol-lactonase,0,0,0,0,0,0,1,0,0,1
+contig_1,450296,snp,A,G,missense_variant,c.523T>C p.Ser175Pro,OLGJJF_00418,,,I,AB hydrolase-1 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,452010,snp,T,G,missense_variant,c.308A>C p.Gln103Pro,OLGJJF_00419,,,C,NADH:flavin oxidoreductase/NADH oxidase N-terminal domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_1,459885,del,AT,A,frameshift_variant&start_lost,c.1delA p.Met1fs,OLGJJF_00431,,,,Transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_1,460421,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,465954,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,1,1,1,0,3
+contig_1,468368,snp,A,G,missense_variant,c.433A>G p.Thr145Ala,OLGJJF_00441,,,G,SMP-30/Gluconolactonase/LRE-like region domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_1,470794,snp,A,G,missense_variant,c.571A>G p.Thr191Ala,OLGJJF_00442,,,O,peptidylprolyl isomerase,0,0,0,0,0,0,0,1,0,1
+contig_1,475417,snp,C,T,missense_variant,c.587G>A p.Arg196Gln,OLGJJF_00447,,,O,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_1,480324,snp,G,A,missense_variant,c.881C>T p.Pro294Leu,OLGJJF_00451,ugpC,,P,Sn-glycerol-3-phosphate ABC transporter ATP-binding protein UgpC,0,0,0,0,0,0,1,0,0,1
+contig_1,485553,snp,C,T,stop_gained,c.894G>A p.Trp298*,OLGJJF_00456,,,S,Amidohydrolase 2,0,0,0,0,0,0,1,0,0,1
+contig_1,486626,snp,C,T,missense_variant,c.770G>A p.Arg257His,OLGJJF_00457,yncE,,S,YncE family protein,0,0,0,0,0,0,1,0,0,1
+contig_1,493359,del,ACAACCGAGCCAACCGAGCCAACCGAGCCAACCGAGC,A,intergenic,,,,,,,0,0,0,1,0,0,0,1,0,2
+contig_1,497086,snp,G,A,synonymous_variant,c.501C>T p.Gly167Gly,OLGJJF_00466,regX3,,K,Sensory transduction protein regX3,0,0,0,0,0,0,1,0,0,1
+contig_1,510884,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,511566,del,TCGCGTTCGCGCGCTTTCGCGACGAGGTCGC,T,disruptive_inframe_deletion,c.281_310delTCGCGCGCTTTCGCGACGAGGTCGCCGCGT p.Phe94_Ala103del,OLGJJF_00481,plcR,,,Phospholipase C accessory protein PlcR,0,0,0,0,0,0,1,0,0,1
+contig_1,540224,snp,T,C,missense_variant,c.13A>G p.Ile5Val,OLGJJF_00505,,,S,Multiple inositol polyphosphate phosphatase 1,0,0,0,0,0,0,0,1,0,1
+contig_1,547310,ins,T,TG,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_1,548285,snp,C,T,missense_variant,c.230G>A p.Gly77Asp,OLGJJF_00513,,,I,Fatty acid desaturase domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_1,554670,snp,C,T,missense_variant,c.692C>T p.Ala231Val,OLGJJF_00520,dmpN,,S,"Phenol 2-monooxygenase, oxygenase component DmpN",0,0,0,0,0,0,1,0,0,1
+contig_1,556107,snp,A,G,missense_variant,c.116A>G p.His39Arg,OLGJJF_00522,dmpP,,C,"Phenol 2-monooxygenase, reductase component DmpP",0,0,0,0,0,0,1,0,0,1
+contig_1,560339,snp,A,G,missense_variant,c.1411A>G p.Thr471Ala,OLGJJF_00526,,dmpC,C,2-hydroxymuconic semialdehyde dehydrogenase,0,0,0,0,0,0,1,0,0,1
+contig_1,560852,snp,C,T,synonymous_variant,c.384C>T p.Ala128Ala,OLGJJF_00527,,,Q,"2-hydroxyhexa-2,4-dienoate hydratase",0,0,0,0,0,0,1,0,0,1
+contig_1,568372,snp,A,G,stop_lost&splice_region_variant,c.214T>C p.Ter72Glnext*?,OLGJJF_00535,,,K,hypothetical protein,1,1,1,1,1,1,1,1,1,9
+contig_1,580933,snp,G,T,synonymous_variant,c.456G>T p.Gly152Gly,OLGJJF_00550,,,E,"Leucine-, isoleucine-, valine-, threonine-, and alanine-binding protein",0,0,0,0,0,1,0,1,0,2
+contig_1,582670,ins,A,AGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,583121,snp,G,A,missense_variant,c.236G>A p.Gly79Asp,OLGJJF_00552,,,M,M23 family metallopeptidase,0,0,0,0,0,0,1,0,0,1
+contig_1,585199,del,TGCGAG,T,intergenic,,,,,,,0,0,0,0,0,1,1,1,0,3
+contig_1,609573,ins,T,TG,frameshift_variant,c.986dupG p.Met330fs,OLGJJF_00576,,,E,Branched-chain amino acid ABC transporter permease,0,0,0,0,0,0,1,0,0,1
+contig_1,619514,snp,C,G,synonymous_variant,c.972C>G p.Gly324Gly,OLGJJF_00585,,,O,Peptidase S8/S53 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_1,634141,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_1,661021,snp,C,T,synonymous_variant,c.810C>T p.Val270Val,OLGJJF_00609,,,S,DUF2169 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_10,9744,snp,G,A,missense_variant,c.653G>A p.Ser218Asn,OLGJJF_04192,,acrF,V,Efflux pump membrane transporter,0,0,0,0,0,1,0,0,0,1
+contig_10,14602,snp,T,C,missense_variant,c.124T>C p.Ser42Pro,OLGJJF_04195,,,,Transmembrane protein,0,0,0,0,0,0,1,0,0,1
+contig_10,15151,snp,T,C,missense_variant,c.245T>C p.Leu82Pro,OLGJJF_04196,yebS,,S,Intermembrane transport protein YebS,0,0,0,0,0,0,1,0,0,1
+contig_10,16823,snp,T,C,missense_variant,c.629T>C p.Val210Ala,OLGJJF_04198,pqiB,,Q,Intermembrane transport protein PqiB,0,0,0,0,0,1,0,0,0,1
+contig_10,17233,snp,T,C,missense_variant,c.1039T>C p.Tyr347His,OLGJJF_04198,pqiB,,Q,Intermembrane transport protein PqiB,0,0,0,0,0,0,1,0,0,1
+contig_10,21156,snp,A,G,missense_variant,c.236T>C p.Val79Ala,OLGJJF_04201,,,IQ,Long-chain-fatty-acid--CoA ligase,0,0,0,0,0,0,1,0,0,1
+contig_10,33938,snp,G,A,synonymous_variant,c.2784C>T p.Gly928Gly,OLGJJF_04212,,,KLT,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_10,44948,snp,G,A,missense_variant,c.1865G>A p.Gly622Asp,OLGJJF_04220,,,C,Bifunctional cytochrome P450/NADPH--P450 reductase,0,0,0,0,0,0,1,0,0,1
+contig_10,45738,snp,A,G,synonymous_variant,c.2655A>G p.Arg885Arg,OLGJJF_04220,,,C,Bifunctional cytochrome P450/NADPH--P450 reductase,0,0,0,0,0,1,0,0,0,1
+contig_10,48399,snp,A,G,missense_variant,c.1580A>G p.Gln527Arg,OLGJJF_04221,,,C,Acyl-CoA dehydrogenase,0,0,0,0,0,0,1,0,0,1
+contig_10,52450,snp,T,C,missense_variant,c.901A>G p.Thr301Ala,OLGJJF_04224,,opcP,M,Porin Gram-negative type,0,0,0,0,0,0,1,0,0,1
+contig_10,57391,snp,T,C,missense_variant,c.370A>G p.Thr124Ala,OLGJJF_04226,,,M,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_10,64752,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_10,73851,snp,G,A,intergenic,,,,,,,1,1,1,1,1,1,0,1,0,7
+contig_10,88926,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_10,93362,snp,T,C,missense_variant,c.833A>G p.Tyr278Cys,OLGJJF_04254,,,P,Flavin-binding monooxygenase-like protein,0,0,0,0,0,0,1,0,0,1
+contig_10,98775,complex,G,CC,frameshift_variant&missense_variant,c.41delCinsGG p.Ala14fs,OLGJJF_04257,,hutC,K,Histidine utilization repressor,0,0,0,0,0,0,1,0,0,1
+contig_10,102133,snp,A,G,missense_variant,c.539T>C p.Val180Ala,OLGJJF_04261,,,P,ABC transporter permease subunit,0,0,0,0,0,0,1,0,0,1
+contig_10,111851,snp,T,A,missense_variant,c.1234T>A p.Tyr412Asn,OLGJJF_04270,,,F,Ribonucleoside-diphosphate reductase,0,0,0,0,0,0,1,0,0,1
+contig_10,114929,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_10,122733,snp,T,C,missense_variant,c.1054T>C p.Phe352Leu,OLGJJF_04278,,yhhJ,V,Transport permease protein,0,0,0,0,0,0,1,0,0,1
+contig_10,125788,snp,G,A,missense_variant,c.769G>A p.Gly257Ser,OLGJJF_04282,,,M,Membrane fusion protein biotin-lipoyl like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_10,126251,snp,T,C,missense_variant,c.112T>C p.Trp38Arg,OLGJJF_04283,,,M,Efflux transporter outer membrane subunit,0,0,0,0,0,0,1,0,0,1
+contig_10,136251,snp,A,G,synonymous_variant,c.270A>G p.Ala90Ala,OLGJJF_04292,,ackA,H,Acetate kinase,0,0,0,0,0,0,1,0,0,1
+contig_10,140591,snp,T,C,missense_variant,c.1240T>C p.Tyr414His,OLGJJF_04296,,,T,Histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_10,150187,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_10,154112,snp,G,C,synonymous_variant,c.618G>C p.Val206Val,OLGJJF_04312,,,T,Universal stress protein,0,0,0,1,0,0,0,0,0,1
+contig_10,154616,snp,A,G,missense_variant,c.2132T>C p.Val711Ala,OLGJJF_04313,,,P,"Cadmium, zinc and cobalt-transporting ATPase",0,0,0,0,0,1,0,1,0,2
+contig_10,155162,ins,G,GC,frameshift_variant,c.1585dupG p.Ala529fs,OLGJJF_04313,,,P,"Cadmium, zinc and cobalt-transporting ATPase",0,0,0,0,0,0,1,0,0,1
+contig_10,160550,snp,C,T,missense_variant,c.61G>A p.Ala21Thr,OLGJJF_04317,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_10,161634,snp,C,A,missense_variant,c.707G>T p.Gly236Val,OLGJJF_04318,,,P,ABC transporter family protein,0,0,0,0,0,0,1,0,0,1
+contig_10,175990,snp,T,C,missense_variant,c.608A>G p.His203Arg,OLGJJF_04330,,,S,Chitin-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_10,177398,snp,T,C,missense_variant,c.716A>G p.Lys239Arg,OLGJJF_04331,lysR,,K,"Transcriptional regulator, LysR family",0,0,0,0,0,1,0,0,0,1
+contig_10,210423,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_10,236449,snp,C,T,missense_variant,c.482C>T p.Ala161Val,OLGJJF_04379,,,I,Phosphatidic acid phosphatase type 2/haloperoxidase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_10,266226,snp,T,C,synonymous_variant,c.627A>G p.Gly209Gly,OLGJJF_04405,,,P,Polar amino acid ABC transporter inner membrane subunit,0,0,0,0,0,1,0,0,0,1
+contig_10,267897,snp,C,A,missense_variant,c.646G>T p.Ala216Ser,OLGJJF_04407,,,K,HTH gntR-type domain-containing protein,1,1,1,1,1,1,0,1,0,7
+contig_10,275442,snp,C,T,missense_variant,c.565G>A p.Gly189Ser,OLGJJF_04413,,xylA,G,Xylose isomerase,0,0,0,0,0,0,1,0,0,1
+contig_10,283232,snp,T,C,missense_variant,c.466A>G p.Thr156Ala,OLGJJF_04418,prnC,prnC,C,Monodechloroaminopyrrolnitrin halogenase PrnC,0,0,0,0,0,0,1,0,0,1
+contig_10,296402,snp,T,C,missense_variant,c.2084A>G p.His695Arg,OLGJJF_04431,,ligD,L,DNA ligase (ATP),0,0,0,0,0,0,1,0,0,1
+contig_10,304518,ins,G,GC,frameshift_variant,c.144dupG p.His49fs,OLGJJF_04441,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_10,312053,snp,A,G,missense_variant,c.268T>C p.Tyr90His,OLGJJF_04452,,,,Glycine zipper family protein,0,0,0,0,0,0,1,0,0,1
+contig_10,313209,del,CCGCA,C,frameshift_variant,c.527_530delTGCG p.Leu176fs,OLGJJF_04454,,,S,SDR family NAD(P)-dependent oxidoreductase,0,0,0,0,0,0,1,0,0,1
+contig_10,317031,snp,T,C,missense_variant,c.2093A>G p.Asp698Gly,OLGJJF_04458,,,T,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_10,338948,snp,G,A,missense_variant,c.166G>A p.Gly56Arg,OLGJJF_04477,,,IQ,Uncharacterized oxidoreductase MexAM1_META1p0182,0,0,0,0,0,0,1,0,0,1
+contig_10,340429,del,GGC,G,frameshift_variant,c.806_807delGC p.Arg269fs,OLGJJF_04478,,,S,SDR family NAD(P)-dependent oxidoreductase,0,0,0,0,0,0,1,0,0,1
+contig_10,348833,snp,T,C,missense_variant,c.61T>C p.Phe21Leu,OLGJJF_04487,,,V,Cation efflux protein,0,0,0,0,0,0,1,0,0,1
+contig_10,352590,ins,G,GC,frameshift_variant,c.651dupC p.Glu218fs,OLGJJF_04488,,,IQ,3-phenylpropionate-dihydrodiol/cinnamic acid-dihydrodiol dehydrogenase,0,0,0,0,0,0,1,0,0,1
+contig_10,363652,snp,T,C,missense_variant,c.302A>G p.Asp101Gly,OLGJJF_04499,,,I,MaoC-like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_10,378796,snp,G,A,missense_variant,c.302C>T p.Pro101Leu,OLGJJF_04511,,,C,Nitroreductase,0,0,0,0,0,0,1,0,0,1
+contig_11,1219,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,3686,ins,G,GCC,frameshift_variant,c.99_100dupGG p.Ala34fs,OLGJJF_04518,,,K,Inner membrane protein,0,0,0,0,0,0,1,0,0,1
+contig_11,4856,snp,T,C,missense_variant,c.112A>G p.Thr38Ala,OLGJJF_04519,,,S,Lysozyme inhibitor LprI-like N-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_11,9197,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,14605,snp,T,C,missense_variant,c.224T>C p.Val75Ala,OLGJJF_04533,,,,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_11,18911,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,45539,snp,C,T,missense_variant,c.737C>T p.Thr246Met,OLGJJF_04561,,ppc,H,Phosphoenolpyruvate carboxylase,0,0,0,0,0,1,0,0,0,1
+contig_11,51961,snp,T,C,missense_variant,c.596T>C p.Leu199Pro,OLGJJF_04565,,,S,Phosphoglycolate phosphatase,0,0,0,0,0,0,1,0,0,1
+contig_11,62659,snp,A,G,missense_variant,c.2881T>C p.Ser961Pro,OLGJJF_04574,tamB,tamB,S,Autotransporter secretion inner membrane protein TamB,0,0,0,0,0,0,1,0,0,1
+contig_11,75142,snp,T,C,missense_variant,c.119T>C p.Val40Ala,OLGJJF_04586,,cobC,E,threonine-phosphate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_11,80696,ins,G,GC,frameshift_variant,c.718dupG p.Ala240fs,OLGJJF_04592,,btuC,P,Iron ABC transporter permease,0,0,0,0,0,0,1,0,0,1
+contig_11,82379,snp,G,C,synonymous_variant,c.171G>C p.Ala57Ala,OLGJJF_04594,zapA,zapA,D,Cell division protein ZapA,0,0,1,0,0,0,0,0,0,1
+contig_11,82612,snp,T,C,non_coding_transcript_variant, ,OLGJJF_04595,6S,,,6S / SsrS RNA,0,0,0,0,0,0,1,0,0,1
+contig_11,89878,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,91397,snp,T,C,missense_variant,c.5A>G p.Asp2Gly,OLGJJF_04604,,pepA,E,putative cytosol aminopeptidase,0,0,0,0,0,0,1,0,0,1
+contig_11,91612,snp,T,C,missense_variant,c.89T>C p.Met30Thr,OLGJJF_04605,lptF,lptF,S,Lipopolysaccharide export system permease protein LptF,0,0,0,0,0,1,0,0,0,1
+contig_11,92143,snp,A,G,missense_variant,c.620A>G p.Asp207Gly,OLGJJF_04605,lptF,lptF,S,Lipopolysaccharide export system permease protein LptF,0,0,0,0,0,1,0,1,0,2
+contig_11,98799,snp,C,G,synonymous_variant,c.1671G>C p.Val557Val,OLGJJF_04613,,cysI,C,Sulfite reductase (NADPH) hemoprotein beta-component,1,0,1,0,0,0,0,0,0,2
+contig_11,102797,snp,T,C,missense_variant,c.1106T>C p.Val369Ala,OLGJJF_04615,,,E,Leucine-binding protein domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_11,140927,snp,T,C,missense_variant,c.22A>G p.Thr8Ala,OLGJJF_04652,,,OU,Peptidase S26 domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_11,166450,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_11,173934,snp,C,A,intergenic,,,,,,,0,0,0,0,1,0,0,0,0,1
+contig_11,176025,snp,T,C,missense_variant,c.763A>G p.Thr255Ala,OLGJJF_04691,fabL,,IQ,Enoyl-[acyl-carrier-protein] reductase [NADPH] FabL,0,0,0,0,0,0,1,0,0,1
+contig_11,180607,snp,G,A,missense_variant,c.443G>A p.Arg148His,OLGJJF_04697,,ascD,C,"CDP-6-deoxy-delta-3,4-glucoseen reductase",0,0,0,0,1,0,0,0,0,1
+contig_11,180804,snp,A,G,missense_variant,c.640A>G p.Thr214Ala,OLGJJF_04697,,ascD,C,"CDP-6-deoxy-delta-3,4-glucoseen reductase",0,0,0,0,0,0,1,0,0,1
+contig_11,184198,snp,C,A,missense_variant,c.634G>T p.Asp212Tyr,OLGJJF_04702,,livF,E,Leucine/isoleucine/valine transporter subunit ATP-binding component of ABC superfamily,0,0,0,0,0,0,1,0,0,1
+contig_11,185099,del,AGC,A,frameshift_variant,c.507_508delGC p.Leu170fs,OLGJJF_04703,,livG,E,ABC transporter domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_11,187777,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,193005,snp,A,G,missense_variant,c.917A>G p.His306Arg,OLGJJF_04712,,nadB,H,L-aspartate oxidase,0,0,0,0,0,0,1,0,0,1
+contig_11,196497,snp,G,A,synonymous_variant,c.819C>T p.Ala273Ala,OLGJJF_04715,,ole1,I,Stearoyl-CoA desaturase (Delta-9 desaturase),0,0,0,1,0,0,0,0,0,1
+contig_11,203632,snp,G,C,missense_variant,c.1546G>C p.Ala516Pro,OLGJJF_04720,,ileS,J,Isoleucine--tRNA ligase,0,1,0,0,0,0,0,0,0,1
+contig_11,208184,snp,T,C,missense_variant,c.1391A>G p.His464Arg,OLGJJF_04725,,,E,Amino acid permease/ SLC12A domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_11,209076,snp,T,C,missense_variant,c.499A>G p.Thr167Ala,OLGJJF_04725,,,E,Amino acid permease/ SLC12A domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_11,212463,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_11,213547,snp,T,C,missense_variant,c.1259A>G p.His420Arg,OLGJJF_04729,cueO,,Q,Multicopper oxidase CueO,0,0,0,0,0,0,1,0,0,1
+contig_11,215725,snp,T,A,intergenic,,,,,,,0,0,1,0,0,0,0,0,0,1
+contig_11,225823,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_11,234431,snp,G,A,missense_variant,c.44C>T p.Ala15Val,OLGJJF_04744,,,Q,Ubiquinone biosynthesis O-methyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_11,239564,snp,T,C,missense_variant,c.962A>G p.Gln321Arg,OLGJJF_04750,,xseA,L,Exodeoxyribonuclease 7 large subunit,0,0,0,0,0,0,1,0,0,1
+contig_11,240616,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_11,246486,snp,G,A,missense_variant,c.977C>T p.Ala326Val,OLGJJF_04757,murJ,murJ,S,Lipid II flippase MurJ,0,0,0,0,0,0,1,0,0,1
+contig_11,264837,snp,T,C,missense_variant,c.410T>C p.Val137Ala,OLGJJF_04776,,cfa2,M,Cyclopropane-fatty-acyl-phospholipid synthase,0,0,0,0,0,0,1,0,0,1
+contig_11,265162,snp,G,T,missense_variant,c.735G>T p.Glu245Asp,OLGJJF_04776,,cfa2,M,Cyclopropane-fatty-acyl-phospholipid synthase,0,1,0,0,0,0,0,0,0,1
+contig_11,266615,del,AC,A,frameshift_variant,c.945delC p.Cys316fs,OLGJJF_04777,,,S,DUF72 domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_11,271112,snp,T,C,synonymous_variant,c.399A>G p.Pro133Pro,OLGJJF_04782,asnC,,K,AsnC family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_11,284596,ins,G,GCC,frameshift_variant,c.49_50dupCC p.Asp18fs,OLGJJF_04793,,dalR,K,"Transcriptional regulator, putative",0,0,0,0,0,0,1,0,0,1
+contig_11,291655,snp,T,A,missense_variant,c.599A>T p.Asn200Ile,OLGJJF_04799,kbaZ,kbaZ,G,"D-tagatose-1,6-bisphosphate aldolase subunit KbaZ",0,0,0,0,0,0,1,0,0,1
+contig_11,315531,snp,T,C,synonymous_variant,c.324A>G p.Val108Val,OLGJJF_04820,degQ,mucD,O,DegQ family serine endoprotease,0,0,0,0,0,1,0,1,0,2
+contig_11,319976,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_11,325593,snp,T,C,missense_variant,c.526A>G p.Thr176Ala,OLGJJF_04829,,purC,F,Phosphoribosylaminoimidazole-succinocarboxamide synthase,0,0,0,0,0,0,1,0,0,1
+contig_11,335519,snp,A,G,missense_variant,c.377A>G p.Asn126Ser,OLGJJF_04839,,,S,AB hydrolase-1 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_11,340654,snp,T,C,missense_variant,c.1184T>C p.Phe395Ser,OLGJJF_04843,,,M,Type VI secretion protein,0,0,0,0,0,1,0,0,0,1
+contig_11,348630,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_12,1958,ins,C,CG,frameshift_variant,c.392dupG p.Thr132fs,OLGJJF_04853,,,,N-terminal cleavage protein,0,0,0,0,0,0,1,1,0,2
+contig_12,7834,snp,A,G,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_12,10342,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_12,25175,ins,C,CG,frameshift_variant,c.27dupC p.Val10fs,OLGJJF_04876,araC,,K,AraC family regulatory protein,0,0,0,0,0,0,1,0,0,1
+contig_12,31250,snp,A,G,missense_variant,c.1778A>G p.Tyr593Cys,OLGJJF_04880,,xdhB,C,Xanthine dehydrogenase molybdopterin binding subunit,0,0,0,0,0,0,1,0,0,1
+contig_12,45854,snp,A,G,missense_variant,c.512T>C p.Leu171Pro,OLGJJF_04892,dauR,,S,Transcriptional regulator DauR,0,0,0,0,0,1,0,1,0,2
+contig_12,63804,ins,C,CG,frameshift_variant,c.1033dupG p.Ala345fs,OLGJJF_04910,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_12,76150,snp,G,C,missense_variant,c.289G>C p.Ala97Pro,OLGJJF_04922,,,M,Glycosyl transferase family 1 domain-containing protein,0,0,0,1,1,0,0,0,0,2
+contig_12,76737,ins,C,CG,frameshift_variant,c.882dupG p.His295fs,OLGJJF_04922,,,M,Glycosyl transferase family 1 domain-containing protein,0,0,0,0,0,1,1,1,0,3
+contig_12,79607,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,1,1,1,0,3
+contig_12,82223,snp,A,G,missense_variant,c.265A>G p.Ile89Val,OLGJJF_04926,,rfbC,M,"dTDP-4-dehydrorhamnose 3,5-epimerase",0,0,0,0,0,0,1,0,0,1
+contig_12,84127,snp,C,T,synonymous_variant,c.492C>T p.Gly164Gly,OLGJJF_04928,,manC,M,mannose-1-phosphate guanylyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_12,84245,snp,G,C,missense_variant,c.610G>C p.Gly204Arg,OLGJJF_04928,,manC,M,mannose-1-phosphate guanylyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_12,84491,del,TG,T,frameshift_variant,c.860delG p.Gly287fs,OLGJJF_04928,,manC,M,mannose-1-phosphate guanylyltransferase,0,0,0,0,0,1,0,1,0,2
+contig_12,86174,ins,A,AG,frameshift_variant,c.889dupG p.Ala297fs,OLGJJF_04929,,,Q,Methyltransferase type 11,0,0,0,0,0,0,1,0,0,1
+contig_12,88501,snp,C,G,missense_variant,c.1737C>G p.Ser579Arg,OLGJJF_04930,,,M,Glycosyltransferase,0,0,0,0,0,1,0,1,0,2
+contig_12,89117,del,GGC,G,frameshift_variant,c.2365_2366delCG p.Arg789fs,OLGJJF_04930,,,M,Glycosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_12,92677,snp,C,T,stop_gained,c.55C>T p.Arg19*,OLGJJF_04933,,,M,Mannosyltransferase,0,1,0,0,0,0,0,0,0,1
+contig_12,98643,snp,C,T,stop_gained,c.1291C>T p.Gln431*,OLGJJF_04937,,capD,GM,UDP-N-acetyl-alpha-D-glucosamine C6 dehydratase,0,1,0,0,0,0,0,0,0,1
+contig_12,98752,ins,A,AG,frameshift_variant,c.1407dupG p.Pro470fs,OLGJJF_04937,,capD,GM,UDP-N-acetyl-alpha-D-glucosamine C6 dehydratase,0,0,0,0,0,1,0,1,0,2
+contig_12,98760,complex,C,GGG,frameshift_variant&missense_variant,c.1408delCinsGGG p.Pro470fs,OLGJJF_04937,,capD,GM,UDP-N-acetyl-alpha-D-glucosamine C6 dehydratase,0,0,0,0,0,0,1,0,0,1
+contig_12,99299,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_12,108695,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_12,129656,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_12,129656,del,AG,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_12,134783,snp,A,G,synonymous_variant,c.666T>C p.Leu222Leu,OLGJJF_04976,,,S,DUF4747 domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_12,142504,snp,C,G,missense_variant,c.145C>G p.Pro49Ala,OLGJJF_04983,,,C,Acetyl-CoA:oxalate CoA-transferase,0,0,0,0,0,0,1,0,0,1
+contig_12,145640,ins,C,CG,frameshift_variant,c.15dupC p.Ala6fs,OLGJJF_04986,,,P,Chromate transporter,0,0,0,0,0,1,0,1,0,2
+contig_12,161998,snp,A,G,missense_variant,c.1132T>C p.Phe378Leu,OLGJJF_05006,,hemL,H,"Glutamate-1-semialdehyde 2,1-aminomutase",0,0,0,0,0,1,0,1,0,2
+contig_12,179408,complex,GG,CT,missense_variant,c.2050_2051delGGinsCT p.Gly684Leu,OLGJJF_05021,ftsK,ftsK,D,DNA translocase FtsK,0,0,0,0,0,0,1,0,0,1
+contig_12,181181,snp,G,A,synonymous_variant,c.648G>A p.Thr216Thr,OLGJJF_05023,,rarA,L,Replication-associated recombination protein A,0,0,0,1,1,0,0,0,0,2
+contig_12,188349,snp,G,T,missense_variant,c.428G>T p.Gly143Val,OLGJJF_05029,,,K,N-acetyltransferase domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_12,197921,snp,C,T,missense_variant,c.1165G>A p.Gly389Ser,OLGJJF_05043,hemW,hemN2,H,Heme chaperone HemW,0,0,0,0,0,0,1,0,0,1
+contig_12,202979,snp,C,G,missense_variant,c.385C>G p.Gln129Glu,OLGJJF_05049,,spoT,KT,"guanosine-3',5'-bis(diphosphate) 3'-diphosphatase",0,0,0,0,0,0,1,0,0,1
+contig_12,206308,del,GC,G,frameshift_variant,c.1133delG p.Gly378fs,OLGJJF_05054,,,M,Porin domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_12,206999,snp,T,C,missense_variant,c.443A>G p.Asn148Ser,OLGJJF_05054,,,M,Porin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_12,207981,snp,T,C,synonymous_variant,c.234A>G p.Ala78Ala,OLGJJF_05056,,,,Bacteriophage protein,0,0,0,0,0,0,1,0,0,1
+contig_12,208001,ins,T,TGGGG,frameshift_variant,c.210_213dupCCCC p.Asn72fs,OLGJJF_05056,,,,Bacteriophage protein,0,0,0,0,0,0,1,0,0,1
+contig_12,209610,snp,A,G,missense_variant,c.656A>G p.Asp219Gly,OLGJJF_05058,dinG,,L,3'-5' exonuclease DinG,0,0,0,0,0,1,0,0,0,1
+contig_12,213089,snp,A,G,missense_variant,c.22T>C p.Trp8Arg,OLGJJF_05063,,,S,Transglycosylase,0,0,0,0,0,0,1,0,0,1
+contig_12,215297,snp,G,A,missense_variant,c.19C>T p.Pro7Ser,OLGJJF_05065,mhpA,,CH,3-(3-hydroxy-phenyl)propionate/3-hydroxycinnamic acid hydroxylase MhpA,0,1,0,0,0,0,0,0,0,1
+contig_12,215488,snp,A,G,missense_variant,c.800T>C p.Leu267Pro,OLGJJF_05066,,,K,HTH luxR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_12,215606,snp,T,C,missense_variant,c.682A>G p.Thr228Ala,OLGJJF_05066,,,K,HTH luxR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_12,238113,ins,A,AG,frameshift_variant,c.1425dupG p.Leu476fs,OLGJJF_05083,,pcpB,CH,Oxygenase,0,0,0,0,0,0,1,0,0,1
+contig_12,263725,ins,T,TG,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_13,17192,snp,A,G,missense_variant,c.62A>G p.Gln21Arg,OLGJJF_05159,,pyrE,F,Orotate phosphoribosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_13,22604,ins,G,GC,frameshift_variant,c.43dupC p.Leu15fs,OLGJJF_05164,,,S,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_13,30047,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_13,30201,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_13,36300,snp,C,T,stop_gained,c.330G>A p.Trp110*,OLGJJF_05178,,,S,DUF2239 domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_13,40854,snp,G,A,synonymous_variant,c.819C>T p.Ala273Ala,OLGJJF_05181,,yqiK,S,Flotillin family protein,1,1,1,1,1,1,0,1,0,7
+contig_13,58773,snp,G,A,missense_variant,c.355G>A p.Gly119Ser,OLGJJF_05202,,,J,Aspartyl-tRNA(Asn) amidotransferase subunit A Glutamyl-tRNA(Gln) amidotransferase subunit A,0,0,0,0,0,0,1,0,0,1
+contig_13,60407,snp,G,T,missense_variant,c.410C>A p.Pro137Gln,OLGJJF_05203,,metF,E,Methylenetetrahydrofolate reductase,0,0,0,0,0,1,0,1,0,2
+contig_13,64425,snp,T,C,missense_variant,c.182A>G p.Asp61Gly,OLGJJF_05207,,fleN,N,CobQ/CobB/MinD/ParA nucleotide binding domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_13,64849,snp,T,C,missense_variant,c.1511A>G p.Asp504Gly,OLGJJF_05208,flhF,flhF,N,Flagellar biosynthesis protein FlhF,0,0,0,0,0,1,0,1,0,2
+contig_13,65069,snp,G,A,missense_variant,c.1291C>T p.Arg431Cys,OLGJJF_05208,flhF,flhF,N,Flagellar biosynthesis protein FlhF,0,0,0,0,0,0,1,0,0,1
+contig_13,66569,del,GCCGGGTTCGAGGC,G,frameshift_variant,c.1887_1899delGCCTCGAACCCGG p.Pro630fs,OLGJJF_05209,flhA,flhA,N,Flagellar biosynthesis protein FlhA,1,1,0,1,1,1,1,0,1,7
+contig_13,69629,snp,T,C,synonymous_variant,c.33A>G p.Glu11Glu,OLGJJF_05210,flhB,flhB,N,Flagellar biosynthetic protein FlhB,0,0,0,0,0,0,1,0,0,1
+contig_13,69805,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_13,69805,ins,C,CGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_13,73696,ins,T,TC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_13,98907,snp,C,T,missense_variant,c.2032G>A p.Ala678Thr,OLGJJF_05240,,,O,protein O-GlcNAc transferase,0,0,0,0,0,0,1,0,0,1
+contig_13,99905,snp,T,C,missense_variant,c.1034A>G p.His345Arg,OLGJJF_05240,,,O,protein O-GlcNAc transferase,0,0,0,0,0,0,1,0,0,1
+contig_13,104097,snp,C,A,missense_variant,c.728C>A p.Ala243Glu,OLGJJF_05242,,,S,Class I SAM-dependent methyltransferase,1,0,1,0,0,0,0,0,0,2
+contig_13,121340,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_13,125432,snp,G,A,missense_variant,c.1423G>A p.Val475Ile,OLGJJF_05259,,gcvP,E,Glycine dehydrogenase (decarboxylating) 1,0,0,0,0,0,0,1,0,0,1
+contig_13,133918,snp,T,C,missense_variant,c.863A>G p.Asn288Ser,OLGJJF_05266,,eutR,K,HTH araC/xylS-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_13,137743,ins,G,GC,frameshift_variant,c.19dupC p.Leu7fs,OLGJJF_05269,,,S,Pyridoxamine 5'-phosphate oxidase family protein,0,0,0,0,0,0,1,0,0,1
+contig_13,146421,snp,T,C,missense_variant,c.3182A>G p.Glu1061Gly,OLGJJF_05276,vgrG,,S,Type VI secretion system tip protein VgrG,0,0,0,0,0,1,0,0,0,1
+contig_13,155659,ins,A,AC,frameshift_variant,c.48dupG p.Tyr17fs,OLGJJF_05280,,,M,Small-conductance mechanosensitive channel,0,0,0,0,0,1,0,0,0,1
+contig_13,159548,del,GCGTGGT,G,disruptive_inframe_deletion,c.458_463delACCACG p.Asp153_His154del,OLGJJF_05283,,cadA,P,"Lead, cadmium, zinc and mercury transporting ATPase",1,0,1,0,0,0,1,0,0,3
+contig_13,159548,del,GCGTGGTCGTGGT,G,disruptive_inframe_deletion,c.452_463delACCACGACCACG p.Asp151_His154del,OLGJJF_05283,,cadA,P,"Lead, cadmium, zinc and mercury transporting ATPase",0,0,0,1,0,0,0,0,0,1
+contig_13,162338,del,GC,G,frameshift_variant,c.302delG p.Gly101fs,OLGJJF_05286,,,C,FAD linked oxidase-like protein,0,0,0,0,0,0,1,0,0,1
+contig_13,184523,del,GA,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_13,219779,snp,T,C,missense_variant,c.637A>G p.Ile213Val,OLGJJF_05339,,namA,C,NADH:flavin oxidoreductase/NADH oxidase,0,0,0,0,0,0,1,0,0,1
+contig_13,236607,snp,G,A,missense_variant,c.371G>A p.Gly124Asp,OLGJJF_05352,,gspG,U,Type II secretion system core protein G,0,0,0,0,0,0,1,0,0,1
+contig_13,277137,snp,C,T,missense_variant,c.64G>A p.Ala22Thr,OLGJJF_05396,ecfG,,K,ECF RNA polymerase sigma factor EcfG,0,0,0,0,0,0,1,0,0,1
+contig_14,3748,snp,A,G,synonymous_variant,c.282A>G p.Glu94Glu,OLGJJF_05402,cdhR,,S,HTH-type transcriptional regulator CdhR,0,0,0,0,0,0,1,0,0,1
+contig_14,26977,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_14,29077,ins,C,CG,frameshift_variant,c.337dupG p.Ala113fs,OLGJJF_05424,,,,Roadblock/LAMTOR2 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,31518,snp,A,G,missense_variant,c.659A>G p.His220Arg,OLGJJF_05427,,,,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_14,35584,snp,T,G,missense_variant,c.71A>C p.Asp24Ala,OLGJJF_05431,,,,hypothetical protein,0,1,0,0,0,0,0,0,0,1
+contig_14,56102,del,AG,A,frameshift_variant,c.519delC p.Ser174fs,OLGJJF_05449,,,,DUF2946 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,73907,snp,A,G,synonymous_variant,c.1131A>G p.Ala377Ala,OLGJJF_05468,,,K,PAS domain S-box-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,74118,snp,G,A,missense_variant,c.1342G>A p.Asp448Asn,OLGJJF_05468,,,K,PAS domain S-box-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,81763,snp,A,G,missense_variant,c.481T>C p.Trp161Arg,OLGJJF_05475,lasA,,MT,LasA protease,0,0,0,0,0,0,1,0,0,1
+contig_14,89229,ins,T,TG,frameshift_variant,c.243dupG p.Pro82fs,OLGJJF_05483,rimI,,K,Ribosomal protein S18 acetylase RimI,0,0,0,0,0,0,1,0,0,1
+contig_14,93033,del,CT,C,frameshift_variant,c.1655delT p.Leu552fs,OLGJJF_05486,,maeB,C,Putative fused malic enzyme oxidoreductase putative phosphotransacetylase,0,0,0,1,0,0,0,0,0,1
+contig_14,98601,snp,T,C,missense_variant,c.152A>G p.Glu51Gly,OLGJJF_05489,gspE,nfrB,M,Type II secretion system protein GspE N-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,105205,snp,T,C,missense_variant,c.865A>G p.Thr289Ala,OLGJJF_05496,gcvA,,K,Transcriptional regulator GcvA,0,0,0,0,0,0,1,0,0,1
+contig_14,110130,snp,A,G,missense_variant,c.88A>G p.Thr30Ala,OLGJJF_05501,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,113952,snp,C,T,synonymous_variant,c.330C>T p.Phe110Phe,OLGJJF_05504,,,S,Thermostable hemolysin,0,0,0,0,0,0,1,0,0,1
+contig_14,119010,ins,C,CGGG,disruptive_inframe_insertion,c.1826_1828dupGGG p.Gly609dup,OLGJJF_05508,,bepE_3,V,Putative multidrug resistance protein,0,0,0,0,0,0,1,0,0,1
+contig_14,127776,snp,A,G,missense_variant,c.248A>G p.Lys83Arg,OLGJJF_05514,,,,RNA-binding protein,0,0,0,0,0,0,0,1,0,1
+contig_14,131932,snp,C,T,synonymous_variant,c.693C>T p.Leu231Leu,OLGJJF_05519,,,J,Indoleacetamide hydrolase,0,0,0,0,0,0,1,0,0,1
+contig_14,154252,snp,T,C,missense_variant,c.562A>G p.Thr188Ala,OLGJJF_05540,,,,hypothetical protein,0,0,0,0,0,1,0,1,0,2
+contig_14,154867,ins,A,AC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_14,162051,snp,G,A,missense_variant,c.82G>A p.Glu28Lys,OLGJJF_05548,metQ,,P,D-methionine-binding lipoprotein MetQ,0,0,0,0,0,0,0,1,0,1
+contig_14,201580,snp,A,G,missense_variant,c.512T>C p.Val171Ala,OLGJJF_05581,,arcB,E,Ornithine cyclodeaminase,0,0,0,0,0,0,1,0,0,1
+contig_14,227001,snp,A,G,missense_variant,c.143A>G p.Asn48Ser,OLGJJF_05607,todT,,K,Response regulator protein TodT,0,0,0,0,0,0,1,0,0,1
+contig_14,258713,del,GA,G,frameshift_variant,c.390delT p.Pro131fs,OLGJJF_05637,potA,,P,Spermidine/putrescine import ATP-binding protein PotA,0,0,0,0,0,1,0,1,0,2
+contig_14,266015,snp,C,T,missense_variant,c.175G>A p.Asp59Asn,OLGJJF_05644,,,K,Acetyltransferase,0,0,0,0,0,1,0,0,0,1
+contig_14,278509,snp,C,T,synonymous_variant,c.225G>A p.Arg75Arg,OLGJJF_05655,,,S,DUF1444 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_14,278985,snp,G,T,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_15,3727,del,GT,G,frameshift_variant,c.565delA p.Thr189fs,OLGJJF_05660,lysR,,K,LysR family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_15,9846,snp,A,G,missense_variant,c.671T>C p.Val224Ala,OLGJJF_05664,,,L,DNA 3'-5' helicase II,0,0,0,0,0,0,1,0,0,1
+contig_15,10602,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_15,11036,snp,C,T,missense_variant,c.461G>A p.Arg154His,OLGJJF_05665,,,KT,Response regulatory domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_15,28467,ins,T,TA,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_15,52078,snp,G,T,missense_variant,c.56C>A p.Thr19Asn,OLGJJF_05703,,,,Type 1 fimbrial protein,0,0,0,0,0,0,1,0,0,1
+contig_15,66862,snp,T,G,missense_variant,c.899T>G p.Phe300Cys,OLGJJF_05717,hipA,,S,HipA N-terminal domain protein,0,0,0,0,0,1,0,1,0,2
+contig_15,68798,snp,G,A,missense_variant,c.1093G>A p.Asp365Asn,OLGJJF_05718,oxdC,oxdD,G,Oxalate decarboxylase OxdC,0,0,0,0,0,0,1,0,0,1
+contig_15,72308,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_15,82127,snp,C,T,missense_variant,c.2374G>A p.Ala792Thr,OLGJJF_05729,,,C,Formate dehydrogenase H,0,0,0,0,0,0,1,0,0,1
+contig_15,95417,snp,A,G,missense_variant,c.290T>C p.Val97Ala,OLGJJF_05740,lysR,,,LysR family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_15,104651,snp,C,T,missense_variant,c.322G>A p.Ala108Thr,OLGJJF_05747,,,,Copper-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_15,105266,snp,C,T,synonymous_variant,c.6C>T p.Asn2Asn,OLGJJF_05748,,,EGP,Bcr/CflA family efflux transporter,0,0,0,0,0,0,1,0,0,1
+contig_15,105667,snp,A,G,missense_variant,c.407A>G p.Gln136Arg,OLGJJF_05748,,,EGP,Bcr/CflA family efflux transporter,0,0,0,0,0,0,1,0,0,1
+contig_15,113864,snp,A,G,missense_variant,c.2459T>C p.Val820Ala,OLGJJF_05752,,,S,Alpha-2-macroglobulin,0,0,0,0,0,0,1,0,0,1
+contig_15,138927,snp,T,C,missense_variant,c.1571T>C p.Val524Ala,OLGJJF_05772,dctM,,G,"TRAP transporter, DctM subunit",0,0,0,0,0,0,1,0,0,1
+contig_15,146164,snp,G,A,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_15,158637,snp,A,G,missense_variant,c.449A>G p.Asp150Gly,OLGJJF_05789,,,S,Ribosomal protein S14,0,0,0,0,0,0,1,0,0,1
+contig_15,171881,del,CGCG,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_15,182094,snp,C,T,missense_variant,c.199G>A p.Ala67Thr,OLGJJF_05807,,,S,Heme-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_15,182818,snp,C,A,missense_variant,c.420C>A p.Asp140Glu,OLGJJF_05808,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_15,185827,snp,C,T,missense_variant,c.1598C>T p.Ala533Val,OLGJJF_05810,,,S,Phosphatidylglycerol lysyltransferase,0,0,0,0,0,0,0,1,0,1
+contig_15,187227,ins,A,AG,frameshift_variant,c.413dupG p.Ala139fs,OLGJJF_05811,,,U,Bacterial virulence domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_15,195874,snp,A,G,missense_variant,c.934A>G p.Ile312Val,OLGJJF_05819,,,E,Extracellular solute-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_15,197878,snp,G,A,intergenic,,,,,,,1,0,1,0,0,0,0,0,0,2
+contig_15,205218,snp,A,G,missense_variant,c.233T>C p.Leu78Pro,OLGJJF_05828,rhtA,yddG,EG,Threonine/homoserine exporter RhtA,0,0,0,0,0,0,1,0,0,1
+contig_15,206356,snp,T,C,missense_variant,c.1373A>G p.Tyr458Cys,OLGJJF_05830,,,S,Fibronectin type-III domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_15,211489,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_15,250851,ins,C,CG,frameshift_variant,c.52dupG p.Glu18fs,OLGJJF_05875,,,K,Transcriptional regulator protein,0,0,0,0,0,0,1,0,0,1
+contig_15,255929,snp,T,G,missense_variant,c.89A>C p.Gln30Pro,OLGJJF_05879,,,E,4-hydroxy-2-oxovalerate aldolase,0,0,0,0,0,1,0,1,0,2
+contig_16,3373,ins,A,AG,frameshift_variant,c.664dupG p.Ala222fs,OLGJJF_05896,,fadD,IQ,Long-chain-fatty-acid--CoA ligase,0,0,0,0,0,0,1,0,0,1
+contig_16,6593,snp,G,A,missense_variant,c.501G>A p.Met167Ile,OLGJJF_05898,,coq7,H,3-demethoxyubiquinol 3-hydroxylase,0,0,0,0,0,0,1,0,0,1
+contig_16,9474,snp,A,G,missense_variant,c.641A>G p.His214Arg,OLGJJF_05902,ftsI,ftsI,M,"Peptidoglycan D,D-transpeptidase FtsI",0,0,0,0,0,0,1,0,0,1
+contig_16,11269,snp,A,G,missense_variant,c.592A>G p.Thr198Ala,OLGJJF_05903,,murE,M,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-di aminopimelate ligase",0,0,0,0,0,0,1,0,0,1
+contig_16,29909,snp,G,C,missense_variant,c.2624G>C p.Gly875Ala,OLGJJF_05918,secA,secA,U,Protein translocase subunit SecA 1,1,0,1,0,0,0,0,0,0,2
+contig_16,44029,snp,A,G,missense_variant,c.1090A>G p.Ile364Val,OLGJJF_05934,,proB,F,Glutamate 5-kinase,0,0,0,0,0,0,1,0,0,1
+contig_16,58254,ins,A,AT,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_16,63896,snp,A,G,missense_variant,c.250T>C p.Phe84Leu,OLGJJF_05952,,accC,I,Biotin carboxylase,0,0,0,0,0,0,1,0,0,1
+contig_16,64028,snp,T,C,missense_variant,c.118A>G p.Lys40Glu,OLGJJF_05952,,accC,I,Biotin carboxylase,1,0,1,0,0,0,0,0,0,2
+contig_16,68173,snp,A,G,missense_variant,c.1307A>G p.Asp436Gly,OLGJJF_05957,,mpl,M,"UDP-N-acetylmuramate--L-alanyl-gamma-D-glutamyl-m eso-2,6-diaminoheptandioate ligase",0,1,0,0,0,0,0,0,0,1
+contig_16,79733,snp,C,T,synonymous_variant,c.750C>T p.Asn250Asn,OLGJJF_05968,,araF,G,L-arabinose-binding periplasmic protein,0,0,0,0,0,0,1,0,0,1
+contig_16,84972,snp,C,T,missense_variant,c.341C>T p.Ala114Val,OLGJJF_05973,,pyrF,F,Orotidine 5'-phosphate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_16,118192,snp,G,A,synonymous_variant,c.1380G>A p.Val460Val,OLGJJF_06004,,edd,EG,Phosphogluconate dehydratase,0,0,0,0,0,0,1,0,0,1
+contig_16,148923,snp,A,G,synonymous_variant,c.544T>C p.Leu182Leu,OLGJJF_06032,,,S,ER-bound oxygenase mpaB/mpaB'/Rubber oxygenase catalytic domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_16,166013,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_16,178679,snp,T,C,missense_variant,c.239A>G p.His80Arg,OLGJJF_06059,,,M,PDZ domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_16,182106,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_16,187930,snp,C,G,missense_variant,c.94C>G p.Leu32Val,OLGJJF_06066,,oxyR,K,HTH lysR-type domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_16,188055,snp,G,T,missense_variant,c.219G>T p.Glu73Asp,OLGJJF_06066,,oxyR,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_16,188986,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_16,203785,snp,C,G,missense_variant,c.289G>C p.Glu97Gln,OLGJJF_06081,,aroG,E,3-deoxy-7-phosphoheptulonate synthase,0,0,0,0,0,1,0,1,0,2
+contig_16,209477,snp,G,A,missense_variant,c.1642C>T p.Pro548Ser,OLGJJF_06084,,,S,TIGR02099 family protein,0,0,0,0,0,0,1,0,0,1
+contig_16,216107,snp,A,G,missense_variant,c.878T>C p.Val293Ala,OLGJJF_06087,,nadK,F,NAD kinase,0,0,0,0,0,0,1,0,0,1
+contig_16,220613,snp,A,G,missense_variant,c.433A>G p.Met145Val,OLGJJF_06092,,grpE,O,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_16,225752,snp,C,T,missense_variant,c.1073C>T p.Ser358Leu,OLGJJF_06096,menF,pabB,EH,Isochorismate synthase MenF,0,0,0,0,0,0,1,0,0,1
+contig_16,230149,snp,A,G,missense_variant,c.259T>C p.Phe87Leu,OLGJJF_06100,,pcnB,H,Poly(A) polymerase I,0,0,0,0,0,0,1,0,0,1
+contig_16,237015,snp,C,T,missense_variant,c.1519G>A p.Glu507Lys,OLGJJF_06108,mutL,mutL,L,DNA mismatch repair protein MutL,0,0,0,0,0,0,1,0,0,1
+contig_16,242201,snp,A,G,missense_variant,c.467T>C p.Leu156Pro,OLGJJF_06112,,egtC,S,Glutamine amidotransferase,0,0,0,0,0,1,0,1,0,2
+contig_16,245002,snp,A,G,missense_variant,c.22A>G p.Thr8Ala,OLGJJF_06116,,,M,Glycosyltransferase 2-like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_16,249434,snp,A,G,missense_variant,c.433A>G p.Ser145Gly,OLGJJF_06120,,,I,Inositolphosphotransferase Aur1/Ipt1 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_16,250499,snp,T,C,missense_variant,c.863T>C p.Phe288Ser,OLGJJF_06121,,,I,Fatty acid desaturase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,1148,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_17,18474,snp,G,A,missense_variant,c.464C>T p.Ala155Val,OLGJJF_06146,,,C,"Benzene 1,2-dioxygenase system ferredoxin--NAD(+) reductase subunit",0,0,0,0,0,0,1,0,0,1
+contig_17,19642,snp,A,G,missense_variant,c.176T>C p.Val59Ala,OLGJJF_06148,,,Q,"Benzene 1,2-dioxygenase subunit beta",0,0,0,0,0,1,0,0,0,1
+contig_17,36235,snp,C,T,synonymous_variant,c.1002G>A p.Pro334Pro,OLGJJF_06163,,stp1,EGP,Major facilitator superfamily (MFS) profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,38240,snp,G,A,missense_variant,c.833G>A p.Arg278His,OLGJJF_06164,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,52509,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_17,88078,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_17,93043,snp,G,A,missense_variant,c.1168C>T p.Arg390Cys,OLGJJF_06216,rhsB,,M,Putative deoxyribonuclease RhsB,0,0,0,0,0,0,1,0,0,1
+contig_17,95304,snp,A,G,synonymous_variant,c.1518T>C p.Arg506Arg,OLGJJF_06218,vgrG1,,M,Actin cross-linking toxin VgrG1,0,0,0,0,0,1,0,0,0,1
+contig_17,99028,snp,G,A,missense_variant,c.50C>T p.Thr17Met,OLGJJF_06220,yfiN,,T,putative diguanylate cyclase YfiN,0,0,0,0,0,0,1,0,0,1
+contig_17,104101,snp,G,A,missense_variant,c.485C>T p.Thr162Met,OLGJJF_06225,,,G,Periplasmic binding protein domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_17,111441,ins,T,TC,non_coding_transcript_variant, ,OLGJJF_06232,ncS037,,,Burkholderia sRNA 37,0,0,0,0,0,0,1,0,0,1
+contig_17,121844,del,GT,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_17,123197,snp,T,C,missense_variant,c.248A>G p.Asp83Gly,OLGJJF_06243,dhaS,,C,Aldehyde dehydrogenase DhaS,0,0,0,0,0,0,1,0,0,1
+contig_17,123671,snp,T,C,missense_variant,c.353A>G p.Asp118Gly,OLGJJF_06244,,,C,Cytochrome c domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,130017,snp,T,A,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_17,137462,ins,A,AC,frameshift_variant,c.1166dupG p.Thr390fs,OLGJJF_06258,,,EGP,Multidrug efflux pump Tap,0,0,0,0,0,0,1,0,0,1
+contig_17,141454,snp,T,C,missense_variant,c.697T>C p.Cys233Arg,OLGJJF_06260,,,K,HTH araC/xylS-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,146841,snp,T,C,missense_variant,c.695A>G p.Asn232Ser,OLGJJF_06265,,,E,Choline ABC transporter substrate-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_17,147885,snp,T,C,missense_variant,c.1232A>G p.Asp411Gly,OLGJJF_06266,,betC,P,Choline-sulfatase,0,0,0,0,0,0,1,0,0,1
+contig_17,156361,snp,T,C,missense_variant,c.944A>G p.Gln315Arg,OLGJJF_06273,,,C,"3-ketosteroid-9-alpha-monooxygenase, ferredoxin reductase component",0,0,0,0,0,0,1,0,0,1
+contig_17,159400,ins,C,CG,frameshift_variant,c.13dupC p.Arg5fs,OLGJJF_06275,,eftB,C,Electron transfer flavoprotein subunit beta,0,0,0,0,0,1,0,1,0,2
+contig_17,170031,snp,A,G,missense_variant,c.515T>C p.Leu172Pro,OLGJJF_06283,tolB,,U,Tol-Pal system protein TolB,0,0,0,0,0,0,1,0,0,1
+contig_17,179860,snp,G,A,missense_variant,c.755C>T p.Ala252Val,OLGJJF_06291,,rfbF,S,Rhamnosyltransferase II,0,0,0,0,0,0,1,0,0,1
+contig_17,188208,snp,C,T,synonymous_variant,c.318C>T p.Asp106Asp,OLGJJF_06298,,betA,C,Oxygen-dependent choline dehydrogenase,0,0,0,0,0,1,0,1,0,2
+contig_17,196298,snp,T,C,missense_variant,c.334A>G p.Thr112Ala,OLGJJF_06305,,,S,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_17,197680,snp,T,C,missense_variant,c.622A>G p.Thr208Ala,OLGJJF_06306,,,S,DUF2957 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,203756,snp,T,C,missense_variant,c.14T>C p.Val5Ala,OLGJJF_06313,,,S,YCII-related domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_17,227208,snp,A,G,missense_variant,c.695A>G p.Asp232Gly,OLGJJF_06336,,,K,RNA polymerase sigma factor,0,0,0,0,0,0,1,0,0,1
+contig_18,26833,ins,G,GC,frameshift_variant,c.610dupG p.Ala204fs,OLGJJF_06362,,,EGP,MFS transporter,0,0,0,0,0,1,0,1,0,2
+contig_18,26833,ins,G,GCCC,conservative_inframe_insertion,c.608_610dupGGG p.Gly203dup,OLGJJF_06362,,,EGP,MFS transporter,0,0,0,0,0,0,1,0,0,1
+contig_18,34980,ins,T,TG,frameshift_variant,c.549dupG p.Arg184fs,OLGJJF_06370,regX3,,K,Sensory transduction protein regX3,0,0,0,0,0,1,0,0,0,1
+contig_18,35778,snp,T,C,missense_variant,c.554T>C p.Val185Ala,OLGJJF_06371,,hemA,H,Glutamyl-tRNA reductase,0,0,0,0,0,1,0,1,0,2
+contig_18,51381,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_18,57351,snp,C,T,missense_variant,c.805G>A p.Ala269Thr,OLGJJF_06392,,,,Phage tail protein,0,0,0,0,0,0,1,0,0,1
+contig_18,62178,snp,G,A,missense_variant,c.2755G>A p.Gly919Ser,OLGJJF_06394,tssM,icmF1,S,Type VI secretion system membrane subunit TssM,0,0,0,0,0,1,0,1,0,2
+contig_18,62526,snp,G,A,missense_variant,c.3103G>A p.Ala1035Thr,OLGJJF_06394,tssM,icmF1,S,Type VI secretion system membrane subunit TssM,0,0,0,0,0,0,1,0,0,1
+contig_18,73268,snp,A,C,missense_variant,c.308T>G p.Leu103Arg,OLGJJF_06401,impA,impA,S,ImpA N-terminal domain-containing protein,1,0,1,1,1,1,0,1,0,6
+contig_18,80657,snp,T,C,missense_variant,c.1264A>G p.Thr422Ala,OLGJJF_06407,,impC,S,Type VI secretion system contractile sheath large subunit,0,0,0,0,0,0,1,0,0,1
+contig_18,82303,snp,G,A,missense_variant,c.149C>T p.Ser50Phe,OLGJJF_06408,,impB,S,Type VI secretion protein,0,0,0,0,0,0,1,0,0,1
+contig_18,84609,snp,G,T,missense_variant,c.393G>T p.Gln131His,OLGJJF_06411,,hsiJ1,S,"Type VI secretion protein, VC_A0114 family",1,0,1,0,0,0,0,0,0,2
+contig_18,100808,snp,G,A,synonymous_variant,c.546G>A p.Pro182Pro,OLGJJF_06421,,,T,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_18,101751,snp,G,C,missense_variant,c.194G>C p.Gly65Ala,OLGJJF_06422,,,,hypothetical protein,0,0,0,0,0,0,0,1,0,1
+contig_18,102228,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_18,104686,snp,T,C,missense_variant,c.529A>G p.Thr177Ala,OLGJJF_06427,,petC,P,"Ubiquinol-cytochrome c reductase, cytochrome c1",0,0,0,0,0,0,1,0,0,1
+contig_18,108031,ins,G,GC,frameshift_variant,c.169dupG p.Ala57fs,OLGJJF_06430,,ybgI,S,GTP cyclohydrolase 1 type 2,0,0,0,0,0,1,0,0,0,1
+contig_18,111448,ins,G,GC,frameshift_variant,c.254dupG p.Glu86fs,OLGJJF_06435,,hitA,FG,HIT domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_18,114370,snp,T,C,missense_variant,c.239A>G p.Gln80Arg,OLGJJF_06440,,hisA,E,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)me thylideneamino] imidazole-4-carboxamide isomerase,0,0,0,0,0,0,1,0,0,1
+contig_18,120107,snp,G,A,missense_variant,c.1202C>T p.Ser401Leu,OLGJJF_06447,,murA,M,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_18,140400,snp,T,C,missense_variant,c.679A>G p.Ser227Gly,OLGJJF_06467,,gltD,C,Glutamate synthase (NADPH/NADH) small chain,0,0,0,0,0,1,0,1,0,2
+contig_18,144955,snp,T,C,missense_variant,c.913A>G p.Thr305Ala,OLGJJF_06468,,gltB,E,Glutamate synthase (NADPH/NADH) large chain,0,0,0,0,0,0,1,0,0,1
+contig_18,145596,snp,T,C,missense_variant,c.272A>G p.Asp91Gly,OLGJJF_06468,,gltB,E,Glutamate synthase (NADPH/NADH) large chain,0,0,0,0,0,0,0,1,0,1
+contig_18,146672,snp,G,A,missense_variant,c.199C>T p.Pro67Ser,OLGJJF_06469,,,L,Transposase IS200-like domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_18,166659,snp,T,C,missense_variant,c.2123A>G p.His708Arg,OLGJJF_06489,resB,resB,O,Cytochrome c biogenesis protein ResB,0,0,0,0,0,1,0,0,0,1
+contig_18,183736,snp,G,A,missense_variant,c.236C>T p.Thr79Met,OLGJJF_06514,,rpsQ,J,Small ribosomal subunit protein uS17,0,1,0,0,0,0,0,0,0,1
+contig_18,190790,snp,A,G,missense_variant,c.1762T>C p.Phe588Leu,OLGJJF_06526,,fusA,J,Elongation factor G,0,0,0,0,0,1,0,1,0,2
+contig_18,191005,snp,G,A,missense_variant,c.1547C>T p.Ala516Val,OLGJJF_06526,,fusA,J,Elongation factor G,0,0,0,0,0,1,0,1,0,2
+contig_18,192715,snp,A,G,missense_variant,c.431T>C p.Met144Thr,OLGJJF_06527,,rpsG,J,Small ribosomal subunit protein uS7,0,0,0,0,0,1,0,1,0,2
+contig_18,195896,del,GA,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_18,200091,snp,T,C,missense_variant,c.127A>G p.Thr43Ala,OLGJJF_06530,,rpoC,K,DNA-directed RNA polymerase subunit beta',0,0,0,0,0,0,1,0,0,1
+contig_18,201107,snp,T,C,missense_variant,c.3239A>G p.Gln1080Arg,OLGJJF_06531,,rpoB,K,DNA-directed RNA polymerase subunit beta,0,0,0,0,0,1,0,0,0,1
+contig_18,206236,snp,T,C,missense_variant,c.430A>G p.Thr144Ala,OLGJJF_06534,,rplA,J,Large ribosomal subunit protein uL1,0,0,0,0,0,0,0,1,0,1
+contig_18,207263,snp,A,G,missense_variant,c.535T>C p.Phe179Leu,OLGJJF_06536,nusG,nusG,K,Transcription termination/antitermination protein NusG,0,0,0,0,0,0,1,0,0,1
+contig_19,46432,snp,T,C,missense_variant,c.566T>C p.Val189Ala,OLGJJF_06589,,trpS,J,Tryptophan--tRNA ligase,0,0,0,0,0,1,0,0,0,1
+contig_19,59176,ins,T,TC,frameshift_variant,c.833dupC p.Leu279fs,OLGJJF_06601,,,C,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_19,60094,snp,T,C,missense_variant,c.1745T>C p.Val582Ala,OLGJJF_06601,,,C,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_19,60882,snp,T,C,missense_variant,c.1069A>G p.Thr357Ala,OLGJJF_06602,,,K,Histidinol-phosphate aminotransferase,0,0,0,0,0,0,1,0,0,1
+contig_19,75840,del,TG,T,frameshift_variant,c.492delC p.Asn165fs,OLGJJF_06615,,,S,BNR/Asp-box repeat-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_19,98559,snp,T,A,missense_variant,c.118T>A p.Leu40Met,OLGJJF_06635,hlyD,emrA,V,HlyD family secretion protein,0,0,0,0,0,1,0,1,0,2
+contig_19,104802,ins,G,GC,frameshift_variant,c.459dupC p.Glu154fs,OLGJJF_06640,,,C,Isoquinoline 1-oxidoreductase alpha subunit,0,0,0,0,0,0,0,1,0,1
+contig_19,107987,snp,T,C,missense_variant,c.773T>C p.Val258Ala,OLGJJF_06642,lysR,,K,"Transcriptional regulator, LysR family",0,0,0,0,0,0,1,0,0,1
+contig_19,110843,ins,G,GC,frameshift_variant,c.655dupG p.Ala219fs,OLGJJF_06645,,,S,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_19,113197,snp,T,C,missense_variant,c.275A>G p.Asp92Gly,OLGJJF_06646,,,S,Amidohydrolase,0,0,0,0,0,0,1,0,0,1
+contig_19,116542,del,CGT,C,frameshift_variant,c.81_82delAC p.Leu30fs,OLGJJF_06647,,,K,"Transcriptional regulator, winged helix family",0,0,0,0,0,0,1,0,0,1
+contig_19,129555,snp,A,G,missense_variant,c.1226T>C p.Val409Ala,OLGJJF_06657,,,S,alginate export family protein,0,0,0,0,0,0,1,0,0,1
+contig_19,140831,snp,T,C,missense_variant,c.44A>G p.Asp15Gly,OLGJJF_06670,,,S,MEKHLA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_19,142963,snp,T,C,missense_variant,c.1820T>C p.Val607Ala,OLGJJF_06671,czcA,,V,Cobalt-zinc-cadmium resistance protein CzcA,0,0,0,0,0,0,1,0,0,1
+contig_19,153233,ins,C,CGG,frameshift_variant,c.173_174dupGG p.Cys59fs,OLGJJF_06677,,dnaE2,L,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_19,165212,snp,C,T,missense_variant,c.65C>T p.Ala22Val,OLGJJF_06688,,,S,Acetoacetate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_2,1402,snp,T,C,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_2,11016,snp,T,C,synonymous_variant,c.1044T>C p.Asp348Asp,OLGJJF_00623,tssF,,S,Type VI secretion system baseplate subunit TssF,0,0,0,0,0,0,1,0,0,1
+contig_2,11378,snp,T,C,missense_variant,c.1406T>C p.Leu469Pro,OLGJJF_00623,tssF,,S,Type VI secretion system baseplate subunit TssF,0,0,0,0,0,1,0,1,0,2
+contig_2,15715,snp,T,C,missense_variant,c.95T>C p.Val32Ala,OLGJJF_00629,,yjaU,I,AB hydrolase-1 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,23007,snp,A,G,missense_variant,c.31A>G p.Thr11Ala,OLGJJF_00635,,,T,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_2,29977,snp,T,C,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_2,51842,snp,T,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,53068,ins,A,AG,frameshift_variant,c.275dupG p.Phe93fs,OLGJJF_00656,,,T,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_2,70025,ins,G,GCC,frameshift_variant,c.3803_3804dupGG p.Arg1269fs,OLGJJF_00670,,,S,Tetratricopeptide repeat protein,0,0,0,0,0,0,1,0,0,1
+contig_2,81686,snp,C,T,missense_variant,c.227C>T p.Ser76Phe,OLGJJF_00678,,,T,diguanylate cyclase,0,0,0,0,0,0,1,0,0,1
+contig_2,88514,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,104784,ins,G,GC,frameshift_variant,c.337dupG p.Ala113fs,OLGJJF_00697,proW,,P,Glycine betaine/L-proline transport system permease protein proW,0,0,0,0,0,0,1,0,0,1
+contig_2,108671,del,GC,G,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_2,108671,ins,G,GCCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,111619,snp,T,C,missense_variant,c.122A>G p.Asn41Ser,OLGJJF_00704,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,125562,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,132054,snp,T,C,synonymous_variant,c.399A>G p.Ala133Ala,OLGJJF_00725,,,I,Lipase 2,0,0,0,0,0,0,1,0,0,1
+contig_2,134279,snp,T,C,missense_variant,c.778T>C p.Phe260Leu,OLGJJF_00727,,phrB,L,Deoxyribodipyrimidine photo-lyase,0,0,0,0,0,0,1,0,0,1
+contig_2,140816,snp,A,G,missense_variant,c.149T>C p.Ile50Thr,OLGJJF_00737,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,141418,snp,A,G,missense_variant,c.1250T>C p.Val417Ala,OLGJJF_00738,,groL3,O,Chaperonin GroEL,0,0,0,0,0,0,1,0,0,1
+contig_2,144448,snp,G,A,synonymous_variant,c.1311C>T p.Gly437Gly,OLGJJF_00740,,,T,GGDEF domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_2,146943,snp,G,C,synonymous_variant,c.972C>G p.Gly324Gly,OLGJJF_00741,,,T,Cyclic di-GMP phosphodiesterase Gmr,0,0,0,0,0,0,1,0,0,1
+contig_2,148113,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_2,148554,snp,A,G,missense_variant,c.1492T>C p.Cys498Arg,OLGJJF_00742,,,E,Neutral metalloproteinase,0,0,0,0,0,0,1,0,0,1
+contig_2,157949,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_2,175752,snp,C,T,missense_variant,c.38C>T p.Pro13Leu,OLGJJF_00762,,ntaB,K,Flavin reductase,0,0,0,0,0,0,1,0,0,1
+contig_2,187516,ins,C,CG,frameshift_variant,c.23dupC p.Ser9fs,OLGJJF_00771,,,U,TadE-like domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_2,190619,snp,T,C,missense_variant,c.1015A>G p.Ile339Val,OLGJJF_00775,,cpaC1,U,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,191206,snp,G,A,missense_variant,c.428C>T p.Ala143Val,OLGJJF_00775,,cpaC1,U,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,191341,snp,G,A,missense_variant,c.293C>T p.Thr98Ile,OLGJJF_00775,,cpaC1,U,hypothetical protein,0,0,0,0,0,1,0,0,0,1
+contig_2,199212,snp,A,G,missense_variant,c.103A>G p.Thr35Ala,OLGJJF_00784,,yfdH,M,Bactoprenol glucosyl transferase,0,0,0,0,0,1,0,1,0,2
+contig_2,226478,ins,G,GC,frameshift_variant,c.776dupG p.Lys260fs,OLGJJF_00807,lysR,,K,LysR family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_2,229236,ins,G,GT,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,230412,del,AC,A,frameshift_variant,c.143delC p.Pro48fs,OLGJJF_00812,,,S,Glutamine amidotransferase,0,0,0,0,0,1,0,0,0,1
+contig_2,232047,snp,T,C,missense_variant,c.742A>G p.Thr248Ala,OLGJJF_00814,araC,,K,"Transcriptional regulator, AraC family with amidase-like domain",0,0,0,0,0,0,1,0,0,1
+contig_2,242092,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,259895,snp,A,T,missense_variant,c.145T>A p.Tyr49Asn,OLGJJF_00836,,uvrA2,L,UvrABC system protein A,0,0,0,0,0,0,1,0,0,1
+contig_2,262346,snp,T,C,missense_variant,c.892T>C p.Phe298Leu,OLGJJF_00838,,chrA,P,Chromate efflux transporter,0,0,0,0,0,0,1,0,0,1
+contig_2,264023,snp,G,C,synonymous_variant,c.240C>G p.Pro80Pro,OLGJJF_00841,,coxP,C,Heme-copper oxidase subunit III family profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,264093,snp,T,C,missense_variant,c.170A>G p.Asp57Gly,OLGJJF_00841,,coxP,C,Heme-copper oxidase subunit III family profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,265517,snp,T,C,missense_variant,c.1111A>G p.Thr371Ala,OLGJJF_00843,,coxN,C,Alternative cytochrome c oxidase subunit 1,0,0,0,0,0,0,1,0,0,1
+contig_2,277656,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_2,283298,snp,T,C,missense_variant,c.856A>G p.Thr286Ala,OLGJJF_00857,ytfT,,S,Inner membrane ABC transporter permease ytfT,0,0,0,0,0,0,1,0,0,1
+contig_2,285052,snp,T,C,missense_variant,c.613A>G p.Thr205Ala,OLGJJF_00858,,,G,Putative sugar transporter subunit: ATP-binding component of ABC superfamily,0,0,0,0,0,0,1,0,0,1
+contig_2,298728,snp,A,G,missense_variant,c.235A>G p.Ser79Gly,OLGJJF_00869,,,M,Outer membrane lipoprotein-sorting protein,0,0,0,0,0,0,1,0,0,1
+contig_2,318467,snp,T,C,missense_variant,c.101T>C p.Val34Ala,OLGJJF_00888,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,333032,complex,GCC,CCT,missense_variant,c.244_246delGGCinsAGG p.Gly82Arg,OLGJJF_00902,,,I,Dehydratase,0,0,0,0,0,0,1,0,0,1
+contig_2,334818,snp,T,C,synonymous_variant,c.96T>C p.Gly32Gly,OLGJJF_00905,lysR,,K,DNA-binding transcriptional LysR family regulator,0,0,0,0,0,0,0,1,0,1
+contig_2,336113,snp,A,G,missense_variant,c.50A>G p.His17Arg,OLGJJF_00906,,,C,Cytochrome b,0,0,0,0,0,0,1,0,0,1
+contig_2,346922,snp,T,C,missense_variant,c.565T>C p.Cys189Arg,OLGJJF_00916,lysE,,E,LysE family translocator,0,0,0,0,0,0,1,0,0,1
+contig_2,353831,snp,A,G,missense_variant,c.296T>C p.Leu99Pro,OLGJJF_00923,,,S,Acetoacetate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_2,361266,snp,T,C,missense_variant,c.623T>C p.Val208Ala,OLGJJF_00930,,,C,Dimethyl-sulfide monooxygenase,0,0,0,0,0,0,1,0,0,1
+contig_2,367789,snp,T,C,missense_variant,c.185A>G p.Tyr62Cys,OLGJJF_00935,,,S,Cupin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,368449,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,368613,snp,G,A,missense_variant,c.24G>A p.Met8Ile,OLGJJF_00937,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,376647,snp,T,C,missense_variant,c.3379T>C p.Tyr1127His,OLGJJF_00942,,,IQ,Long-chain-fatty-acid--CoA ligase,0,0,0,0,0,0,1,0,0,1
+contig_2,379758,snp,T,C,missense_variant,c.2066T>C p.Val689Ala,OLGJJF_00943,,,C,Natural product biosynthesis luciferase-like monooxygenase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,387560,snp,T,C,missense_variant,c.6548T>C p.Val2183Ala,OLGJJF_00944,,dhbF,Q,Non-ribosomal peptide synthetase,0,0,0,0,0,1,0,0,0,1
+contig_2,420434,snp,T,C,missense_variant,c.583T>C p.Phe195Leu,OLGJJF_00951,syrD,,PQ,ATP-binding protein SyrD,0,0,0,0,0,0,1,0,0,1
+contig_2,427183,snp,A,G,synonymous_variant,c.168T>C p.Ala56Ala,OLGJJF_00955,tetR,,K,TetR family transcriptional regulator,1,0,1,0,0,0,0,0,0,2
+contig_2,434121,snp,C,T,missense_variant,c.52C>T p.Leu18Phe,OLGJJF_00962,,,,hypothetical protein,1,0,1,1,1,1,0,1,0,6
+contig_2,435245,snp,C,T,synonymous_variant,c.2916G>A p.Glu972Glu,OLGJJF_00964,,,G,Beta-mannosidase,0,0,0,0,0,0,1,0,0,1
+contig_2,435608,ins,G,GC,frameshift_variant,c.2552dupG p.Asp852fs,OLGJJF_00964,,,G,Beta-mannosidase,0,0,0,0,0,0,1,0,0,1
+contig_2,436729,snp,T,C,missense_variant,c.1432A>G p.Asn478Asp,OLGJJF_00964,,,G,Beta-mannosidase,0,0,0,0,0,0,1,0,0,1
+contig_2,440226,snp,T,C,missense_variant,c.616A>G p.Thr206Ala,OLGJJF_00965,,,G,"Alpha-1,2-mannosidase",0,0,0,0,0,0,1,0,0,1
+contig_2,457929,snp,G,A,missense_variant,c.601G>A p.Ala201Thr,OLGJJF_00979,,,I,Alpha/beta hydrolase,0,0,0,0,0,0,0,1,0,1
+contig_2,461729,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,475002,ins,G,GC,frameshift_variant,c.281dupG p.Ile95fs,OLGJJF_00993,fecR,,PT,"Fe(2+)-dicitrate sensor, transmembrane component FecR",0,0,0,0,0,0,1,0,0,1
+contig_2,485430,snp,G,A,synonymous_variant,c.354C>T p.Val118Val,OLGJJF_01001,,,I,3-hydroxyisobutyrate dehydrogenase protein,0,0,0,0,0,0,1,0,0,1
+contig_2,533317,complex,AT,G,frameshift_variant&missense_variant,c.367_368delATinsC p.Ile123fs,OLGJJF_01044,lrgB,lrgB,M,Murein hydrolase effector protein LrgB,0,0,0,0,0,0,1,0,0,1
+contig_2,533880,snp,A,C,missense_variant,c.173T>G p.Leu58Arg,OLGJJF_01045,,lrgA,S,Holin-like protein,0,0,0,0,0,0,1,0,0,1
+contig_2,544610,snp,T,C,missense_variant,c.247T>C p.Phe83Leu,OLGJJF_01056,,,M,Porin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,563566,snp,A,G,missense_variant,c.703A>G p.Ile235Val,OLGJJF_01074,,,I,Dibenzothiophene monooxygenase,0,0,0,0,0,1,0,0,0,1
+contig_2,567232,snp,T,C,synonymous_variant,c.1677T>C p.Arg559Arg,OLGJJF_01076,dhaK,,G,Dihydroxyacetone kinase subunit DhaK,0,0,0,0,0,0,1,0,0,1
+contig_2,572326,snp,A,G,synonymous_variant,c.480A>G p.Val160Val,OLGJJF_01082,,,V,Membrane fusion protein biotin-lipoyl like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_2,577421,snp,T,C,missense_variant,c.623A>G p.Gln208Arg,OLGJJF_01087,,,T,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_2,584284,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_2,584284,ins,G,GCCC,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_2,594970,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_2,594970,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_2,595949,snp,A,G,synonymous_variant,c.147T>C p.Arg49Arg,OLGJJF_01100,araC,,K,AraC family transcriptional regulator,0,0,0,0,0,1,0,0,0,1
+contig_2,611739,ins,G,GC,frameshift_variant,c.1055dupG p.Thr353fs,OLGJJF_01115,,,F,Nucleobase:cation symporter,0,0,0,0,0,0,1,0,0,1
+contig_2,615209,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_20,3264,ins,T,TGGG,disruptive_inframe_insertion,c.281_283dupGGG p.Gly94dup,OLGJJF_06708,clcB,,P,Voltage-gated ClC-type chloride channel ClcB,0,0,0,0,0,0,1,0,0,1
+contig_20,6140,del,GT,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_20,8466,snp,G,A,missense_variant,c.1036G>A p.Ala346Thr,OLGJJF_06712,clcA,clcA,P,H(+)/Cl(-) exchange transporter ClcA,0,0,0,0,0,1,0,1,0,2
+contig_20,18951,snp,A,G,missense_variant,c.197T>C p.Val66Ala,OLGJJF_06724,,,C,ATP synthase epsilon chain,0,0,0,0,0,0,1,0,0,1
+contig_20,24416,snp,A,G,synonymous_variant,c.864A>G p.Ala288Ala,OLGJJF_06730,,,T,histidine kinase,0,0,0,0,0,1,0,0,0,1
+contig_20,35110,snp,A,G,missense_variant,c.89A>G p.Glu30Gly,OLGJJF_06741,,virB11,NU,Type IV secretion system protein,0,0,0,0,0,0,1,0,0,1
+contig_20,42869,snp,C,T,missense_variant,c.272G>A p.Gly91Asp,OLGJJF_06748,,azoR,I,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_20,46163,snp,A,G,missense_variant,c.256T>C p.Trp86Arg,OLGJJF_06751,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_20,47614,del,TGC,T,frameshift_variant,c.357_358delGC p.His120fs,OLGJJF_06753,,,K,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_20,63696,snp,C,T,missense_variant,c.485G>A p.Gly162Asp,OLGJJF_06766,surE,,S,5'-nucleotidase SurE 1,0,0,0,0,0,0,0,1,0,1
+contig_20,69364,snp,A,G,missense_variant,c.118T>C p.Ser40Pro,OLGJJF_06773,,,,PASTA domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_20,77120,snp,A,G,missense_variant,c.430T>C p.Tyr144His,OLGJJF_06783,,,S,Oxidoreductase molybdopterin-binding domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_20,86553,del,TG,T,frameshift_variant,c.1165delG p.Ala389fs,OLGJJF_06793,,poxB,EH,Pyruvate dehydrogenase [ubiquinone],0,0,0,0,0,1,0,0,0,1
+contig_20,90454,snp,A,G,synonymous_variant,c.243A>G p.Ala81Ala,OLGJJF_06799,,phoA2,P,Alkaline phosphatase H,0,0,0,0,0,0,1,0,0,1
+contig_20,102762,snp,C,T,synonymous_variant,c.534G>A p.Arg178Arg,OLGJJF_06811,gltC,,K,HTH-type transcriptional regulator GltC,0,0,0,0,0,0,1,0,0,1
+contig_20,105995,ins,A,AC,frameshift_variant,c.1195dupG p.Val399fs,OLGJJF_06815,,,E,Methionine-gamma-lyase,0,0,0,0,0,0,1,0,0,1
+contig_20,121914,snp,T,C,missense_variant,c.781A>G p.Thr261Ala,OLGJJF_06829,,,C,aldehyde dehydrogenase (NAD(+)),0,0,0,0,0,1,0,0,0,1
+contig_20,123901,ins,G,GC,frameshift_variant,c.817dupG p.Ala273fs,OLGJJF_06831,,,K,HTH luxR-type domain-containing protein,0,0,0,0,0,1,0,0,0,1
+contig_20,157081,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_20,160351,snp,A,G,missense_variant,c.364T>C p.Phe122Leu,OLGJJF_06867,araC,,K,AraC family transcriptional regulator,1,1,1,1,1,1,0,1,0,7
+contig_20,162541,ins,A,AG,frameshift_variant,c.414dupG p.Arg139fs,OLGJJF_06869,,,IQ,Short-chain alcohol dehydrogenase like protein,0,0,0,0,0,0,1,0,0,1
+contig_21,4913,snp,A,G,missense_variant,c.635T>C p.Val212Ala,OLGJJF_06874,,,E,Peptidase M14 carboxypeptidase A domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_21,5810,snp,A,G,missense_variant,c.658T>C p.Phe220Leu,OLGJJF_06875,,yaaA,S,UPF0246 protein PA3539,0,0,0,0,0,0,1,0,0,1
+contig_21,17164,snp,T,C,missense_variant,c.74A>G p.Asn25Ser,OLGJJF_06888,,nuoN,C,NADH-quinone oxidoreductase subunit N,0,0,0,0,0,0,1,0,0,1
+contig_21,27503,snp,T,C,missense_variant,c.199A>G p.Thr67Ala,OLGJJF_06897,nuoE,nuoE,C,NADH-quinone oxidoreductase subunit NuoE,0,0,0,0,0,0,1,0,0,1
+contig_21,30857,snp,T,C,intergenic_region,n.30857T>C ,OLGJJF_06902,trnL,,,tRNA-Leu(gag),0,0,0,0,0,0,1,0,0,1
+contig_21,41179,snp,G,A,synonymous_variant,c.1332C>T p.Gly444Gly,OLGJJF_06912,,leuA,E,2-isopropylmalate synthase,0,1,0,0,0,0,0,0,0,1
+contig_21,45027,snp,T,C,synonymous_variant,c.480A>G p.Ala160Ala,OLGJJF_06915,,ilvC,H,Ketol-acid reductoisomerase (NADP(+)),0,0,0,0,0,0,1,0,0,1
+contig_21,45718,snp,C,A,missense_variant,c.376G>T p.Gly126Cys,OLGJJF_06916,,ilvH,E,Acetolactate synthase small subunit,0,0,0,0,0,0,1,0,0,1
+contig_21,45932,snp,G,A,synonymous_variant,c.162C>T p.Asp54Asp,OLGJJF_06916,,ilvH,E,Acetolactate synthase small subunit,0,0,1,0,0,0,0,0,0,1
+contig_21,54380,ins,G,GC,frameshift_variant,c.48dupC p.Val17fs,OLGJJF_06926,,,S,Cytokinin riboside 5'-monophosphate phosphoribohydrolase,0,0,0,0,0,0,1,0,0,1
+contig_21,54523,snp,T,C,missense_variant,c.188T>C p.Val63Ala,OLGJJF_06926,,,S,Cytokinin riboside 5'-monophosphate phosphoribohydrolase,0,0,0,0,0,0,0,1,0,1
+contig_21,59426,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,75870,snp,T,C,missense_variant,c.359T>C p.Leu120Pro,OLGJJF_06946,,upp,F,Uracil phosphoribosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_21,75885,snp,A,G,missense_variant,c.374A>G p.Asp125Gly,OLGJJF_06946,,upp,F,Uracil phosphoribosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_21,78574,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,84399,del,ACCG,A,disruptive_inframe_deletion,c.306_308delGCC p.Pro103del,OLGJJF_06956,,,S,PRC-barrel domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_21,85999,snp,T,C,missense_variant,c.932T>C p.Val311Ala,OLGJJF_06957,,,EGP,MFS transporter,0,0,0,0,0,0,1,0,0,1
+contig_21,88092,snp,C,T,missense_variant,c.1135G>A p.Gly379Ser,OLGJJF_06960,,msbA,V,ATP-dependent lipid A-core flippase,0,0,0,0,0,0,1,0,0,1
+contig_21,98188,snp,T,C,synonymous_variant,c.852A>G p.Thr284Thr,OLGJJF_06966,,dnaE,L,DNA-directed DNA polymerase,0,0,0,0,0,0,1,0,0,1
+contig_21,100221,del,ACG,A,frameshift_variant,c.99_100delGC p.His34fs,OLGJJF_06968,,gluQ,J,Glutamyl-Q tRNA(Asp) synthetase,0,0,0,0,0,0,1,0,0,1
+contig_21,101080,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,101080,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_21,111146,snp,T,C,missense_variant,c.860A>G p.Tyr287Cys,OLGJJF_06975,,,G,6-phosphogluconolactonase,0,0,0,0,0,0,0,1,0,1
+contig_21,114388,snp,A,G,missense_variant,c.175A>G p.Lys59Glu,OLGJJF_06977,,phaZ,I,Poly(3-hydroxybutyrate) depolymerase,0,0,0,1,0,0,0,0,0,1
+contig_21,119344,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,121532,snp,T,C,missense_variant,c.418T>C p.Tyr140His,OLGJJF_06985,,,S,AAA+ ATPase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_21,134084,snp,G,A,missense_variant,c.1241C>T p.Pro414Leu,OLGJJF_06999,,,K,Histidinol-phosphate aminotransferase,0,0,0,0,0,0,0,1,0,1
+contig_21,139977,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,143923,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_21,143923,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_21,153407,del,CCA,C,frameshift_variant,c.38_39delTG p.Val13fs,OLGJJF_07013,,,S,DUF4399 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_22,852,snp,C,G,missense_variant,c.372C>G p.Asp124Glu,OLGJJF_07017,,,,DUF2486 domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_22,5752,snp,A,G,missense_variant,c.58A>G p.Thr20Ala,OLGJJF_07025,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_22,5820,snp,A,G,synonymous_variant,c.126A>G p.Ala42Ala,OLGJJF_07025,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_22,6150,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,1,2
+contig_22,32670,snp,A,G,missense_variant,c.1241A>G p.His414Arg,OLGJJF_07048,,,P,3-phenylpropionate/cinnamic acid dioxygenase ferredoxin--NAD(+) reductase component,0,0,0,0,0,0,1,0,0,1
+contig_22,41683,snp,G,A,missense_variant,c.1016G>A p.Arg339His,OLGJJF_07058,,rpoN2,K,RNA polymerase sigma-54 factor,0,0,0,0,0,0,1,0,0,1
+contig_22,51930,del,TGC,T,frameshift_variant,c.1588_1589delGC p.Ala530fs,OLGJJF_07069,,treZ,G,Malto-oligosyltrehalose trehalohydrolase,0,0,0,0,0,0,0,1,0,1
+contig_22,67056,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_22,100108,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_22,106633,del,CG,C,frameshift_variant,c.1093delG p.Ala365fs,OLGJJF_07117,,,C,Nitrilotriacetate monooxygenase component A,0,0,0,0,0,1,0,0,0,1
+contig_22,114978,snp,T,C,missense_variant,c.764T>C p.Val255Ala,OLGJJF_07126,,,S,DUF2827 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_23,5905,snp,T,C,missense_variant,c.752A>G p.Asp251Gly,OLGJJF_07133,metR,metR,K,HTH-type transcriptional regulator MetR,0,0,0,0,0,0,1,0,0,1
+contig_23,6131,snp,A,G,missense_variant,c.526T>C p.Phe176Leu,OLGJJF_07133,metR,metR,K,HTH-type transcriptional regulator MetR,0,0,0,0,0,0,1,0,0,1
+contig_23,104817,snp,T,G,missense_variant,c.1394A>C p.Asn465Thr,OLGJJF_07211,,,UW,hypothetical protein,0,1,0,0,0,0,0,0,0,1
+contig_24,7234,snp,T,C,synonymous_variant,c.846T>C p.Gly282Gly,OLGJJF_07217,nanT,proP_2,EGP,Sialic acid transporter NanT,0,0,0,0,0,0,1,0,0,1
+contig_24,9258,snp,T,C,missense_variant,c.92T>C p.Leu31Pro,OLGJJF_07219,,,,hypothetical protein,0,0,0,0,0,0,0,1,0,1
+contig_24,10680,snp,T,C,missense_variant,c.512A>G p.Tyr171Cys,OLGJJF_07221,lysR,,K,"Transcriptional regulator, LysR family",0,0,0,0,0,0,1,0,0,1
+contig_24,11178,snp,T,C,missense_variant,c.14A>G p.Gln5Arg,OLGJJF_07221,lysR,,K,"Transcriptional regulator, LysR family",0,0,0,0,0,1,0,1,0,2
+contig_24,15545,snp,T,C,missense_variant,c.1252A>G p.Ser418Gly,OLGJJF_07227,,,J,Amidase family protein,0,0,0,0,0,0,1,0,0,1
+contig_24,19061,snp,T,C,missense_variant,c.698T>C p.Val233Ala,OLGJJF_07229,,,K,"HTH-type transcriptional regulator AbgR,putative DNA-binding transcriptional regulator,pca operon transcription factor PcaQ,LysR substrate binding domain",0,0,0,0,0,0,1,0,0,1
+contig_24,21096,snp,T,C,missense_variant,c.971T>C p.Val324Ala,OLGJJF_07231,,,M,peptidoglycan glycosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_24,25878,snp,T,C,missense_variant,c.995T>C p.Val332Ala,OLGJJF_07235,,dgoD,M,D-galactonate dehydratase,0,0,0,0,0,0,1,0,0,1
+contig_24,42733,snp,G,A,missense_variant,c.719C>T p.Pro240Leu,OLGJJF_07251,,,I,Fatty acid desaturase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_24,48929,snp,A,G,synonymous_variant,c.570T>C p.Asn190Asn,OLGJJF_07257,,ribB,H,"3,4-dihydroxy-2-butanone 4-phosphate synthase",0,0,0,0,0,0,0,1,0,1
+contig_24,53416,snp,T,C,missense_variant,c.68T>C p.Val23Ala,OLGJJF_07261,,miaB,J,tRNA-2-methylthio-N(6)-dimethylallyladenosine synthase,0,0,0,0,0,0,1,0,0,1
+contig_24,79393,snp,T,C,missense_variant,c.434A>G p.His145Arg,OLGJJF_07282,,atm1,V,ABC transporter ATP-binding protein/permease,0,0,0,0,0,0,1,0,0,1
+contig_24,86306,snp,T,C,synonymous_variant,c.123A>G p.Glu41Glu,OLGJJF_07288,,fadB,I,"Enoyl-CoA hydratase / 3,2-trans-enoyl-CoA isomerase / 3-hydroxyacyl-CoA dehydrogenase",0,0,0,0,0,0,1,0,0,1
+contig_24,88016,snp,G,A,missense_variant,c.319C>T p.Pro107Ser,OLGJJF_07289,,,C,3-methylmercaptopropionyl-CoA dehydrogenase,0,1,0,0,0,0,0,0,0,1
+contig_24,99446,snp,T,C,missense_variant,c.437A>G p.Gln146Arg,OLGJJF_07302,,hit,FG,HIT domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_24,104538,snp,C,T,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_25,269,snp,C,G,synonymous_variant,c.255C>G p.Pro85Pro,OLGJJF_07304,,,,hypothetical protein,0,0,0,0,1,0,0,0,0,1
+contig_25,275,snp,G,C,missense_variant,c.261G>C p.Glu87Asp,OLGJJF_07304,,,,hypothetical protein,0,0,0,0,1,0,0,0,0,1
+contig_25,1979,snp,T,C,synonymous_variant,c.228T>C p.Val76Val,OLGJJF_07305,,,,hypothetical protein,0,0,1,0,0,0,0,0,0,1
+contig_25,2024,snp,G,C,synonymous_variant,c.273G>C p.Leu91Leu,OLGJJF_07305,,,,hypothetical protein,0,0,0,0,1,0,0,0,0,1
+contig_25,2057,snp,T,G,missense_variant,c.306T>G p.Phe102Leu,OLGJJF_07305,,,,hypothetical protein,0,1,1,0,1,0,0,0,0,3
+contig_25,2066,snp,G,C,missense_variant,c.315G>C p.Glu105Asp,OLGJJF_07305,,,,hypothetical protein,0,1,1,0,1,0,1,0,0,4
+contig_25,2129,snp,G,C,synonymous_variant,c.378G>C p.Val126Val,OLGJJF_07305,,,,hypothetical protein,0,1,1,0,1,0,1,0,0,4
+contig_25,5223,snp,T,C,missense_variant,c.809A>G p.Asn270Ser,OLGJJF_07307,,,S,Aminomethyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_25,21943,ins,C,CG,frameshift_variant,c.162dupC p.Gly55fs,OLGJJF_07322,,,S,DUF2339 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_25,25246,snp,A,G,missense_variant,c.370A>G p.Thr124Ala,OLGJJF_07325,cdhR,,K,HTH-type transcriptional regulator CdhR,0,0,0,0,0,0,1,0,0,1
+contig_25,26975,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_25,49487,snp,G,T,missense_variant,c.699G>T p.Glu233Asp,OLGJJF_07353,,sdaA,E,L-serine dehydratase,0,0,0,0,0,0,1,0,0,1
+contig_25,51069,snp,C,T,synonymous_variant,c.879C>T p.Gly293Gly,OLGJJF_07354,,soxB,E,Sarcosine oxidase subunit beta,0,0,0,0,0,0,1,0,0,1
+contig_25,52764,snp,A,G,missense_variant,c.1019A>G p.Asp340Gly,OLGJJF_07356,,soxA,C,Sarcosine oxidase subunit alpha,0,0,0,0,0,0,1,0,0,1
+contig_25,52856,snp,A,G,missense_variant,c.1111A>G p.Thr371Ala,OLGJJF_07356,,soxA,C,Sarcosine oxidase subunit alpha,0,0,0,0,0,0,0,1,0,1
+contig_25,53457,ins,C,CG,frameshift_variant,c.1717dupG p.Ala573fs,OLGJJF_07356,,soxA,C,Sarcosine oxidase subunit alpha,0,0,0,0,0,0,1,0,0,1
+contig_25,72305,snp,T,C,missense_variant,c.49T>C p.Phe17Leu,OLGJJF_07374,,,S,Alpha-2-macroglobulin,0,0,0,0,0,0,1,0,0,1
+contig_25,73283,snp,G,A,missense_variant,c.1027G>A p.Asp343Asn,OLGJJF_07374,,,S,Alpha-2-macroglobulin,1,1,1,1,1,1,0,1,0,7
+contig_25,79500,snp,T,C,missense_variant,c.1187T>C p.Val396Ala,OLGJJF_07375,,,M,peptidoglycan glycosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_25,80854,snp,T,A,stop_lost&splice_region_variant,c.1299A>T p.Ter433Tyrext*?,OLGJJF_07377,,,NT,hypothetical protein,0,0,0,0,0,0,1,0,1,2
+contig_26,7394,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_26,10927,snp,C,T,missense_variant,c.931C>T p.Arg311Cys,OLGJJF_07391,,,I,Acetyl-CoA acetyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_26,21984,snp,G,A,synonymous_variant,c.759G>A p.Ala253Ala,OLGJJF_07399,,deoA,F,Thymidine phosphorylase,0,0,0,0,0,0,1,0,0,1
+contig_26,28783,del,CGG,C,frameshift_variant,c.142_143delGG p.Gly48fs,OLGJJF_07405,,,S,hypothetical protein,0,0,0,0,0,1,1,1,0,3
+contig_26,43763,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_26,46827,snp,T,C,missense_variant,c.644T>C p.Val215Ala,OLGJJF_07419,,,C,Oxidoreductase,0,0,0,0,0,0,1,0,0,1
+contig_26,47762,snp,C,T,missense_variant,c.233C>T p.Pro78Leu,OLGJJF_07420,,,C,Isoquinoline 1-oxidoreductase subunit alpha,0,0,0,0,0,0,1,0,0,1
+contig_26,62292,snp,T,G,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_26,67160,snp,A,G,missense_variant,c.3092A>G p.Gln1031Arg,OLGJJF_07432,,pyc,C,Pyruvate carboxylase,0,0,0,0,0,1,0,0,0,1
+contig_27,13073,snp,T,C,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_27,16427,snp,T,C,missense_variant,c.788A>G p.Tyr263Cys,OLGJJF_07449,,gshA,H,Glutamate--cysteine ligase,0,0,0,0,0,0,1,0,0,1
+contig_27,22784,del,GGC,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_27,26071,snp,G,A,missense_variant,c.29C>T p.Ala10Val,OLGJJF_07461,,,,Tat pathway signal protein,0,0,0,0,0,0,1,0,0,1
+contig_27,36582,snp,G,A,synonymous_variant,c.1074G>A p.Ser358Ser,OLGJJF_07471,,gyrB,L,DNA gyrase subunit B,0,0,0,0,0,0,1,0,0,1
+contig_27,36722,snp,C,G,missense_variant,c.1214C>G p.Ala405Gly,OLGJJF_07471,,gyrB,L,DNA gyrase subunit B,0,0,0,0,0,0,1,0,0,1
+contig_27,39747,snp,T,C,synonymous_variant,c.1032T>C p.Ser344Ser,OLGJJF_07472,,,D,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_27,46762,snp,T,C,missense_variant,c.1186A>G p.Thr396Ala,OLGJJF_07477,,,L,Rad50/SbcC-type AAA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_27,48992,snp,T,C,missense_variant,c.500A>G p.His167Arg,OLGJJF_07478,,,EH,Phosphoadenosine phosphosulphate reductase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_28,4527,snp,T,C,missense_variant,c.368A>G p.Tyr123Cys,OLGJJF_07491,,,K,Transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_28,6945,snp,T,C,missense_variant,c.485T>C p.Val162Ala,OLGJJF_07493,,pfpI,S,Glutamine amidotransferase,0,0,0,0,0,1,0,1,0,2
+contig_28,7020,snp,T,C,missense_variant,c.560T>C p.Leu187Pro,OLGJJF_07493,,pfpI,S,Glutamine amidotransferase,0,0,0,1,1,0,0,0,0,2
+contig_28,11911,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_28,15248,snp,C,T,missense_variant,c.194G>A p.Arg65Gln,OLGJJF_07501,,,K,Pyruvate dehydrogenase complex repressor,0,0,0,0,0,1,0,1,0,2
+contig_28,31917,snp,C,T,missense_variant,c.35C>T p.Pro12Leu,OLGJJF_07516,,,G,NodB-like y domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_29,8013,snp,C,T,missense_variant,c.37C>T p.Arg13Cys,OLGJJF_07530,,pheA,E,Bifunctional chorismate mutase/prephenate dehydratase,0,1,0,0,0,0,0,0,0,1
+contig_29,25956,snp,C,A,missense_variant,c.214C>A p.Leu72Met,OLGJJF_07547,metI,metI,P,D-methionine transport system permease protein MetI,0,1,0,0,0,0,0,0,0,1
+contig_29,26419,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,1231,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,20462,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,30723,snp,T,C,missense_variant,c.484A>G p.Thr162Ala,OLGJJF_01162,fabG,,IQ,3-oxoacyl-[acyl-carrier-protein] reductase FabG,0,0,0,0,0,0,1,0,0,1
+contig_3,32368,snp,C,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,35652,snp,A,G,synonymous_variant,c.135T>C p.Arg45Arg,OLGJJF_01166,,acpA,M,phospholipase C,0,0,0,0,0,0,1,0,0,1
+contig_3,41099,snp,C,A,missense_variant,c.1408G>T p.Gly470Cys,OLGJJF_01170,,tse1,NT,Methyl-accepting chemotaxis sensory transducer,0,0,0,0,0,0,1,0,0,1
+contig_3,42838,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_3,45274,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,46792,snp,A,G,missense_variant,c.1372T>C p.Ser458Pro,OLGJJF_01173,,,G,exo-alpha-sialidase,0,0,0,0,0,0,1,0,0,1
+contig_3,48016,snp,T,C,missense_variant,c.148A>G p.Asn50Asp,OLGJJF_01173,,,G,exo-alpha-sialidase,0,0,0,0,0,0,0,1,0,1
+contig_3,53247,snp,C,A,missense_variant,c.171G>T p.Trp57Cys,OLGJJF_01178,,,ET,"Amino acid ABC transporter substrate-binding protein, PAAT family",1,0,1,1,1,1,0,1,0,6
+contig_3,62137,ins,C,CGGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,62395,snp,A,G,missense_variant,c.1429T>C p.Ser477Pro,OLGJJF_01188,,,T,Diguanylate cyclase,0,0,0,0,0,0,1,0,0,1
+contig_3,65593,ins,T,TG,frameshift_variant,c.1255dupG p.Ala419fs,OLGJJF_01189,,,C,Nicotinate dehydrogenase large molybdopterin subunit,0,0,0,0,0,0,1,0,0,1
+contig_3,78446,snp,T,C,missense_variant,c.2513T>C p.Leu838Pro,OLGJJF_01199,,uca,EI,Urea carboxylase,0,0,0,0,0,0,1,0,0,1
+contig_3,92353,snp,C,T,synonymous_variant,c.303C>T p.Ala101Ala,OLGJJF_01209,,,S,WGR domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,112441,snp,A,G,missense_variant,c.2132T>C p.Val711Ala,OLGJJF_01219,,clpV,O,Clp protease ATPase,0,0,0,0,0,0,1,0,0,1
+contig_3,113466,snp,T,G,missense_variant,c.1107A>C p.Glu369Asp,OLGJJF_01219,,clpV,O,Clp protease ATPase,0,0,0,1,1,0,0,0,0,2
+contig_3,114604,ins,A,AG,frameshift_variant,c.1072dupC p.Leu358fs,OLGJJF_01220,tssG,,S,Type VI secretion system baseplate subunit TssG,0,0,0,0,0,0,0,1,0,1
+contig_3,118976,snp,A,G,missense_variant,c.1222T>C p.Cys408Arg,OLGJJF_01224,tssC1,,S,Type VI secretion system sheath protein TssC1,0,0,0,0,0,0,1,0,0,1
+contig_3,120845,snp,G,A,synonymous_variant,c.1095C>T p.Asp365Asp,OLGJJF_01226,impA,,S,ImpA N-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,122906,snp,T,C,missense_variant,c.1378A>G p.Thr460Ala,OLGJJF_01227,,,KLT,non-specific serine/threonine protein kinase,0,0,0,0,0,0,1,0,0,1
+contig_3,126210,del,AGC,A,frameshift_variant,c.2448_2449delGC p.Leu817fs,OLGJJF_01229,tssM,icmF,S,Type VI secretion system membrane subunit TssM,0,0,0,0,0,0,1,0,0,1
+contig_3,127441,snp,T,C,missense_variant,c.1219A>G p.Thr407Ala,OLGJJF_01229,tssM,icmF,S,Type VI secretion system membrane subunit TssM,0,0,0,0,0,0,1,0,0,1
+contig_3,130128,ins,A,AC,frameshift_variant,c.1274dupG p.His426fs,OLGJJF_01231,tssK1,,S,Type VI secretion system baseplate component TssK1,0,0,0,0,0,1,0,0,0,1
+contig_3,150024,snp,A,G,missense_variant,c.875A>G p.Asn292Ser,OLGJJF_01246,,,,hypothetical protein,0,0,0,0,0,1,0,1,0,2
+contig_3,152589,snp,T,C,missense_variant,c.791A>G p.His264Arg,OLGJJF_01248,,,K,HTH araC/xylS-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,152793,snp,A,G,missense_variant,c.587T>C p.Leu196Pro,OLGJJF_01248,,,K,HTH araC/xylS-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,172071,snp,T,C,synonymous_variant,c.651A>G p.Pro217Pro,OLGJJF_01271,fliK,,,Flagellar hook-length control protein FliK,0,0,0,0,0,0,1,0,0,1
+contig_3,186611,snp,T,C,missense_variant,c.74A>G p.Gln25Arg,OLGJJF_01282,,,S,DUF2252 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,190629,snp,A,G,missense_variant,c.946A>G p.Ile316Val,OLGJJF_01285,,shiA,EGP,Shikimate transporter,0,0,0,0,0,0,1,0,0,1
+contig_3,205058,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,208487,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_3,209725,snp,T,C,synonymous_variant,c.423T>C p.Leu141Leu,OLGJJF_01303,,,,Resolvase/invertase-type recombinase catalytic domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,213884,snp,C,T,stop_gained,c.417G>A p.Trp139*,OLGJJF_01306,,,P,Rhodanese domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_3,215579,snp,T,C,missense_variant,c.253A>G p.Thr85Ala,OLGJJF_01308,,uspA,T,Universal stress protein,0,0,0,0,0,0,1,0,0,1
+contig_3,216130,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,226735,snp,T,C,missense_variant,c.700A>G p.Met234Val,OLGJJF_01317,,,E,Leucine-binding protein domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,242495,ins,G,GC,frameshift_variant,c.224dupG p.Ala76fs,OLGJJF_01333,,,E,Glycine/D-amino acid oxidase-like deaminating enzyme,0,0,0,0,0,1,0,0,0,1
+contig_3,247252,snp,T,C,missense_variant,c.329T>C p.Met110Thr,OLGJJF_01340,gntR,,K,GntR family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_3,248690,snp,T,C,missense_variant,c.143T>C p.Leu48Pro,OLGJJF_01342,,,S,3-keto-5-aminohexanoate cleavage protein,0,0,0,0,0,0,1,0,0,1
+contig_3,250006,ins,T,TGG,frameshift_variant,c.309_310dupGG p.Ala104fs,OLGJJF_01343,,,G,Major facilitator superfamily (MFS) profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,254639,snp,A,G,missense_variant,c.551T>C p.Val184Ala,OLGJJF_01347,clcA,,P,H(+)/Cl(-) exchange transporter ClcA,0,0,0,0,0,0,1,0,0,1
+contig_3,261887,snp,T,C,missense_variant,c.1906T>C p.Phe636Leu,OLGJJF_01352,,,S,Fusaric acid resistance protein,0,0,0,0,0,1,0,1,0,2
+contig_3,273637,snp,T,C,missense_variant,c.244A>G p.Thr82Ala,OLGJJF_01363,,,E,Beta-alanine--pyruvate aminotransferase,0,0,0,0,0,0,1,0,0,1
+contig_3,274901,del,CGGCTGATT,C,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_3,285638,snp,C,G,missense_variant,c.675G>C p.Trp225Cys,OLGJJF_01375,,,G,Putative tartrate transporter,0,1,0,0,0,0,0,0,0,1
+contig_3,289474,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,289609,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,292796,snp,A,G,missense_variant,c.1183A>G p.Thr395Ala,OLGJJF_01380,,kch,P,Voltage-gated potassium channel Kch,0,0,0,0,0,0,1,0,0,1
+contig_3,293057,snp,T,C,missense_variant,c.175T>C p.Trp59Arg,OLGJJF_01381,,,S,VTT domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,294929,snp,T,C,missense_variant,c.1457T>C p.Val486Ala,OLGJJF_01382,,,T,Methyl-accepting chemotaxis sensory transducer,0,0,0,0,0,0,1,0,0,1
+contig_3,302282,snp,T,C,missense_variant,c.779T>C p.Val260Ala,OLGJJF_01386,,,M,"Efflux transporter, RND family, MFP subunit",0,0,0,0,0,0,1,0,0,1
+contig_3,321739,snp,T,C,missense_variant,c.421A>G p.Ser141Gly,OLGJJF_01404,rafR,,K,HTH-type transcriptional regulator RafR,0,0,0,0,0,0,1,0,0,1
+contig_3,322278,snp,T,C,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_3,324092,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,329866,snp,T,C,missense_variant,c.397T>C p.Trp133Arg,OLGJJF_01410,,,O,Carboxymuconolactone decarboxylase-like domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_3,330121,snp,G,A,synonymous_variant,c.204G>A p.Arg68Arg,OLGJJF_01411,,,S,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_3,330349,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_3,330349,snp,C,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,336032,del,TA,T,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_3,337005,del,AC,A,frameshift_variant,c.331delG p.Val111fs,OLGJJF_01417,,,M,Porin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,340409,snp,T,C,stop_lost&splice_region_variant,c.1141T>C p.Ter381Argext*?,OLGJJF_01419,,glpQ,C,glycerophosphodiester phosphodiesterase,0,0,0,0,0,1,0,1,0,2
+contig_3,346469,snp,A,G,missense_variant,c.967A>G p.Thr323Ala,OLGJJF_01424,,,C,Methanesulfonate monooxygenase,0,0,0,0,0,0,1,0,0,1
+contig_3,359284,snp,T,C,missense_variant,c.103T>C p.Tyr35His,OLGJJF_01436,,afuA,P,ABC transporter substrate-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_3,366019,snp,T,C,start_lost,c.2T>C p.Met1?,OLGJJF_01442,,,K,HTH araC/xylS-type domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_3,384748,snp,A,G,missense_variant,c.68A>G p.Tyr23Cys,OLGJJF_01458,,kptA,H,putative RNA 2'-phosphotransferase,0,0,0,0,0,0,1,0,0,1
+contig_3,385368,snp,C,T,synonymous_variant,c.327G>A p.Gly109Gly,OLGJJF_01459,,,S,DUF3995 domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_3,388671,snp,C,T,missense_variant,c.302G>A p.Gly101Glu,OLGJJF_01461,,,L,DNA polymerase beta,0,0,0,0,0,0,1,0,0,1
+contig_3,402375,snp,A,G,missense_variant,c.272T>C p.Val91Ala,OLGJJF_01472,zraR,zraR,K,Transcriptional regulatory protein ZraR,0,0,0,0,0,0,1,0,0,1
+contig_3,405069,snp,T,C,missense_variant,c.227T>C p.Val76Ala,OLGJJF_01474,,,S,Drug:proton antiporter,0,0,0,0,0,0,1,0,0,1
+contig_3,407179,snp,G,A,synonymous_variant,c.1089C>T p.Gly363Gly,OLGJJF_01476,,,M,Right handed beta helix domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_3,419959,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,422773,ins,A,AC,frameshift_variant,c.576dupG p.Ter193fs,OLGJJF_01487,,,S,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_3,423838,snp,T,C,missense_variant,c.362T>C p.Leu121Pro,OLGJJF_01488,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,427465,snp,T,C,missense_variant,c.13A>G p.Thr5Ala,OLGJJF_01493,,,K,HTH hxlR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,437797,snp,A,T,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_3,448534,snp,T,C,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_3,450725,snp,T,C,synonymous_variant,c.177T>C p.Gly59Gly,OLGJJF_01509,,,S,Permuted papain-like amidase YaeF/Yiix C92 family enzyme,0,0,0,0,0,0,1,0,0,1
+contig_3,453063,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,459405,snp,A,G,missense_variant,c.859T>C p.Phe287Leu,OLGJJF_01518,gsiB,gsiB_6,E,Glutathione-binding protein GsiB,0,0,0,0,0,0,1,0,0,1
+contig_3,476350,del,GC,G,frameshift_variant,c.1340delC p.Pro447fs,OLGJJF_01529,,,C,Cytochrome c domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,476350,ins,G,GC,frameshift_variant,c.1340dupC p.Val448fs,OLGJJF_01529,,,C,Cytochrome c domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_3,482205,snp,G,A,missense_variant,c.82C>T p.Arg28Cys,OLGJJF_01538,,,C,FAD/NAD(P)-binding domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,487342,snp,T,C,missense_variant,c.1285T>C p.Phe429Leu,OLGJJF_01543,,,E,Amino acid permease-associated region,0,0,0,0,0,1,0,1,0,2
+contig_3,493287,snp,T,C,missense_variant,c.248A>G p.Asp83Gly,OLGJJF_01547,,,T,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_3,494359,snp,C,G,missense_variant,c.67C>G p.Leu23Val,OLGJJF_01549,,,K,RNA polymerase sigma 38 subunit,0,0,0,0,0,0,1,0,0,1
+contig_3,500346,snp,A,C,missense_variant,c.668A>C p.Asp223Ala,OLGJJF_01555,,,P,EmrB/QacA family drug resistance transporter,0,0,0,0,0,0,1,0,0,1
+contig_3,502219,snp,T,C,missense_variant,c.542A>G p.His181Arg,OLGJJF_01556,,cat1,C,Succinyl-CoA:coenzyme A transferase,0,0,0,0,0,0,0,1,0,1
+contig_3,508671,snp,T,C,missense_variant,c.292T>C p.Trp98Arg,OLGJJF_01562,,ppd,EH,Phosphonopyruvate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_3,509892,snp,T,C,missense_variant,c.332T>C p.Met111Thr,OLGJJF_01563,,phnW,E,2-aminoethylphosphonate--pyruvate transaminase,0,0,0,0,0,0,1,0,0,1
+contig_3,511182,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_3,516718,snp,G,A,synonymous_variant,c.60C>T p.Phe20Phe,OLGJJF_01568,,,,DUF3509 domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_3,537819,snp,T,C,missense_variant,c.305T>C p.Val102Ala,OLGJJF_01582,pgaD,,,Biofilm PGA synthesis auxiliary protein PgaD,0,0,0,0,0,0,1,0,0,1
+contig_3,549597,snp,A,G,synonymous_variant,c.1410A>G p.Ala470Ala,OLGJJF_01592,,ahpF,C,Alkyl hydroperoxide reductase subunit F,0,0,0,0,0,0,1,0,0,1
+contig_3,556873,snp,T,C,missense_variant,c.3056A>G p.Gln1019Arg,OLGJJF_01600,cydC,,V,Thiol reductant ABC exporter subunit CydC,0,0,0,0,0,0,1,0,0,1
+contig_3,558816,snp,A,G,synonymous_variant,c.1113T>C p.Gly371Gly,OLGJJF_01600,cydC,,V,Thiol reductant ABC exporter subunit CydC,0,0,0,0,0,1,0,1,0,2
+contig_3,564273,snp,T,C,synonymous_variant,c.1119A>G p.Pro373Pro,OLGJJF_01605,,mmr,P,MFS transporter,1,1,1,1,1,1,1,1,1,9
+contig_3,567502,ins,G,GA,frameshift_variant,c.388dupT p.Ser130fs,OLGJJF_01608,,,S,DUF3592 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_3,570721,snp,T,C,synonymous_variant,c.417A>G p.Thr139Thr,OLGJJF_01612,,,NT,Methyl-accepting chemotaxis sensory transducer,0,0,0,0,0,0,1,0,0,1
+contig_3,571413,snp,T,C,missense_variant,c.2111A>G p.Asp704Gly,OLGJJF_01613,,,T,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_3,581110,snp,A,G,missense_variant,c.22A>G p.Thr8Ala,OLGJJF_01620,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_30,1542,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_30,3569,snp,G,A,missense_variant,c.1262G>A p.Gly421Asp,OLGJJF_07551,,fumA,C,Fumarate hydratase class I,0,0,0,0,0,0,1,0,0,1
+contig_30,5303,snp,C,T,synonymous_variant,c.762C>T p.Arg254Arg,OLGJJF_07553,,murI,M,Glutamate racemase,0,0,0,0,0,0,1,0,0,1
+contig_30,13134,snp,T,G,missense_variant,c.673A>C p.Ile225Leu,OLGJJF_07565,efeU,efeU,P,Ferrous iron permease efeU,0,0,0,0,0,1,0,1,0,2
+contig_30,15976,snp,T,C,missense_variant,c.1139A>G p.Asn380Ser,OLGJJF_07568,,uvrB,L,UvrABC system protein B,0,0,0,0,0,0,1,0,0,1
+contig_30,18650,del,GT,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_32,3497,snp,G,A,missense_variant,c.2449G>A p.Ala817Thr,OLGJJF_07584,,,D,DUF802 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_33,1182,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_33,1486,snp,T,C,missense_variant,c.736A>G p.Met246Val,OLGJJF_07592,,,I,Enoyl-CoA hydratase,0,0,0,0,0,1,0,1,0,2
+contig_37,181,snp,T,G,intergenic,,,,,,,0,1,0,0,1,1,0,0,0,3
+contig_37,279,snp,G,A,synonymous_variant,c.144C>T p.Arg48Arg,OLGJJF_07597,,,,hypothetical protein,0,1,0,0,1,1,0,0,0,3
+contig_37,291,snp,G,C,synonymous_variant,c.132C>G p.Val44Val,OLGJJF_07597,,,,hypothetical protein,0,1,0,0,1,1,0,0,0,3
+contig_37,331,snp,T,C,missense_variant,c.92A>G p.Asn31Ser,OLGJJF_07597,,,,hypothetical protein,0,1,0,0,1,1,0,0,0,3
+contig_37,360,complex,CACC,GACT,synonymous_variant,c.60_63delGGTGinsAGTC p.22,OLGJJF_07597,,,,hypothetical protein,0,1,0,0,1,1,0,0,0,3
+contig_37,519,snp,T,C,intergenic,,,,,,,0,1,0,0,1,1,0,0,0,3
+contig_37,654,snp,G,A,intergenic,,,,,,,0,1,0,0,1,1,0,0,0,3
+contig_37,987,snp,G,C,intergenic,,,,,,,0,1,0,0,1,1,1,0,1,5
+contig_37,1014,snp,G,A,intergenic,,,,,,,0,1,0,0,1,1,1,0,1,5
+contig_37,1131,snp,G,T,intergenic,,,,,,,0,1,0,0,1,1,1,0,1,5
+contig_37,1321,snp,C,T,intergenic,,,,,,,0,0,0,0,1,1,0,0,1,3
+contig_37,1326,snp,C,T,intergenic,,,,,,,0,0,0,0,1,1,0,0,1,3
+contig_37,1338,snp,T,C,intergenic,,,,,,,0,0,0,0,1,1,0,0,1,3
+contig_38,226,snp,G,C,synonymous_variant,c.705C>G p.Val235Val,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,469,snp,G,A,synonymous_variant,c.462C>T p.Gly154Gly,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,475,snp,A,G,synonymous_variant,c.456T>C p.Arg152Arg,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,487,snp,G,A,synonymous_variant,c.444C>T p.His148His,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,622,snp,A,G,synonymous_variant,c.309T>C p.Ile103Ile,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,654,snp,G,A,synonymous_variant,c.277C>T p.Leu93Leu,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,685,complex,CGCT,GGCA,synonymous_variant,c.243_246delAGCGinsTGCC p.83,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,736,snp,C,T,synonymous_variant,c.195G>A p.Ala65Ala,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,793,snp,C,T,synonymous_variant,c.138G>A p.Lys46Lys,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,799,snp,G,C,synonymous_variant,c.132C>G p.Pro44Pro,OLGJJF_07598,,sucD,C,Succinate--CoA ligase [ADP-forming] subunit alpha,1,1,1,1,1,1,0,0,0,6
+contig_38,963,complex,ATG,GCA,intergenic,,,,,,,1,1,1,1,1,1,0,0,0,6
+contig_38,980,complex,GCGTG,ACCTA,intergenic,,,,,,,1,1,1,1,1,1,0,0,0,6
+contig_38,991,complex,AGC,GA,intergenic,,,,,,,1,1,1,1,1,1,0,0,0,6
+contig_38,1015,snp,T,A,synonymous_variant,c.345A>T p.Ala115Ala,OLGJJF_07599,,sucC,F,Succinate--CoA ligase subunit beta,1,1,1,1,1,1,0,0,0,6
+contig_38,1039,snp,T,C,synonymous_variant,c.321A>G p.Glu107Glu,OLGJJF_07599,,sucC,F,Succinate--CoA ligase subunit beta,1,1,1,1,1,1,0,0,0,6
+contig_38,1285,snp,C,G,synonymous_variant,c.75G>C p.Thr25Thr,OLGJJF_07599,,sucC,F,Succinate--CoA ligase subunit beta,1,0,1,0,0,0,0,0,0,2
+contig_38,1297,snp,A,G,synonymous_variant,c.63T>C p.Gly21Gly,OLGJJF_07599,,sucC,F,Succinate--CoA ligase subunit beta,1,0,1,0,0,0,0,0,0,2
+contig_4,4403,snp,C,T,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_4,31441,snp,T,C,missense_variant,c.691T>C p.Phe231Leu,OLGJJF_01651,,,H,4'-phosphopantetheinyl transferase,0,0,0,0,0,0,1,0,0,1
+contig_4,61758,snp,A,G,synonymous_variant,c.168A>G p.Glu56Glu,OLGJJF_01676,,,S,Virginiamycin B lyase,0,0,0,0,0,1,0,1,0,2
+contig_4,71098,ins,C,CGG,frameshift_variant,c.424_425dupGG p.Asp144fs,OLGJJF_01684,,,E,Prolyl oligopeptidase,0,0,0,0,0,0,1,0,0,1
+contig_4,72568,ins,A,ACC,frameshift_variant,c.1894_1895dupCC p.Leu633fs,OLGJJF_01684,,,E,Prolyl oligopeptidase,0,0,0,0,0,0,1,0,0,1
+contig_4,78376,snp,G,A,missense_variant,c.838C>T p.Arg280Cys,OLGJJF_01690,folD,folD,F,Bifunctional protein FolD,0,0,0,0,0,0,1,0,0,1
+contig_4,80014,snp,C,T,stop_gained,c.81G>A p.Trp27*,OLGJJF_01691,fixJ,fixJ,K,oxygen response regulator transcription factor FixJ,0,0,0,0,0,0,0,1,0,1
+contig_4,80132,ins,G,GCC,frameshift_variant,c.2474_2475dupGG p.Arg826fs,OLGJJF_01692,fixL,fixL,T,oxygen sensor histidine kinase FixL,0,0,0,0,0,0,1,0,0,1
+contig_4,80189,snp,C,G,missense_variant,c.2419G>C p.Ala807Pro,OLGJJF_01692,fixL,fixL,T,oxygen sensor histidine kinase FixL,0,0,0,1,1,0,0,0,0,2
+contig_4,87329,del,GT,G,intragenic_variant,n.87330delT ,OLGJJF_01695,Bp1_684,,,Burkholderia sRNA Bp1_Cand684_SIPHT,0,0,0,0,0,0,1,0,0,1
+contig_4,113898,ins,T,TGGG,disruptive_inframe_insertion,c.1250_1252dupGGG p.Gly417dup,OLGJJF_01720,,comA,S,DNA internalization-related competence protein ComEC/Rec2,0,0,0,0,0,0,1,0,0,1
+contig_4,116754,snp,A,G,missense_variant,c.400A>G p.Thr134Ala,OLGJJF_01722,,pyrG,F,CTP synthase,0,0,0,0,0,0,0,1,0,1
+contig_4,123301,snp,A,G,missense_variant,c.304A>G p.Ile102Val,OLGJJF_01729,,,S,Ferritin-like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,132014,snp,C,T,synonymous_variant,c.723C>T p.Asp241Asp,OLGJJF_01738,yycJ,,S,Metallo-hydrolase YycJ,0,0,0,0,0,0,1,0,0,1
+contig_4,134700,snp,A,G,missense_variant,c.1025T>C p.Val342Ala,OLGJJF_01741,,,S,Transmembrane protein,0,0,0,0,0,0,1,0,0,1
+contig_4,135569,snp,A,G,synonymous_variant,c.156T>C p.Gly52Gly,OLGJJF_01741,,,S,Transmembrane protein,0,0,0,0,0,1,0,0,0,1
+contig_4,137266,snp,A,T,missense_variant,c.1097T>A p.Leu366His,OLGJJF_01742,mutS,mutS,L,DNA mismatch repair protein MutS,0,0,0,0,0,1,0,1,0,2
+contig_4,144416,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_4,153123,snp,A,G,missense_variant,c.212A>G p.Tyr71Cys,OLGJJF_01756,,accA,I,Acetyl-coenzyme A carboxylase carboxyl transferase subunit alpha,0,0,0,0,0,1,0,0,0,1
+contig_4,156222,snp,G,A,missense_variant,c.493G>A p.Gly165Ser,OLGJJF_01758,,lysC,E,Aspartate kinase,0,0,0,0,0,0,1,0,0,1
+contig_4,163179,snp,A,G,missense_variant,c.1337A>G p.Lys446Arg,OLGJJF_01763,,cyoB,C,Ubiquinol oxidase subunit 1,0,0,0,0,0,0,1,0,0,1
+contig_4,165394,ins,G,GC,frameshift_variant,c.152dupC p.Pro52fs,OLGJJF_01766,,vrg-6,,PXPV repeat-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,174544,snp,A,G,missense_variant,c.911A>G p.Tyr304Cys,OLGJJF_01773,,gltX,J,Glutamate--tRNA ligase,0,0,0,0,0,0,1,0,0,1
+contig_4,175144,snp,T,C,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_4,178240,snp,A,G,missense_variant,c.59A>G p.His20Arg,OLGJJF_01783,,,S,Gamma-glutamylcyclotransferase AIG2-like domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,191405,snp,A,G,missense_variant,c.1082T>C p.Leu361Pro,OLGJJF_01796,,lplT,EGP,"Transporter, MSF family",0,1,0,0,0,0,0,0,0,1
+contig_4,191666,snp,G,A,missense_variant,c.821C>T p.Ala274Val,OLGJJF_01796,,lplT,EGP,"Transporter, MSF family",0,0,0,0,0,0,1,0,0,1
+contig_4,193525,snp,A,G,missense_variant,c.821A>G p.Asp274Gly,OLGJJF_01797,,alr,E,"Alanine racemase, catabolic",0,0,0,0,0,0,1,0,0,1
+contig_4,196811,snp,T,C,missense_variant,c.895A>G p.Thr299Ala,OLGJJF_01800,,yheS,S,ABC transporter domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,197933,snp,A,G,missense_variant,c.92A>G p.Asn31Ser,OLGJJF_01801,,gpo,O,Glutathione peroxidase,0,0,0,0,0,0,1,0,0,1
+contig_4,204321,snp,A,G,missense_variant,c.232T>C p.Ser78Pro,OLGJJF_01807,,dapC,E,Aminotransferase,0,0,0,0,0,0,1,0,0,1
+contig_4,206643,snp,A,G,missense_variant,c.851A>G p.Asp284Gly,OLGJJF_01809,,smc,D,Chromosome partition protein Smc,0,0,0,0,0,0,1,0,0,1
+contig_4,225216,snp,G,A,missense_variant,c.877G>A p.Ala293Thr,OLGJJF_01823,,dxr,I,1-deoxy-D-xylulose 5-phosphate reductoisomerase,0,0,0,0,0,0,1,0,0,1
+contig_4,226620,snp,T,C,missense_variant,c.1073T>C p.Leu358Pro,OLGJJF_01824,,rseP,M,Zinc metalloprotease,0,0,0,0,0,0,1,0,0,1
+contig_4,226762,del,CG,C,frameshift_variant,c.1221delG p.His408fs,OLGJJF_01824,,rseP,M,Zinc metalloprotease,0,0,0,0,0,0,1,0,0,1
+contig_4,227906,snp,A,G,synonymous_variant,c.927A>G p.Gln309Gln,OLGJJF_01825,bamA,bamA,M,Outer membrane protein assembly factor BamA,0,0,0,0,0,0,1,0,0,1
+contig_4,235173,snp,A,G,missense_variant,c.733T>C p.Trp245Arg,OLGJJF_01833,,ydiA,F,Putative phosphoenolpyruvate synthase regulatory protein,0,0,0,0,0,0,1,0,0,1
+contig_4,240216,snp,A,G,missense_variant,c.814A>G p.Asn272Asp,OLGJJF_01836,hflK,qmcA,O,Modulator of FtsH protease HflK,0,0,0,0,0,0,1,0,0,1
+contig_4,257816,snp,C,T,synonymous_variant,c.615G>A p.Ala205Ala,OLGJJF_01857,,,C,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_4,267652,snp,T,C,missense_variant,c.1399T>C p.Trp467Arg,OLGJJF_01866,,,FH,Nitrate reductase,0,0,0,0,0,0,0,1,0,1
+contig_4,275420,snp,T,C,missense_variant,c.337A>G p.Thr113Ala,OLGJJF_01876,,uraH,S,5-hydroxyisourate hydrolase,0,0,0,0,0,0,0,1,0,1
+contig_4,276957,snp,G,C,missense_variant,c.691G>C p.Asp231His,OLGJJF_01877,,atzB,F,8-oxoguanine deaminase,0,1,0,0,0,0,0,0,0,1
+contig_4,319094,snp,T,C,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_4,337792,snp,G,C,missense_variant,c.826C>G p.Pro276Ala,OLGJJF_01934,,,L,Plasmid replication initiator protein,0,0,0,0,0,0,0,1,0,1
+contig_4,362421,ins,A,AG,frameshift_variant,c.102dupG p.Arg35fs,OLGJJF_01957,,,S,Twin-arginine translocation pathway signal sequence domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,364423,complex,A,GG,frameshift_variant&missense_variant,c.170delTinsCC p.Val57fs,OLGJJF_01958,,hpnD,I,15-cis-phytoene synthase,0,0,0,0,0,0,1,0,0,1
+contig_4,364742,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_4,375570,snp,C,T,missense_variant,c.278C>T p.Ser93Leu,OLGJJF_01970,,clpP,O,ATP-dependent Clp protease proteolytic subunit,0,0,1,0,0,0,0,0,0,1
+contig_4,378080,snp,C,T,synonymous_variant,c.501C>T p.Arg167Arg,OLGJJF_01972,,lon,O,Lon protease,0,0,0,0,0,0,1,0,0,1
+contig_4,391015,snp,A,G,missense_variant,c.1876A>G p.Thr626Ala,OLGJJF_01981,,purL,F,Phosphoribosylformylglycinamidine synthase,0,0,0,0,0,0,0,1,0,1
+contig_4,393474,snp,T,C,missense_variant,c.262T>C p.Trp88Arg,OLGJJF_01982,,,S,N-acetyltransferase domain-containing protein,0,0,0,0,0,1,0,0,0,1
+contig_4,397374,snp,G,A,synonymous_variant,c.369C>T p.Asp123Asp,OLGJJF_01987,selO,,S,Protein adenylyltransferase SelO,0,0,0,0,0,0,1,0,0,1
+contig_4,405544,ins,A,ACGCGCTAC,intergenic,,,,,,,0,0,0,0,1,0,1,0,0,2
+contig_4,414595,snp,A,G,missense_variant,c.71A>G p.His24Arg,OLGJJF_02004,,,I,Alpha/beta hydrolase fold-3 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_4,418295,snp,A,G,missense_variant,c.283A>G p.Thr95Ala,OLGJJF_02008,,mltG,S,Endolytic murein transglycosylase,0,0,0,0,0,1,0,0,0,1
+contig_4,431611,snp,A,G,missense_variant,c.185T>C p.Met62Thr,OLGJJF_02022,glxR,glxR,I,2-hydoxy-3-oxopropionate reductase GlxR,0,0,0,0,0,0,1,0,0,1
+contig_4,433054,snp,A,G,missense_variant,c.1412T>C p.Val471Ala,OLGJJF_02024,,gcl,S,Glyoxylate carboligase,0,0,0,0,0,1,0,1,0,2
+contig_4,449842,snp,A,G,missense_variant,c.553T>C p.Cys185Arg,OLGJJF_02042,,arnC,M,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase,0,0,0,0,0,0,1,0,0,1
+contig_4,449865,snp,C,T,missense_variant,c.530G>A p.Arg177His,OLGJJF_02042,,arnC,M,Undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase,0,0,0,0,0,0,1,0,0,1
+contig_4,468270,del,TCG,T,frameshift_variant,c.1121_1122delCG p.Ala374fs,OLGJJF_02060,,acoR,KQ,Acetoin catabolism regulatory protein,0,0,0,0,0,0,1,0,0,1
+contig_4,473932,snp,A,G,missense_variant,c.1000A>G p.Ser334Gly,OLGJJF_02064,,acoB,C,"Acetoin:2,6-dichlorophenolindophenol oxidoreductase subunit beta",0,0,0,0,0,0,0,1,0,1
+contig_4,476503,del,AGC,A,frameshift_variant,c.894_895delGC p.Leu299fs,OLGJJF_02067,,,V,Multidrug-efflux transporter,0,0,0,0,0,0,1,0,0,1
+contig_4,477567,snp,C,T,missense_variant,c.1592G>A p.Arg531His,OLGJJF_02068,,arnT,M,4-Amino-4-deoxy-L-arabinose transferase or related glycosyltransferase of PMT family,0,0,0,0,0,0,1,0,0,1
+contig_4,492286,snp,A,G,missense_variant,c.424A>G p.Ser142Gly,OLGJJF_02082,nlpD,nlpD,DM,Lipoprotein NlpD,0,0,0,0,0,1,0,0,0,1
+contig_4,492298,snp,A,G,missense_variant,c.436A>G p.Thr146Ala,OLGJJF_02082,nlpD,nlpD,DM,Lipoprotein NlpD,0,0,0,0,0,0,1,0,0,1
+contig_4,519458,snp,G,C,initiator_codon_variant,c.3G>C p.Met1?,OLGJJF_02106,,,M,Lipoprotein,0,0,0,0,0,1,0,1,0,2
+contig_4,522768,snp,A,G,missense_variant,c.2210A>G p.Asp737Gly,OLGJJF_02108,,dinG,KL,DNA 5'-3' helicase,0,0,0,0,0,0,1,0,0,1
+contig_40,129,complex,ATGC,GTGA,intergenic,,,,,,,0,0,0,0,0,1,1,0,1,3
+contig_40,231,snp,C,T,intergenic,,,,,,,0,0,0,0,0,1,1,0,1,3
+contig_40,471,snp,C,T,synonymous_variant,c.168C>T p.Asn56Asn,OLGJJF_07602,,,,hypothetical protein,0,0,0,0,0,1,1,0,1,3
+contig_40,494,snp,A,C,missense_variant,c.191A>C p.Asp64Ala,OLGJJF_07602,,,,hypothetical protein,0,0,0,0,0,1,1,0,1,3
+contig_40,867,snp,G,A,intergenic,,,,,,,1,1,1,1,1,0,0,1,1,7
+contig_40,918,snp,C,T,intergenic,,,,,,,1,1,1,1,1,0,0,1,1,7
+contig_44,129,del,TCGACAGTCGC,T,intergenic,,,,,,,0,0,1,0,0,0,0,0,0,1
+contig_44,279,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_44,477,ins,T,TGA,intergenic,,,,,,,0,1,1,1,1,0,0,0,0,4
+contig_45,149,complex,CGAATTTGCCAACCTCGGCC,TCTTCGCT,intergenic,,,,,,,0,1,1,1,1,0,0,1,1,6
+contig_45,149,complex,CGAATTTGCCAA,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_45,164,del,CG,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_45,168,snp,C,T,intergenic,,,,,,,1,0,0,0,0,0,0,0,0,1
+contig_45,180,snp,G,C,intergenic,,,,,,,1,1,1,1,1,0,0,1,1,7
+contig_45,307,snp,G,A,synonymous_variant,c.147C>T p.Asp49Asp,OLGJJF_07607,,etfB,C,hypothetical protein,1,1,1,1,1,0,0,1,1,7
+contig_5,8957,del,GTCCGCA,G,disruptive_inframe_deletion,c.1086_1091delCGCATC p.Ala363_Ser364del,OLGJJF_02121,,,C,Pyridoxamine 5'-phosphate oxidase,0,0,0,0,0,1,0,1,0,2
+contig_5,8957,del,GTCCGCATCCGCA,G,disruptive_inframe_deletion,c.1080_1091delCGCATCCGCATC p.Ala361_Ser364del,OLGJJF_02121,,,C,Pyridoxamine 5'-phosphate oxidase,0,0,0,0,0,0,1,0,0,1
+contig_5,16889,snp,C,A,synonymous_variant,c.162C>A p.Gly54Gly,OLGJJF_02127,,czcB,M,Efflux RND transporter periplasmic adaptor subunit,0,0,0,0,0,1,0,1,0,2
+contig_5,26550,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,31070,snp,A,G,missense_variant,c.194T>C p.Leu65Pro,OLGJJF_02138,,,S,DUF1176 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,60520,snp,A,G,missense_variant,c.8500A>G p.Ser2834Gly,OLGJJF_02157,,,U,Filamentous hemagglutinin N-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,61331,ins,A,AG,frameshift_variant,c.9316dupG p.Ala3106fs,OLGJJF_02157,,,U,Filamentous hemagglutinin N-terminal domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_5,72382,ins,C,CGCCACG,disruptive_inframe_insertion,c.834_839dupCACGGC p.Ala280_Ser281insThrAla,OLGJJF_02161,,,,Lipoprotein,0,1,0,0,0,0,0,0,0,1
+contig_5,75465,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,76200,snp,A,G,missense_variant,c.818T>C p.Val273Ala,OLGJJF_02164,,,T,diguanylate cyclase,0,0,0,0,0,0,1,0,0,1
+contig_5,84819,snp,A,G,missense_variant,c.2602A>G p.Thr868Ala,OLGJJF_02169,vgrG,,M,Type VI secretion system tip protein VgrG,0,0,0,0,0,0,1,0,0,1
+contig_5,87260,snp,A,G,missense_variant,c.28A>G p.Thr10Ala,OLGJJF_02173,,,,Glycosyl hydrolase,0,0,0,0,0,0,1,0,0,1
+contig_5,88372,snp,A,G,missense_variant,c.293T>C p.Leu98Pro,OLGJJF_02174,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_5,89899,snp,T,C,missense_variant,c.212T>C p.Val71Ala,OLGJJF_02176,,,CG,4'-demethylrebeccamycin synthase,0,0,0,0,0,0,1,0,0,1
+contig_5,102012,snp,A,G,missense_variant,c.682A>G p.Lys228Glu,OLGJJF_02186,,,ET,Lysine/arginine/ornithine-binding periplasmic protein,0,0,0,0,0,0,0,1,0,1
+contig_5,108791,snp,G,A,synonymous_variant,c.150G>A p.Ala50Ala,OLGJJF_02195,,,T,Cyclic nucleotide-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_5,111214,snp,C,T,synonymous_variant,c.514C>T p.Leu172Leu,OLGJJF_02197,,motB1,N,Flagellar motor protein (MotB),0,0,0,0,0,1,0,0,0,1
+contig_5,112605,snp,A,G,missense_variant,c.1055A>G p.Gln352Arg,OLGJJF_02198,,tar5,NT,Methyl-accepting chemotaxis sensory transducer,0,0,0,0,0,0,1,0,0,1
+contig_5,112901,snp,A,G,missense_variant,c.1351A>G p.Thr451Ala,OLGJJF_02198,,tar5,NT,Methyl-accepting chemotaxis sensory transducer,0,0,0,0,0,0,1,0,0,1
+contig_5,113772,ins,C,CG,frameshift_variant,c.293dupG p.Asn99fs,OLGJJF_02199,,,,DUF2092 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,115555,snp,T,C,missense_variant,c.863T>C p.Val288Ala,OLGJJF_02200,,,L,ATPase AAA-type core domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_5,120957,ins,G,GC,frameshift_variant,c.1210dupG p.Ala404fs,OLGJJF_02203,,,Q,Amidohydrolase-related domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,129950,snp,C,T,synonymous_variant,c.1122G>A p.Leu374Leu,OLGJJF_02212,,,M,Efflux transporter outer membrane subunit,0,0,0,0,0,0,0,1,0,1
+contig_5,148579,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,152358,snp,A,G,missense_variant,c.254A>G p.His85Arg,OLGJJF_02234,,andAd,Q,"Anthranilate 1,2-dioxygenase small subunit",0,0,0,0,0,0,1,0,0,1
+contig_5,175440,snp,A,G,missense_variant,c.1727T>C p.Leu576Pro,OLGJJF_02254,,,V,ABC transporter transmembrane region,0,0,0,0,0,0,1,0,0,1
+contig_5,177153,ins,G,GT,frameshift_variant,c.13dupA p.Thr5fs,OLGJJF_02254,,,V,ABC transporter transmembrane region,0,0,0,0,0,0,1,0,0,1
+contig_5,178560,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,188135,snp,A,G,missense_variant,c.371T>C p.Leu124Pro,OLGJJF_02265,,,S,Ysc84 actin-binding domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,217770,ins,T,TG,frameshift_variant,c.18dupC p.Thr7fs,OLGJJF_02290,,,EGP,"MFS transporter, DHA2 family, methylenomycin A resistance protein",0,0,0,0,0,0,1,0,0,1
+contig_5,219592,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,235384,del,CGCG,C,disruptive_inframe_deletion,c.675_677delCGC p.Ala226del,OLGJJF_02309,lysR,,K,"Transcriptional regulator, LysR family",0,0,0,0,0,0,1,0,0,1
+contig_5,236591,snp,G,A,intergenic,,,,,,,0,0,0,1,1,0,0,0,0,2
+contig_5,238841,snp,A,G,missense_variant,c.478A>G p.Thr160Ala,OLGJJF_02312,,modE,H,Mop domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,239261,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,243754,del,CT,C,frameshift_variant,c.1064delT p.Phe355fs,OLGJJF_02317,,,Q,Esterase PHB depolymerase,0,0,0,0,0,0,1,0,0,1
+contig_5,250089,snp,T,C,missense_variant,c.223A>G p.Thr75Ala,OLGJJF_02326,,,C,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_5,250440,ins,T,TGGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,253527,snp,C,T,synonymous_variant,c.1530C>T p.Gly510Gly,OLGJJF_02329,,polA,L,DNA polymerase I,0,0,0,0,0,0,1,0,0,1
+contig_5,271512,snp,A,G,missense_variant,c.1466A>G p.Asp489Gly,OLGJJF_02343,rpoD,rpoD,K,RNA polymerase sigma factor RpoD,0,0,0,0,0,0,1,0,0,1
+contig_5,277616,snp,A,G,missense_variant,c.749T>C p.Val250Ala,OLGJJF_02348,,,M,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_5,302641,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_5,304897,ins,T,TGG,frameshift_variant,c.1684_1685dupGG p.Glu563fs,OLGJJF_02370,,nosA,P,Enterobactin outer-membrane receptor,0,0,0,0,0,0,1,0,0,1
+contig_5,309543,snp,A,G,missense_variant,c.181A>G p.Thr61Ala,OLGJJF_02374,potA,potA,P,Spermidine/putrescine import ATP-binding protein PotA,0,0,0,0,0,1,0,0,0,1
+contig_5,312856,snp,C,T,synonymous_variant,c.1170C>T p.Gly390Gly,OLGJJF_02376,potB,,P,Spermidine Putrescine ABC transporter permease component PotB,0,0,0,0,0,0,1,0,0,1
+contig_5,320326,snp,C,A,missense_variant,c.2656G>T p.Val886Phe,OLGJJF_02384,,acnA,C,Aconitate hydratase,0,0,0,0,1,0,0,0,0,1
+contig_5,321141,snp,T,C,missense_variant,c.1841A>G p.Asn614Ser,OLGJJF_02384,,acnA,C,Aconitate hydratase,0,0,0,0,0,0,1,0,0,1
+contig_5,325537,del,TCG,T,frameshift_variant,c.723_724delCG p.Asp242fs,OLGJJF_02387,,citE,G,Citrate lyase beta chain,0,0,0,0,0,1,0,0,0,1
+contig_5,331595,snp,C,T,synonymous_variant,c.282C>T p.Pro94Pro,OLGJJF_02393,,sdhB,C,Succinate dehydrogenase iron-sulfur subunit,0,1,0,0,0,0,0,0,0,1
+contig_5,341703,snp,A,G,missense_variant,c.296A>G p.Asn99Ser,OLGJJF_02404,,,,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_5,357872,snp,T,G,missense_variant,c.746T>G p.Phe249Cys,OLGJJF_02417,,accD,I,Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta,0,0,0,0,0,1,0,1,0,2
+contig_5,361157,snp,A,G,missense_variant,c.326A>G p.Gln109Arg,OLGJJF_02421,,purF,F,Amidophosphoribosyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_5,371183,ins,T,TC,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_5,375035,ins,A,AGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,376178,snp,G,A,synonymous_variant,c.180C>T p.Ser60Ser,OLGJJF_02431,,,I,Acyltransferase 3 domain-containing protein,0,0,0,1,1,0,0,0,0,2
+contig_5,377148,snp,A,G,missense_variant,c.200A>G p.His67Arg,OLGJJF_02433,,galU,M,UTP--glucose-1-phosphate uridylyltransferase,0,0,0,0,0,0,1,0,0,1
+contig_5,385400,snp,T,C,missense_variant,c.605T>C p.Val202Ala,OLGJJF_02440,,fdnG,C,"Formate dehydrogenase, nitrate-inducible, major subunit",0,0,0,0,0,0,1,0,0,1
+contig_5,389629,snp,C,T,missense_variant,c.107C>T p.Ala36Val,OLGJJF_02443,,fdhE,O,Protein FdhE-like protein,0,0,0,0,0,0,1,0,0,1
+contig_5,401830,snp,T,C,missense_variant,c.653T>C p.Val218Ala,OLGJJF_02455,,,IQ,Short-chain dehydrogenase,0,0,0,0,0,1,0,0,0,1
+contig_5,412023,snp,T,C,missense_variant,c.875A>G p.Asp292Gly,OLGJJF_02463,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_5,419548,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_5,444817,snp,T,C,missense_variant,c.764A>G p.His255Arg,OLGJJF_02494,syrM,,K,HTH-type transcriptional regulator SyrM 1,0,0,0,0,0,0,1,0,0,1
+contig_5,459235,snp,A,G,missense_variant,c.401A>G p.Asp134Gly,OLGJJF_02508,,,CH,6-hydroxynicotinate 3-monooxygenase,0,0,0,0,0,0,1,0,0,1
+contig_5,468721,del,AG,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_5,470495,ins,G,GC,frameshift_variant,c.192dupC p.Val65fs,OLGJJF_02518,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_5,474588,snp,A,G,missense_variant,c.565A>G p.Ser189Gly,OLGJJF_02521,,,T,Cyclic di-GMP phosphodiesterase Gmr,0,0,0,0,0,0,1,0,0,1
+contig_5,475904,snp,A,G,synonymous_variant,c.1881A>G p.Gly627Gly,OLGJJF_02521,,,T,Cyclic di-GMP phosphodiesterase Gmr,0,0,0,0,0,0,1,0,0,1
+contig_5,478213,snp,A,G,missense_variant,c.223T>C p.Cys75Arg,OLGJJF_02523,,,NT,Protein-glutamate methylesterase/protein-glutamine glutaminase,0,0,0,0,0,0,0,1,0,1
+contig_5,479185,snp,A,G,synonymous_variant,c.411A>G p.Ala137Ala,OLGJJF_02524,,,,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_5,482284,snp,A,G,missense_variant,c.827A>G p.His276Arg,OLGJJF_02528,,,S,DUF2891 domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_5,487523,snp,A,G,synonymous_variant,c.21A>G p.Glu7Glu,OLGJJF_02533,,,E,Oxidoreductase,0,0,0,0,0,0,1,0,0,1
+contig_5,499557,snp,T,C,missense_variant,c.439A>G p.Met147Val,OLGJJF_02541,,,S,putative membrane transporter protein,0,0,0,0,0,0,1,0,0,1
+contig_5,503637,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_5,507932,snp,A,G,missense_variant,c.967T>C p.Phe323Leu,OLGJJF_02546,,,K,2-aminoadipate aminotransferase,0,0,0,0,0,0,1,0,0,1
+contig_5,509146,snp,C,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,452,snp,A,G,missense_variant,c.337A>G p.Asn113Asp,OLGJJF_02548,,,,hypothetical protein,0,0,0,0,0,0,1,0,1,2
+contig_6,458,snp,G,A,missense_variant,c.343G>A p.Val115Ile,OLGJJF_02548,,,,hypothetical protein,0,0,0,0,0,0,1,0,1,2
+contig_6,572,snp,A,G,missense_variant,c.457A>G p.Thr153Ala,OLGJJF_02548,,,,hypothetical protein,0,0,0,0,0,1,0,0,0,1
+contig_6,578,snp,C,T,missense_variant,c.463C>T p.Leu155Phe,OLGJJF_02548,,,,hypothetical protein,0,0,0,0,0,1,0,0,0,1
+contig_6,662,snp,T,C,missense_variant,c.547T>C p.Phe183Leu,OLGJJF_02548,,,,hypothetical protein,0,0,0,0,0,1,0,0,0,1
+contig_6,15696,del,AG,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,35303,del,AT,A,intragenic_variant,n.35304delT ,OLGJJF_02584,Bp1_162,,,Burkholderia sRNA Bp1_Cand612_SIPHT,0,0,0,0,0,1,0,0,0,1
+contig_6,41188,snp,A,G,missense_variant,c.307A>G p.Thr103Ala,OLGJJF_02589,,truB,J,tRNA pseudouridine synthase B,0,0,0,0,0,0,1,0,0,1
+contig_6,43745,snp,A,G,missense_variant,c.956T>C p.Val319Ala,OLGJJF_02591,,emrA,V,Multidrug resistance protein A,0,0,0,0,0,0,1,0,0,1
+contig_6,51744,snp,G,A,synonymous_variant,c.2439G>A p.Gln813Gln,OLGJJF_02595,,sucA,C,oxoglutarate dehydrogenase (succinyl-transferring),0,0,0,0,0,0,0,1,0,1
+contig_6,57139,snp,G,T,missense_variant,c.278C>A p.Thr93Lys,OLGJJF_02600,,,S,DUF2147 domain-containing protein,0,0,0,1,0,0,0,0,0,1
+contig_6,64111,snp,A,G,missense_variant,c.211A>G p.Thr71Ala,OLGJJF_02606,,,U,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_6,66052,ins,C,CG,frameshift_variant,c.642dupG p.Thr215fs,OLGJJF_02608,,cpaC,U,Pilus formation protein N-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,67667,snp,A,G,missense_variant,c.853A>G p.Thr285Ala,OLGJJF_02609,cpaE,cpaE,U,Pilus assembly protein CpaE,0,0,0,0,0,0,0,1,0,1
+contig_6,72260,snp,T,C,synonymous_variant,c.768T>C p.Gly256Gly,OLGJJF_02613,,,U,hypothetical protein,0,0,0,0,0,0,0,1,0,1
+contig_6,74385,snp,G,C,synonymous_variant,c.1647G>C p.Ala549Ala,OLGJJF_02615,,,S,DUF2134 domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_6,84210,del,AGC,A,frameshift_variant,c.131_132delGC p.Arg44fs,OLGJJF_02626,,,S,ParB-like nuclease,0,0,0,0,0,0,1,0,0,1
+contig_6,91266,snp,A,G,missense_variant,c.1169T>C p.Phe390Ser,OLGJJF_02632,,,GK,ROK family protein,0,0,0,0,0,0,1,0,0,1
+contig_6,92717,complex,GTTTCCA,ATTTTCG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,102532,del,TG,T,frameshift_variant,c.471delC p.Ser158fs,OLGJJF_02643,,,P,ABC transporter permease,0,0,0,0,0,0,1,0,0,1
+contig_6,102701,ins,G,GC,frameshift_variant,c.302dupG p.Val102fs,OLGJJF_02643,,,P,ABC transporter permease,0,1,0,0,0,0,0,0,0,1
+contig_6,103755,snp,G,A,stop_gained,c.166C>T p.Gln56*,OLGJJF_02644,,,ET,Cystine-binding periplasmic protein,0,0,0,0,0,1,0,1,0,2
+contig_6,103969,snp,G,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,105558,snp,A,G,missense_variant,c.431T>C p.Leu144Pro,OLGJJF_02646,,ate,O,Aspartate/glutamate leucyltransferase,0,0,0,0,0,1,0,1,0,2
+contig_6,106791,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,107547,snp,T,C,intragenic_variant,n.107547T>C ,OLGJJF_02649,trnfM,,,tRNA-fMet(cat),0,0,0,0,0,0,1,0,0,1
+contig_6,108460,snp,A,G,missense_variant,c.178A>G p.Ile60Val,OLGJJF_02651,qacE,emrE,P,Quaternary ammonium compound-resistance protein qacE,0,0,0,0,0,0,1,0,0,1
+contig_6,120331,snp,A,G,missense_variant,c.97T>C p.Cys33Arg,OLGJJF_02667,,,,Plasmid stabilization protein,0,0,0,0,0,1,0,1,0,2
+contig_6,120659,snp,A,G,missense_variant,c.326T>C p.Val109Ala,OLGJJF_02668,,,,Transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_6,125803,snp,G,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,127981,snp,A,G,missense_variant,c.1447T>C p.Phe483Leu,OLGJJF_02677,,recF,L,Rad50/SbcC-type AAA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,128774,snp,G,A,synonymous_variant,c.654C>T p.Leu218Leu,OLGJJF_02677,,recF,L,Rad50/SbcC-type AAA domain-containing protein,0,1,0,0,0,0,0,0,0,1
+contig_6,134580,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,148453,snp,C,T,synonymous_variant,c.576C>T p.Pro192Pro,OLGJJF_02705,,,S,Phage head protein,0,0,0,0,0,0,1,0,0,1
+contig_6,151443,snp,A,G,missense_variant,c.5A>G p.Asp2Gly,OLGJJF_02709,,,S,DUF2184 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,172820,ins,A,AGGGGG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,172820,ins,A,AG,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_6,173384,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,173609,snp,A,G,missense_variant,c.112T>C p.Trp38Arg,OLGJJF_02741,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_6,173710,ins,T,TG,frameshift_variant,c.10dupC p.His4fs,OLGJJF_02741,,,,hypothetical protein,0,0,0,0,0,0,0,1,0,1
+contig_6,188995,snp,C,T,synonymous_variant,c.726G>A p.Arg242Arg,OLGJJF_02763,,citA,EGP,Major facilitator superfamily (MFS) profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,191324,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,206069,snp,A,G,missense_variant,c.170A>G p.Tyr57Cys,OLGJJF_02781,,rbsB2,G,D-ribose/D-allose-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_6,217941,snp,A,G,missense_variant,c.458A>G p.Tyr153Cys,OLGJJF_02789,,spoVR2,S,SpoVR family protein,0,0,0,0,0,0,1,0,0,1
+contig_6,227433,snp,A,G,missense_variant,c.484A>G p.Thr162Ala,OLGJJF_02796,,,NU,Fimbrial-type adhesion domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,228223,snp,C,T,missense_variant,c.665C>T p.Thr222Ile,OLGJJF_02797,,,NU,"Pili assembly chaperone, N-terminal",0,0,0,0,0,0,1,0,0,1
+contig_6,228608,ins,C,CGG,frameshift_variant,c.112_113dupGG p.Thr40fs,OLGJJF_02798,cupB3,cupB3,NU,Usher CupB3,0,0,0,0,0,0,1,0,0,1
+contig_6,234418,snp,A,G,missense_variant,c.2405A>G p.Asn802Ser,OLGJJF_02800,,cupB5,U,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_6,244216,ins,T,TG,frameshift_variant,c.4675dupG p.Ala1559fs,OLGJJF_02805,,,U,tRNA nuclease CdiA-2,0,0,0,0,0,1,0,1,0,2
+contig_6,245877,snp,C,A,missense_variant,c.6330C>A p.Ser2110Arg,OLGJJF_02805,,,U,tRNA nuclease CdiA-2,0,0,0,0,0,0,1,0,0,1
+contig_6,246635,ins,C,CG,frameshift_variant,c.7091dupG p.Asn2365fs,OLGJJF_02805,,,U,tRNA nuclease CdiA-2,0,0,0,0,0,0,1,0,0,1
+contig_6,252232,snp,A,G,synonymous_variant,c.771T>C p.Gly257Gly,OLGJJF_02808,,,M,Peptidase,0,0,0,0,0,0,1,0,0,1
+contig_6,253631,snp,G,C,missense_variant,c.360C>G p.Asn120Lys,OLGJJF_02809,,amrR,K,Transcriptional regulator,1,0,1,1,1,1,0,1,0,6
+contig_6,253905,snp,A,T,missense_variant,c.86T>A p.Val29Glu,OLGJJF_02809,,amrR,K,Transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_6,253923,snp,T,A,missense_variant,c.68A>T p.Glu23Val,OLGJJF_02809,,amrR,K,Transcriptional regulator,1,1,1,1,1,1,1,1,1,9
+contig_6,258674,del,CGCCGCGCTGCTCGACGACTGGCGCACCTACTTCACCGAT,C,disruptive_inframe_deletion,c.191_229delTCGACGACTGGCGCACCTACTTCACCGATGCCGCGCTGC p.Leu64_Leu76del,OLGJJF_02812,oprM,oprM,MU,Outer membrane protein OprM,0,0,0,0,0,0,1,0,0,1
+contig_6,287290,snp,A,G,missense_variant,c.2080A>G p.Ser694Gly,OLGJJF_02828,,orbJ,Q,Siderophore-related non-ribosomal peptide synthase,0,0,0,0,0,1,0,1,0,2
+contig_6,289415,snp,G,A,missense_variant,c.4205G>A p.Gly1402Asp,OLGJJF_02828,,orbJ,Q,Siderophore-related non-ribosomal peptide synthase,0,0,1,0,0,0,0,0,0,1
+contig_6,292548,snp,G,A,synonymous_variant,c.1281G>A p.Gly427Gly,OLGJJF_02830,,pvdA,Q,L-ornithine N(5)-monooxygenase,0,0,0,0,0,0,1,0,0,1
+contig_6,307548,snp,C,T,missense_variant,c.866C>T p.Ala289Val,OLGJJF_02844,cobW,cobW,S,Zinc chaperone CobW,0,0,0,0,0,0,1,0,0,1
+contig_6,310074,snp,C,T,missense_variant,c.2297C>T p.Ala766Val,OLGJJF_02845,cobN,cobN,H,Aerobic cobaltochelatase subunit CobN,0,0,0,0,0,0,1,0,0,1
+contig_6,320252,snp,A,G,missense_variant,c.451T>C p.Ser151Pro,OLGJJF_02856,,,S,Chitinase,0,0,0,0,0,0,1,0,0,1
+contig_6,338850,snp,A,G,missense_variant,c.242T>C p.Val81Ala,OLGJJF_02873,,,M,Porin domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_6,339238,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,347702,snp,G,A,missense_variant,c.1276G>A p.Val426Met,OLGJJF_02879,,,EGP,Major Facilitator Superfamily protein,0,0,0,0,0,1,0,1,0,2
+contig_6,353091,snp,G,C,missense_variant,c.439G>C p.Val147Leu,OLGJJF_02884,,,P,ABC transmembrane type-1 domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_6,365596,snp,A,G,missense_variant,c.199T>C p.Tyr67His,OLGJJF_02896,rtcB,rtcB,S,tRNA-splicing ligase RtcB,0,0,0,0,0,0,0,1,0,1
+contig_6,366101,ins,C,CG,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,420500,del,GA,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,421726,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_6,423462,snp,C,T,intergenic,,,,,,,1,1,1,1,1,1,0,1,0,7
+contig_6,453214,snp,T,C,missense_variant,c.311A>G p.His104Arg,OLGJJF_02981,norR,,K,Anaerobic nitric oxide reductase transcription regulator NorR,0,0,0,0,0,0,1,0,0,1
+contig_6,460849,snp,G,A,synonymous_variant,c.591C>T p.Asn197Asn,OLGJJF_02988,,potF,P,Putrescine-binding periplasmic protein,0,0,0,0,0,0,1,0,0,1
+contig_6,463406,snp,A,G,missense_variant,c.602T>C p.Val201Ala,OLGJJF_02991,,,S,Inosine-5'-monophosphate dehydrogenase,0,0,0,0,0,0,1,0,0,1
+contig_6,466544,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_6,482131,snp,T,C,missense_variant,c.751T>C p.Phe251Leu,OLGJJF_03009,fetB,,S,Iron export ABC transporter permease subunit FetB,0,0,0,0,0,0,1,0,0,1
+contig_7,20257,snp,T,C,missense_variant,c.2233A>G p.Thr745Ala,OLGJJF_03047,,uvrD,L,DNA 3'-5' helicase,0,0,0,0,0,1,0,1,0,2
+contig_7,31060,snp,T,C,missense_variant,c.656A>G p.Tyr219Cys,OLGJJF_03053,,,K,"Two component transcriptional regulator, winged helix family",0,0,0,0,0,0,0,1,0,1
+contig_7,37136,snp,T,C,missense_variant,c.791A>G p.Asn264Ser,OLGJJF_03059,yfiI,,S,Uncharacterized oxidoreductase YfiI,0,0,0,0,0,0,1,0,0,1
+contig_7,53902,snp,G,A,synonymous_variant,c.987C>T p.Cys329Cys,OLGJJF_03074,,,P,Inner-membrane translocator,0,0,0,0,0,0,1,0,0,1
+contig_7,57142,ins,C,CG,frameshift_variant,c.1164dupC p.Ala389fs,OLGJJF_03078,,,EGP,MFS transporter,0,0,0,0,0,1,0,0,0,1
+contig_7,57983,snp,G,A,synonymous_variant,c.324C>T p.Val108Val,OLGJJF_03078,,,EGP,MFS transporter,0,0,0,0,0,0,1,0,0,1
+contig_7,66655,del,TA,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,72001,snp,A,G,missense_variant,c.545T>C p.Val182Ala,OLGJJF_03089,,,S,Alginate export domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_7,103614,snp,T,A,missense_variant,c.503T>A p.Val168Glu,OLGJJF_03115,,,I,Phospholipid/glycerol acyltransferase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,118185,snp,T,C,synonymous_variant,c.306A>G p.Ala102Ala,OLGJJF_03130,,,S,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_7,122012,ins,T,TTCGGGC,disruptive_inframe_insertion,c.1181_1186dupGGCTCG p.Gly394_Leu395dup,OLGJJF_03134,,rstB,T,histidine kinase,0,0,0,0,0,0,1,0,0,1
+contig_7,130124,snp,T,C,missense_variant,c.2017A>G p.Thr673Ala,OLGJJF_03142,,fadH,C,"2,4-dienoyl-CoA reductase",0,0,0,0,0,0,1,0,0,1
+contig_7,145952,ins,A,AG,intragenic_variant,n.145952_145953insG ,OLGJJF_03151,,glmS,M,Glutamine--fructose-6-phosphate aminotransferase [isomerizing],0,0,0,0,0,0,1,0,0,1
+contig_7,154679,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,160250,del,GT,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,161326,snp,T,C,missense_variant,c.305A>G p.Gln102Arg,OLGJJF_03168,phoR,phoR,T,Phosphate regulon sensor protein PhoR,0,0,0,0,0,1,0,1,0,2
+contig_7,171407,snp,G,A,synonymous_variant,c.318C>T p.Tyr106Tyr,OLGJJF_03177,ftsH,ftsH,O,ATP-dependent zinc metalloprotease FtsH,0,0,0,0,1,0,0,0,0,1
+contig_7,179997,snp,A,G,missense_variant,c.1145T>C p.Val382Ala,OLGJJF_03185,,,P,Major facilitator superfamily (MFS) profile domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_7,182811,ins,A,AG,frameshift_variant,c.62dupC p.Val22fs,OLGJJF_03186,,mltD,M,Transglycosylase SLT domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_7,182923,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,200869,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,201787,snp,T,C,missense_variant,c.451A>G p.Thr151Ala,OLGJJF_03209,,,I,L-gulonate 3-dehydrogenase,0,0,0,0,0,0,1,0,0,1
+contig_7,219095,snp,T,C,missense_variant,c.1214A>G p.Tyr405Cys,OLGJJF_03226,,,EGP,Major facilitator superfamily (MFS) profile domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,224210,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,228431,snp,T,C,synonymous_variant,c.870A>G p.Ala290Ala,OLGJJF_03235,,bkdB,C,Dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex,0,0,0,0,0,0,1,0,0,1
+contig_7,231317,snp,G,A,synonymous_variant,c.261C>T p.Thr87Thr,OLGJJF_03237,,bkdA1,C,2-oxoisovalerate dehydrogenase subunit alpha,0,0,0,0,0,0,0,1,0,1
+contig_7,235316,snp,T,C,missense_variant,c.296T>C p.Val99Ala,OLGJJF_03241,doxX,,S,DoxX family protein,0,0,0,0,0,0,1,0,0,1
+contig_7,243822,snp,G,A,missense_variant,c.280G>A p.Gly94Ser,OLGJJF_03249,,,EGP,Major facilitator superfamily protein,0,0,0,0,0,0,1,0,0,1
+contig_7,246990,snp,G,A,missense_variant,c.128G>A p.Ser43Asn,OLGJJF_03252,,,K,HigA2-like helix-turn-helix domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,247186,ins,C,CGCGCAT,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_7,259360,snp,T,C,missense_variant,c.2330A>G p.Asn777Ser,OLGJJF_03263,recB,recB,L,RecBCD enzyme subunit RecB,0,0,0,0,0,0,1,0,0,1
+contig_7,261754,snp,C,T,missense_variant,c.3271G>A p.Glu1091Lys,OLGJJF_03264,recC,recC,L,RecBCD enzyme subunit RecC,0,0,0,0,0,0,1,0,0,1
+contig_7,271844,del,CCG,C,frameshift_variant,c.1113_1114delGC p.Gln372fs,OLGJJF_03269,,fbpB,P,Iron ABC transporter permease,0,0,0,0,0,0,1,0,0,1
+contig_7,272631,snp,C,T,missense_variant,c.209C>T p.Pro70Leu,OLGJJF_03270,,fbpC,P,Spermidine/putrescine ABC transporter ATPase,0,0,0,0,0,1,0,1,0,2
+contig_7,274868,snp,T,C,synonymous_variant,c.441A>G p.Ala147Ala,OLGJJF_03273,,,K,"Transcriptional regulator, HTH rrf2-type DNA-binding domain",0,0,0,0,0,1,0,0,0,1
+contig_7,274908,snp,G,A,missense_variant,c.401C>T p.Ala134Val,OLGJJF_03273,,,K,"Transcriptional regulator, HTH rrf2-type DNA-binding domain",0,0,0,0,0,1,0,0,0,1
+contig_7,275148,snp,G,T,missense_variant,c.161C>A p.Thr54Asn,OLGJJF_03273,,,K,"Transcriptional regulator, HTH rrf2-type DNA-binding domain",0,0,0,0,0,0,0,0,1,1
+contig_7,278087,snp,G,A,synonymous_variant,c.144G>A p.Pro48Pro,OLGJJF_03277,,phoX,S,Tat pathway signal sequence domain protein,1,0,1,0,0,0,0,0,0,2
+contig_7,279931,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,280869,ins,G,GC,frameshift_variant,c.368_369insC p.Leu124fs,OLGJJF_03279,,,K,HTH-type transcriptional regulator TsaQ1/TsaQ2,1,0,0,0,0,0,0,0,0,1
+contig_7,281051,snp,T,C,missense_variant,c.550T>C p.Trp184Arg,OLGJJF_03279,,,K,HTH-type transcriptional regulator TsaQ1/TsaQ2,0,0,0,0,0,1,0,0,0,1
+contig_7,281075,ins,A,AC,frameshift_variant,c.579dupC p.Ala194fs,OLGJJF_03279,,,K,HTH-type transcriptional regulator TsaQ1/TsaQ2,0,0,0,0,0,0,1,0,0,1
+contig_7,282455,snp,T,C,missense_variant,c.875T>C p.Val292Ala,OLGJJF_03280,,mdtA,M,MdtA/MuxA family multidrug efflux RND transporter periplasmic adaptor subunit,0,0,0,0,0,0,1,0,0,1
+contig_7,291714,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,293128,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_7,293828,snp,T,C,missense_variant,c.551T>C p.Val184Ala,OLGJJF_03287,cdpA,cph2_3,T,cyclic di-GMP phosphodiesterase CdpA,0,0,0,0,0,0,1,0,0,1
+contig_7,309423,snp,T,C,missense_variant,c.11A>G p.Tyr4Cys,OLGJJF_03301,,hisQ,P,ABC transmembrane type-1 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,314526,snp,A,G,missense_variant,c.512T>C p.Val171Ala,OLGJJF_03306,,,M,Glycosyl transferase,0,0,0,0,0,1,0,1,0,2
+contig_7,319057,snp,C,T,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_7,319158,ins,T,TC,frameshift_variant,c.81dupC p.Val28fs,OLGJJF_03310,,plcN,M,phospholipase C,0,0,0,0,0,0,1,0,0,1
+contig_7,328772,snp,G,A,missense_variant,c.274G>A p.Val92Met,OLGJJF_03317,,,V,ATM1-type heavy metal exporter,0,0,0,0,0,0,1,0,0,1
+contig_7,329385,snp,T,C,missense_variant,c.887T>C p.Val296Ala,OLGJJF_03317,,,V,ATM1-type heavy metal exporter,0,0,0,0,0,0,1,0,0,1
+contig_7,348112,snp,T,C,missense_variant,c.1271T>C p.Val424Ala,OLGJJF_03339,,,T,Sigma-54-dependent Fis family transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_7,349191,snp,T,C,missense_variant,c.298A>G p.Thr100Ala,OLGJJF_03340,,nagZ,G,Beta-hexosaminidase,0,0,0,0,0,1,0,0,0,1
+contig_7,370946,snp,A,G,missense_variant,c.356T>C p.Val119Ala,OLGJJF_03365,,,P,Rieske domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,378862,ins,G,GCC,frameshift_variant,c.27_28dupCC p.Arg10fs,OLGJJF_03371,,moeA2,H,Molybdopterin molybdenumtransferase,0,0,0,0,0,0,1,0,0,1
+contig_7,378862,ins,G,GC,frameshift_variant,c.28dupC p.Arg10fs,OLGJJF_03371,,moeA2,H,Molybdopterin molybdenumtransferase,0,0,0,0,0,0,0,1,0,1
+contig_7,379955,snp,A,G,missense_variant,c.1115A>G p.Tyr372Cys,OLGJJF_03371,,moeA2,H,Molybdopterin molybdenumtransferase,0,0,0,0,0,0,0,1,0,1
+contig_7,380949,snp,C,A,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_7,387936,snp,T,C,non_coding_transcript_variant, ,OLGJJF_03381,trnN,,,tRNA-Asn(gtt),0,0,0,0,0,0,1,0,0,1
+contig_7,397522,snp,T,C,missense_variant,c.691T>C p.Trp231Arg,OLGJJF_03392,,,K,HTH arsR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_7,401824,del,CCG,C,frameshift_variant,c.951_952delCG p.Gly318fs,OLGJJF_03395,,zraR,K,Sigma-54 dependent DNA-binding transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_7,405945,snp,C,T,intergenic,,,,,,,0,0,0,0,0,1,0,1,0,2
+contig_7,408555,ins,T,TGC,intergenic,,,,,,,1,1,1,1,1,1,1,1,1,9
+contig_8,14252,del,TC,T,frameshift_variant,c.1086delG p.Ile363fs,OLGJJF_03431,,kefB,P,Potassium transporter,0,0,0,0,0,1,0,1,0,2
+contig_8,16868,snp,C,T,missense_variant,c.422C>T p.Ala141Val,OLGJJF_03433,kdsC,kdsC,S,3-deoxy-D-manno-octulosonate 8-phosphate phosphatase KdsC,0,0,0,0,0,0,1,0,0,1
+contig_8,21759,del,GT,G,frameshift_variant,c.350delT p.Phe117fs,OLGJJF_03439,,ptsN,G,Nitrogen regulatory protein,0,0,0,0,0,1,0,1,0,2
+contig_8,41091,snp,G,T,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,47470,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,52055,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,56414,snp,T,C,synonymous_variant,c.453A>G p.Ala151Ala,OLGJJF_03471,,nagA,G,N-acetylglucosamine-6-phosphate deacetylase,0,0,0,0,0,0,1,0,0,1
+contig_8,56635,snp,T,C,missense_variant,c.232A>G p.Thr78Ala,OLGJJF_03471,,nagA,G,N-acetylglucosamine-6-phosphate deacetylase,0,0,0,0,0,0,1,0,0,1
+contig_8,62739,snp,G,A,synonymous_variant,c.636C>T p.Ser212Ser,OLGJJF_03475,imuA,imuA,S,Translesion DNA synthesis-associated protein ImuA,0,0,0,0,0,1,0,1,0,2
+contig_8,67678,snp,T,C,synonymous_variant,c.315A>G p.Ala105Ala,OLGJJF_03480,,,M,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_8,80725,ins,G,GC,frameshift_variant,c.166dupG p.Ala56fs,OLGJJF_03495,,,S,Integral membrane protein-like protein,0,0,0,0,0,0,1,0,0,1
+contig_8,81391,snp,T,C,missense_variant,c.701A>G p.Tyr234Cys,OLGJJF_03496,,bioC,H,Malonyl-[acyl-carrier protein] O-methyltransferase,0,0,0,0,0,1,0,0,0,1
+contig_8,83103,ins,G,GC,frameshift_variant,c.27dupC p.Glu10fs,OLGJJF_03498,,trmL,J,tRNA (cytidine(34)-2'-O)-methyltransferase,0,0,0,0,0,0,0,1,0,1
+contig_8,96161,snp,C,T,missense_variant,c.1313G>A p.Gly438Asp,OLGJJF_03512,,amt,P,Ammonium transporter,0,0,0,0,0,0,1,0,0,1
+contig_8,98518,del,CGAAGCACTGAAGCACTGAAGCACT,C,intergenic,,,,,,,0,1,0,0,0,0,0,0,0,1
+contig_8,98518,ins,C,CGAAGCACT,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_8,98632,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,1,1,0,0,2
+contig_8,102603,snp,C,T,missense_variant,c.880G>A p.Val294Ile,OLGJJF_03518,tyrR,dctD,T,Transcriptional regulatory protein TyrR,1,0,1,0,0,0,0,0,0,2
+contig_8,107042,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,111168,snp,T,C,synonymous_variant,c.567A>G p.Ala189Ala,OLGJJF_03524,,,C,Pimeloyl-CoA dehydrogenase small subunit,0,0,0,0,0,0,1,0,0,1
+contig_8,124769,snp,T,C,missense_variant,c.239T>C p.Val80Ala,OLGJJF_03536,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_8,132200,snp,T,C,missense_variant,c.338A>G p.Asp113Gly,OLGJJF_03544,,,Q,Mce/MlaD domain-containing protein,0,0,0,0,0,1,0,1,0,2
+contig_8,133261,snp,G,A,missense_variant,c.194C>T p.Ser65Phe,OLGJJF_03545,,,Q,ABC transporter ATP-binding protein,0,0,0,0,0,0,1,0,0,1
+contig_8,143954,snp,T,C,synonymous_variant,c.477A>G p.Ala159Ala,OLGJJF_03556,,,S,Ferritin,0,0,0,0,0,0,1,0,0,1
+contig_8,146043,snp,T,C,missense_variant,c.77A>G p.Glu26Gly,OLGJJF_03557,,,S,Patatin,0,0,0,0,0,0,1,0,0,1
+contig_8,153244,snp,T,C,missense_variant,c.52T>C p.Ser18Pro,OLGJJF_03565,,metH,H,Methionine synthase,0,0,0,0,0,1,0,1,0,2
+contig_8,162293,ins,G,GC,frameshift_variant,c.54dupC p.Gly19fs,OLGJJF_03572,,,E,putative di/tripeptide-binding protein 5,0,0,0,0,0,0,1,0,0,1
+contig_8,182234,ins,C,CCTGCCG,disruptive_inframe_insertion,c.1250_1255dupCGCTGC p.Pro417_Leu418dup,OLGJJF_03588,,,P,putative cation/proton antiporter,0,0,0,0,0,0,1,0,0,1
+contig_8,185941,snp,G,C,missense_variant,c.379C>G p.Pro127Ala,OLGJJF_03589,,,C,Pyruvate ferredoxin oxidoreductase,1,1,1,1,1,1,0,1,0,7
+contig_8,211551,snp,T,C,missense_variant,c.416A>G p.Tyr139Cys,OLGJJF_03614,,,K,HTH lysR-type domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_8,216453,snp,T,C,missense_variant,c.893T>C p.Val298Ala,OLGJJF_03618,,yjcC,T,diguanylate cyclase,0,0,0,0,0,0,1,0,0,1
+contig_8,219184,del,CT,C,frameshift_variant,c.305delT p.Leu102fs,OLGJJF_03620,,,G,Sulfoquinovose isomerase,0,0,0,0,0,0,1,0,0,1
+contig_8,271170,del,GCC,G,intergenic,,,,,,,0,0,0,0,0,1,0,0,0,1
+contig_8,271170,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,271170,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_8,285253,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,287637,snp,C,G,missense_variant,c.222G>C p.Met74Ile,OLGJJF_03687,,dppF,P,ABC transporter ATP-binding protein,0,0,0,0,0,1,0,1,0,2
+contig_8,294042,snp,T,C,missense_variant,c.127A>G p.Thr43Ala,OLGJJF_03692,,,EGP,Proline/betaine transporter,0,0,0,0,0,0,1,0,0,1
+contig_8,295373,snp,T,C,missense_variant,c.577A>G p.Thr193Ala,OLGJJF_03694,lhgO,lhgO,S,L-2-hydroxyglutarate oxidase LhgO,0,0,0,0,0,0,1,0,0,1
+contig_8,306856,snp,C,T,missense_variant,c.860C>T p.Pro287Leu,OLGJJF_03705,,coxI,O,Putative xanthine dehydrogenase subunit A,0,1,0,0,0,0,0,0,0,1
+contig_8,308981,snp,T,C,missense_variant,c.881A>G p.Gln294Arg,OLGJJF_03708,,,N,Flagellar hook-length control protein-like C-terminal domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_8,320083,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,341164,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_8,345085,snp,A,G,missense_variant,c.224A>G p.Tyr75Cys,OLGJJF_03745,slmA,slmA,K,Nucleoid occlusion factor SlmA,0,0,0,0,0,0,1,0,0,1
+contig_8,360875,snp,T,C,synonymous_variant,c.6510A>G p.Ala2170Ala,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,0,0,0,1,1
+contig_8,361133,snp,G,C,synonymous_variant,c.6252C>G p.Val2084Val,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,0,1,0,0,1
+contig_8,361152,snp,G,T,missense_variant,c.6233C>A p.Thr2078Lys,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,0,1,0,0,1
+contig_8,361162,snp,T,C,missense_variant,c.6223A>G p.Lys2075Glu,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,0,1,0,0,1
+contig_8,361193,snp,A,C,synonymous_variant,c.6192T>G p.Ala2064Ala,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,0,1,0,0,1
+contig_8,361468,snp,T,A,missense_variant,c.5917A>T p.Thr1973Ser,OLGJJF_03753,,,UW,Adhesin,1,0,1,1,1,1,0,0,0,5
+contig_8,362924,complex,CACG,GACC,missense_variant,c.4458_4461delCGTGinsGGTC p.Asp1486Glu,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,1,0,0,0,0,1
+contig_8,362951,snp,A,C,missense_variant,c.4434T>G p.Asp1478Glu,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,1,0,0,0,0,1
+contig_8,363737,snp,C,A,synonymous_variant,c.3648G>T p.Ala1216Ala,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,1,0,1,0,2
+contig_8,363785,snp,T,C,synonymous_variant,c.3600A>G p.Val1200Val,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,0,1,0,1,0,2
+contig_8,363973,snp,C,G,missense_variant,c.3412G>C p.Ala1138Pro,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,1,0,0,0,0,1
+contig_8,363983,complex,CGC,GGT,missense_variant,c.3400_3402delGCGinsACC p.Ala1134Thr,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,1,0,0,0,0,1
+contig_8,364010,snp,G,A,synonymous_variant,c.3375C>T p.Ile1125Ile,OLGJJF_03753,,,UW,Adhesin,0,0,0,0,1,0,0,0,0,1
+contig_8,370119,snp,A,G,missense_variant,c.167A>G p.Glu56Gly,OLGJJF_03756,ampG,ampG,EGP,AmpG family muropeptide MFS transporter,0,0,0,0,0,1,0,0,0,1
+contig_8,405569,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,2111,snp,G,A,synonymous_variant,c.1140C>T p.Ala380Ala,OLGJJF_03803,,,C,Formyl-coenzyme A transferase,0,0,0,0,0,0,1,0,0,1
+contig_9,9796,ins,G,GC,frameshift_variant,c.57dupC p.Glu20fs,OLGJJF_03809,,,S,Metal-dependent hydrolase,0,0,0,0,0,0,1,0,0,1
+contig_9,24956,snp,C,T,missense_variant,c.334C>T p.Pro112Ser,OLGJJF_03822,uspA,,T,UspA domain-containing protein,1,0,1,0,0,0,0,0,0,2
+contig_9,35691,snp,T,C,missense_variant,c.514A>G p.Thr172Ala,OLGJJF_03832,,,S,3-phenylpropionate/cinnamic acid dioxygenase ferredoxin--NAD(+) reductase component,0,0,0,0,0,0,1,0,0,1
+contig_9,45667,snp,G,A,missense_variant,c.526C>T p.Pro176Ser,OLGJJF_03842,,,P,hypothetical protein,0,0,0,0,0,1,0,1,0,2
+contig_9,52866,snp,C,T,synonymous_variant,c.669G>A p.Thr223Thr,OLGJJF_03852,,,S,Calcineurin-like phosphoesterase domain-containing protein,0,0,0,0,0,0,0,1,0,1
+contig_9,54213,del,GC,G,intergenic,,,,,,,0,0,0,0,0,1,1,0,0,2
+contig_9,54213,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_9,56696,del,CGCTTCGACGGCTTCGACG,C,conservative_inframe_deletion,c.1048_1065delACGGCTTCGACGGCTTCG p.Thr350_Ser355del,OLGJJF_03856,,,S,Integral membrane bound transporter domain-containing protein,0,1,0,0,0,1,0,0,0,2
+contig_9,57173,del,GT,G,frameshift_variant,c.1469delT p.Phe490fs,OLGJJF_03856,,,S,Integral membrane bound transporter domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,57549,snp,C,T,missense_variant,c.1840C>T p.Leu614Phe,OLGJJF_03856,,,S,Integral membrane bound transporter domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,63091,snp,T,C,missense_variant,c.596T>C p.Val199Ala,OLGJJF_03862,,,I,Hydroxymethylglutaryl-coenzyme A reductase,0,0,0,0,0,0,1,0,0,1
+contig_9,65184,snp,C,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,66045,snp,A,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,70049,snp,G,A,synonymous_variant,c.258C>T p.Ser86Ser,OLGJJF_03873,,,,Gp22,0,0,0,0,0,0,1,0,0,1
+contig_9,77262,ins,G,GC,frameshift_variant,c.158dupG p.Ala54fs,OLGJJF_03879,,,S,Phage tail protein,0,0,0,0,0,1,0,1,0,2
+contig_9,77841,snp,T,C,missense_variant,c.3680A>G p.Asn1227Ser,OLGJJF_03880,,,S,Gp15,0,0,0,0,0,0,1,0,0,1
+contig_9,84972,snp,T,C,synonymous_variant,c.1056A>G p.Val352Val,OLGJJF_03889,,,S,Phage capsid-like C-terminal domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,98669,snp,T,C,missense_variant,c.191A>G p.Tyr64Cys,OLGJJF_03905,,,,ParB/Spo0J HTH domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,109500,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,110320,snp,T,C,missense_variant,c.88T>C p.Trp30Arg,OLGJJF_03919,,,,GIY-YIG domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,128926,snp,T,C,missense_variant,c.113A>G p.His38Arg,OLGJJF_03936,,,EGP,MFS transporter,0,0,0,0,0,0,1,0,0,1
+contig_9,129463,snp,T,C,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,155272,snp,G,A,missense_variant,c.2957C>T p.Pro986Leu,OLGJJF_03958,imcF,,S,ImcF domain protein,0,0,0,0,0,1,0,1,0,2
+contig_9,159941,del,GC,G,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,161526,snp,A,G,missense_variant,c.95T>C p.Val32Ala,OLGJJF_03961,,,M,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_9,165330,snp,G,A,missense_variant,c.1775C>T p.Ala592Val,OLGJJF_03963,vgrG1,,S,Actin cross-linking toxin VgrG1,0,0,0,0,0,0,1,0,0,1
+contig_9,166301,snp,T,C,synonymous_variant,c.804A>G p.Leu268Leu,OLGJJF_03963,vgrG1,,S,Actin cross-linking toxin VgrG1,0,0,0,0,0,0,0,1,0,1
+contig_9,179769,snp,G,A,missense_variant,c.250G>A p.Ala84Thr,OLGJJF_03974,,,S,Carboxymuconolactone decarboxylase,0,0,0,0,1,0,0,0,0,1
+contig_9,199595,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,212710,ins,G,GC,frameshift_variant,c.1008dupC p.Ala337fs,OLGJJF_04006,gltR,,K,HTH-type transcriptional regulator gltR,0,0,0,0,0,0,1,0,0,1
+contig_9,226476,snp,T,C,missense_variant,c.217A>G p.Lys73Glu,OLGJJF_04021,,,I,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_9,233182,snp,T,G,missense_variant,c.7A>C p.Ser3Arg,OLGJJF_04029,,,S,Small secreted protein,0,0,0,0,0,0,1,0,1,2
+contig_9,254125,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,0,1,0,1
+contig_9,256860,del,CCG,C,frameshift_variant,c.1035_1036delCG p.Gly346fs,OLGJJF_04054,,zraR,K,Sigma-54 dependent DNA-binding transcriptional regulator,0,0,0,0,0,0,1,0,0,1
+contig_9,260827,snp,T,C,missense_variant,c.679A>G p.Thr227Ala,OLGJJF_04058,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_9,261480,ins,G,GC,frameshift_variant,c.25dupG p.Ala9fs,OLGJJF_04058,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_9,266655,snp,A,G,missense_variant,c.974A>G p.Asp325Gly,OLGJJF_04063,,iorB,C,Isoquinoline 1-oxidoreductase subunit beta,0,0,0,0,0,0,1,0,0,1
+contig_9,269066,snp,G,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,269736,ins,G,GCCC,conservative_inframe_insertion,c.625_627dupCCC p.Pro209dup,OLGJJF_04065,sctQ,bscQ,NU,Type III secretion system cytoplasmic ring protein SctQ,0,0,0,0,0,0,1,0,0,1
+contig_9,276618,snp,G,A,missense_variant,c.4651G>A p.Asp1551Asn,OLGJJF_04068,,,D,LWXIA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,284990,del,TGCCACGCCATCTGCGTCGCCGAGC,T,disruptive_inframe_deletion,c.13035_13058delTGCGTCGCCGAGCGCCACGCCATC p.Ala4346_Ser4353del,OLGJJF_04068,,,D,LWXIA domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,293405,snp,T,C,synonymous_variant,c.357A>G p.Glu119Glu,OLGJJF_04076,,bscJ,U,Lipoprotein,0,0,0,0,0,0,1,0,0,1
+contig_9,297126,snp,G,A,missense_variant,c.1055C>T p.Ser352Leu,OLGJJF_04080,,escC,NU,Type 3 secretion system secretin,0,0,0,0,0,0,1,0,0,1
+contig_9,304892,snp,G,A,missense_variant,c.76C>T p.Leu26Phe,OLGJJF_04086,,,,hypothetical protein,0,0,0,0,0,0,1,0,0,1
+contig_9,320856,snp,T,C,missense_variant,c.1040T>C p.Val347Ala,OLGJJF_04102,,lysA,E,Diaminopimelate decarboxylase,0,0,0,0,0,0,1,0,0,1
+contig_9,333925,ins,G,GC,frameshift_variant,c.1508dupG p.Asn504fs,OLGJJF_04118,,,S,DUF4178 domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,339598,snp,T,C,missense_variant,c.1054T>C p.Phe352Leu,OLGJJF_04122,,,Q,Amine oxidase domain-containing protein,0,0,0,0,0,0,1,0,0,1
+contig_9,354636,del,GC,G,frameshift_variant,c.569delC p.Pro190fs,OLGJJF_04138,,,S,DNA repair protein,0,0,0,0,0,1,0,0,0,1
+contig_9,354636,ins,G,GCCC,disruptive_inframe_insertion,c.567_569dupCCC p.Pro190dup,OLGJJF_04138,,,S,DNA repair protein,0,0,0,0,0,0,1,0,0,1
+contig_9,356220,ins,G,GCC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,356323,ins,G,GC,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1
+contig_9,357795,snp,T,C,missense_variant,c.139T>C p.Tyr47His,OLGJJF_04141,,,E,GABA permease,0,0,0,0,0,0,1,0,0,1
+contig_9,362617,snp,C,T,synonymous_variant,c.756G>A p.Leu252Leu,OLGJJF_04145,,,E,M20/M25/M40 family metallo-hydrolase,0,0,0,0,0,0,1,0,0,1
+contig_9,364096,ins,G,GC,frameshift_variant,c.427dupG p.Ala143fs,OLGJJF_04146,,,S,Propionate 3-nitronate monooxygenase,0,0,0,0,0,0,1,0,0,1
+contig_9,366990,snp,A,T,missense_variant,c.500A>T p.Tyr167Phe,OLGJJF_04148,,adiA,E,Arginine decarboxylase / Ornithine decarboxylase,0,0,0,1,1,0,0,0,0,2
+contig_9,373941,snp,T,C,missense_variant,c.1574A>G p.Asp525Gly,OLGJJF_04155,,,S,Ankyrin repeat protein,0,0,0,0,0,0,1,0,0,1
+contig_9,379714,del,CT,C,frameshift_variant,c.1362delT p.Pro455fs,OLGJJF_04160,,,T,histidine kinase,0,0,0,0,0,1,0,0,0,1
+contig_9,402771,snp,G,T,intergenic,,,,,,,1,0,1,0,0,0,0,0,0,2
+contig_9,403354,del,AG,A,intergenic,,,,,,,0,0,0,0,0,0,1,0,0,1

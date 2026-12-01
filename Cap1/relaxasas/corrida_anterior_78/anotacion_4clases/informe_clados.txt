@@ -1,0 +1,133 @@
+
+====================================================================
+CLADOS SOSTENIDOS (UFBoot >= 95, >= 3 hojas)
+====================================================================
+
+Clado 1  (n=4, aLRT 98 / UFBoot 99)
+   especies : Burkholderia ubonensis(2), Burkholderia cenocepacia(1), Burkholderia pyrrocinia(1)
+   nichos   : Environment(3), Clinic(1)
+   clusters : AD976(2), AD974(1), AD975(1)
+
+Clado 2  (n=7, aLRT 100 / UFBoot 98)
+   especies : Burkholderia cenocepacia(5), Burkholderia cepacia(1), Burkholderia semiarida(1)
+   nichos   : Clinic(5), Environment(2)
+   clusters : AD978(5), AD979(1), AD977(1)
+
+Clado 3  (n=3, aLRT 100 / UFBoot 100)
+   especies : Burkholderia multivorans(3)
+   nichos   : Clinic(2), Environment(1)
+   clusters : AE415(3)
+   >>> clado especie-especifico
+
+Clado 4  (n=9, aLRT 87 / UFBoot 95)
+   clase MOB inferida por el prototipo incluido : MOBQ
+   referencias dentro del clado : Paeruginosa_3_WP_511411548.1, PROTOTIPO_MOBQ_1, PROTOTIPO_MOBQ_2
+   especies : Burkholderia cenocepacia(3), Burkholderia pseudomultivorans(1), Burkholderia multivorans(1), Burkholderia cepacia(1)
+   nichos   : Clinic(4), Environment(2)
+   clusters : AA469(3), AC329(1), AG590(1), AC297(1)
+
+Clado 5  (n=7, aLRT 92 / UFBoot 98)
+   referencias dentro del clado : Paeruginosa_3_WP_511411548.1
+   especies : Burkholderia cenocepacia(3), Burkholderia pseudomultivorans(1), Burkholderia multivorans(1), Burkholderia cepacia(1)
+   nichos   : Clinic(4), Environment(2)
+   clusters : AA469(3), AC329(1), AG590(1), AC297(1)
+
+Clado 6  (n=5, aLRT 93 / UFBoot 99)
+   referencias dentro del clado : Paeruginosa_3_WP_511411548.1
+   especies : Burkholderia cenocepacia(3), Burkholderia cepacia(1)
+   nichos   : Clinic(3), Environment(1)
+   clusters : AA469(3), AC297(1)
+
+Clado 7  (n=4, aLRT 98 / UFBoot 99)
+   especies : Burkholderia cenocepacia(3), Burkholderia cepacia(1)
+   nichos   : Clinic(3), Environment(1)
+   clusters : AA469(3), AC297(1)
+
+Clado 8  (n=3, aLRT 85 / UFBoot 96)
+   especies : Burkholderia cenocepacia(2), Burkholderia cepacia(1)
+   nichos   : Clinic(2), Environment(1)
+   clusters : AA469(2), AC297(1)
+
+Clado 9  (n=6, aLRT 93 / UFBoot 97)
+   clase MOB inferida por el prototipo incluido : MOBH
+   referencias dentro del clado : PROTOTIPO_MOBH_1, PROTOTIPO_MOBH_2, Azoarcus_2_WP_164844419.1, Azoarcus_3_WP_050416219.1, Reutropha_2_WP_454752302.1, Reutropha_3_XYJ53986.1
+   especies : 
+   nichos   : 
+   clusters : 
+
+Clado 10  (n=5, aLRT 82 / UFBoot 95)
+   clase MOB inferida por el prototipo incluido : MOBH
+   referencias dentro del clado : PROTOTIPO_MOBH_2, Azoarcus_2_WP_164844419.1, Azoarcus_3_WP_050416219.1, Reutropha_2_WP_454752302.1, Reutropha_3_XYJ53986.1
+   especies : 
+   nichos   : 
+   clusters : 
+
+Clado 11  (n=3, aLRT 84 / UFBoot 97)
+   clase MOB inferida por el prototipo incluido : MOBH
+   referencias dentro del clado : PROTOTIPO_MOBH_2, Azoarcus_2_WP_164844419.1, Azoarcus_3_WP_050416219.1
+   especies : 
+   nichos   : 
+   clusters : 
+
+Clado 12  (n=5, aLRT 98 / UFBoot 99)
+   especies : Burkholderia cenocepacia(3), Burkholderia cepacia(1), Burkholderia semiarida(1)
+   nichos   : Clinic(4), Environment(1)
+   clusters : AD978(3), AD979(1), AD977(1)
+
+Clado 13  (n=6, aLRT 94 / UFBoot 98)
+   referencias dentro del clado : Azoarcus_1_WP_053419395.1, Reutropha_1_WP_479947359.1
+   especies : Burkholderia vietnamiensis(2), Burkholderia ambifaria(1), Burkholderia cepacia(1)
+   nichos   : Environment(4)
+   clusters : AA919(1), AB592(1), AC327(1), AD398(1)
+   >>> clado nicho-especifico (Environment)
+
+Clado 14  (n=3, aLRT 96 / UFBoot 99)
+   referencias dentro del clado : Azoarcus_1_WP_053419395.1
+   especies : Burkholderia ambifaria(1), Burkholderia cepacia(1)
+   nichos   : Environment(2)
+   clusters : AA919(1), AB592(1)
+
+(1 nodo(s) basal(es) con mas de 39 terminales omitidos: contienen casi todo el arbol)
+
+====================================================================
+MONOFILIA DE LOS GRUPOS DE INTERES
+====================================================================
+Un grupo es monofiletico si existe un nodo cuyas hojas son
+exactamente las del grupo. 'parafiletico/polifiletico' significa
+que las relaxasas del grupo no descienden de un unico ancestro
+dentro de este arbol.
+
+-- Por especie
+   Burkholderia cenocepacia           n=15  no monofiletico; el clado minimo que los contiene suma 42 terminales ajenos
+   Burkholderia cepacia               n=5   no monofiletico; el clado minimo que los contiene suma 48 terminales ajenos
+   Burkholderia contaminans           n=3   no monofiletico; el clado minimo que los contiene suma 33 terminales ajenos
+   Burkholderia multivorans           n=4   no monofiletico; el clado minimo que los contiene suma 32 terminales ajenos
+   Burkholderia pyrrocinia            n=2   no monofiletico; el clado minimo que los contiene suma 55 terminales ajenos
+   Burkholderia semiarida             n=2   no monofiletico; el clado minimo que los contiene suma 45 terminales ajenos
+   Burkholderia ubonensis             n=4   no monofiletico; el clado minimo que los contiene suma 51 terminales ajenos
+   Burkholderia vietnamiensis         n=3   no monofiletico; el clado minimo que los contiene suma 50 terminales ajenos
+
+-- Por nicho de aislamiento
+   Clinic                             n=21  no monofiletico; el clado minimo que los contiene suma 36 terminales ajenos
+   Environment                        n=19  no monofiletico; el clado minimo que los contiene suma 38 terminales ajenos
+
+-- Por cluster MOB-suite
+   AA469                              n=3   no monofiletico; el clado minimo que los contiene suma 1 terminal ajeno
+   AD398                              n=2   no monofiletico; el clado minimo que los contiene suma 51 terminales ajenos
+   AD974                              n=2   no monofiletico; el clado minimo que los contiene suma 53 terminales ajenos
+   AD975                              n=2   no monofiletico; el clado minimo que los contiene suma 53 terminales ajenos
+   AD976                              n=4   no monofiletico; el clado minimo que los contiene suma 53 terminales ajenos
+   AD977                              n=3   no monofiletico; el clado minimo que los contiene suma 44 terminales ajenos
+   AD978                              n=9   no monofiletico; el clado minimo que los contiene suma 38 terminales ajenos
+   AD979                              n=3   no monofiletico; el clado minimo que los contiene suma 44 terminales ajenos
+   AE120                              n=2   no monofiletico; el clado minimo que los contiene suma 34 terminales ajenos
+   AE415                              n=3   MONOFILETICO
+
+-- Conjunto BCC completo frente a las referencias externas
+   relaxasas de BCC                   n=40  no monofiletico; el clado minimo que los contiene suma 17 terminales ajenos
+
+   Si el conjunto BCC NO es monofiletico, significa que alguna
+   relaxasa de P. aeruginosa, R. eutropha o Azoarcus cae dentro
+   de la diversidad de BCC. Ese es el resultado con mas peso
+   para el objetivo especifico 3: indica intercambio horizontal
+   entre BCC y su vecindario ecologico, y no divergencia vertical.

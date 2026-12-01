@@ -1,0 +1,8 @@
+Medida,Valor
+Genes mutados por paciente (ortólogos compartidos),P1: 74 / P3: 463 / P6: 231
+Genes mutados en ≥ 2 pacientes: observado,64
+Genes mutados en ≥ 2 pacientes: esperado (media),30.3
+p (≥ 2 pacientes),0.0002
+Genes mutados en los 3 pacientes: observado,8
+Genes mutados en los 3 pacientes: esperado (media),0.52
+p (3 pacientes),0.0002

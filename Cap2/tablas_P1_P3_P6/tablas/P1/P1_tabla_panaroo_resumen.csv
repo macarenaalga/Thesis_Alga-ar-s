@@ -1,0 +1,8 @@
+Categoría,Definición,Genes
+Core,(99% ≤ genomas ≤ 100%),6069
+Soft core,(95% ≤ genomas < 99%),0
+Shell,(15% ≤ genomas < 95%),1265
+Cloud,(0% ≤ genomas < 15%),126
+Total,(0% ≤ genomas ≤ 100%),7460
+Core sin P1.4,11 de 11 genomas,7201
+Accesorio sin P1.4,< 11 genomas,259

@@ -1,0 +1,13 @@
+HEOLIX ANALYSIS LOG - 2026-08-01 12:14:53
+============================================================
+Input Query:      /home/macarena/Descargas/heolix/contaminans_proteins.fasta
+Total Targets:    7974
+Hydrophobicity:   all
+pKa Scale:        Emerson Standard
+Boman Scale:      Radzicka-Wolfenden (Classic)
+Helix Geometry:   Alpha Helix (100°, 1.5A)
+Calibration:      angle=100.0  window=[18, 18]  top-level (alpha)
+Environment pH:   7.4
+Image Quality:    150 DPI
+Execution Cores:  2 (out of 8 available)
+============================================================
